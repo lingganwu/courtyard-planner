@@ -36,7 +36,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
       "careNotes": "喜温暖湿润、耐半阴；耐修剪，注意疏剪气生根与遮挡枝，防治榕树介壳虫。",
       "pokeRegions": [
         "huanan"
@@ -72,7 +72,7 @@
         "min": 640,
         "max": 2050,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
         "priceType": "中标价",
         "province": "四川",
         "climate": "西南高原亚热带",
@@ -84,37 +84,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 640,
+          "spec": "Φ9-10cm · H3.6-4.2m · P2.4-2.8m",
+          "unitPrice": 680,
           "quota": {
-            "seedling": 435,
-            "soil": 51,
-            "planting": 96,
-            "care": 58
+            "seedling": 462,
+            "soil": 68,
+            "planting": 109,
+            "care": 41
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
           "unitPrice": 1000,
           "quota": {
             "seedling": 680,
-            "soil": 80,
-            "planting": 150,
-            "care": 90
+            "soil": 100,
+            "planting": 160,
+            "care": 60
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 2050,
+          "spec": "Φ15-17cm · H5.2-6.0m · P3.8-4.5m（特选饱满大冠乔木）",
+          "unitPrice": 1820,
           "quota": {
-            "seedling": 1394,
-            "soil": 164,
-            "planting": 308,
-            "care": 184
+            "seedling": 1238,
+            "soil": 182,
+            "planting": 291,
+            "care": 109
           }
         }
       },
@@ -144,7 +144,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光耐半阴，适应性强；宜疏松肥沃排水良好土壤，注意支撑大枝、修剪气生根。",
       "pokeRegions": [
         "huanan"
@@ -180,7 +180,7 @@
         "min": 267,
         "max": 855,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "信息价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -192,37 +192,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 267,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 284,
           "quota": {
-            "seedling": 182,
-            "soil": 21,
-            "planting": 40,
-            "care": 24
+            "seedling": 194,
+            "soil": 28,
+            "planting": 45,
+            "care": 17
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 417,
           "quota": {
-            "seedling": 284,
-            "soil": 33,
-            "planting": 63,
-            "care": 37
+            "seedling": 283,
+            "soil": 42,
+            "planting": 67,
+            "care": 25
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 855,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 759,
           "quota": {
-            "seedling": 581,
-            "soil": 68,
-            "planting": 128,
-            "care": 78
+            "seedling": 516,
+            "soil": 76,
+            "planting": 121,
+            "care": 46
           }
         }
       },
@@ -251,7 +251,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜温暖湿润半阴环境；耐修剪造型，忌强风与干旱，注意防治介壳虫与煤污病。",
       "pokeRegions": [
         "huanan"
@@ -287,7 +287,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "中标价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -299,37 +299,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -359,7 +359,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ10-11cm · H3.8-4.5m · P2.6-3.1m（标准工程全冠苗）",
       "careNotes": "喜光耐旱，适应性极强；短时落叶换叶，宜作行道树与庭荫树，注意修剪裸枝。",
       "pokeRegions": [
         "huanan"
@@ -395,7 +395,7 @@
         "min": 370,
         "max": 1185,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ10-11cm · H3.8-4.5m · P2.6-3.1m（标准工程全冠苗）",
         "priceType": "信息价",
         "province": "四川",
         "climate": "西南高原亚热带",
@@ -407,37 +407,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 370,
+          "spec": "Φ7-8cm · H3.0-3.6m · P2.0-2.4m",
+          "unitPrice": 393,
           "quota": {
-            "seedling": 252,
-            "soil": 30,
-            "planting": 56,
-            "care": 32
+            "seedling": 267,
+            "soil": 39,
+            "planting": 63,
+            "care": 24
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ10-11cm · H3.8-4.5m · P2.6-3.1m（标准工程全冠苗）",
           "unitPrice": 578,
           "quota": {
             "seedling": 393,
-            "soil": 46,
-            "planting": 87,
-            "care": 52
+            "soil": 58,
+            "planting": 92,
+            "care": 35
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 1185,
+          "spec": "Φ13-14cm · H4.5-5.2m · P3.2-3.8m（优选大规格全冠苗）",
+          "unitPrice": 1052,
           "quota": {
-            "seedling": 806,
-            "soil": 95,
-            "planting": 178,
-            "care": 106
+            "seedling": 716,
+            "soil": 105,
+            "planting": 168,
+            "care": 63
           }
         }
       },
@@ -467,7 +467,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光耐半阴，较耐水湿；宜肥沃湿润酸性土，苗期需水肥充足。",
       "pokeRegions": [
         "huanan"
@@ -503,7 +503,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "中标价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -515,37 +515,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -582,7 +582,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光喜高温，耐旱忌积水；先花后叶，宜排水良好土壤，树干有瘤刺注意行人安全。",
       "pokeRegions": [
         "huanan"
@@ -618,7 +618,7 @@
         "min": 307,
         "max": 984,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "批发价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -630,37 +630,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 307,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 326,
           "quota": {
-            "seedling": 209,
-            "soil": 25,
-            "planting": 46,
-            "care": 27
+            "seedling": 221,
+            "soil": 33,
+            "planting": 52,
+            "care": 20
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 480,
           "quota": {
             "seedling": 326,
-            "soil": 38,
-            "planting": 72,
-            "care": 44
+            "soil": 48,
+            "planting": 77,
+            "care": 29
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 984,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 874,
           "quota": {
-            "seedling": 669,
-            "soil": 79,
-            "planting": 148,
-            "care": 88
+            "seedling": 595,
+            "soil": 87,
+            "planting": 140,
+            "care": 52
           }
         }
       },
@@ -697,7 +697,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光喜高温，不耐寒；宜排水良好土壤，花期前勿重剪，注意防治天牛。",
       "pokeRegions": [
         "huanan"
@@ -733,7 +733,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "中标价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -745,37 +745,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -804,7 +804,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜高温湿润，生长快；忌积水与低温，宜作行道树与风景树，注意防风与修枝。",
       "pokeRegions": [
         "huanan"
@@ -840,7 +840,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "中标价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -852,37 +852,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -919,7 +919,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光耐旱，忌积水；宜疏松排水好土壤，冬季控水，枝条折断易流乳汁需注意。",
       "pokeRegions": [
         "huanan"
@@ -955,7 +955,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "批发价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -967,37 +967,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -1025,7 +1025,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "杆径D16-22cm · 净杆高H2.4-3.2m · P2.4-3.0m（全冠熟货）",
       "careNotes": "喜光喜高温多湿，抗风性强；宜深厚肥沃土壤，移栽需带大土球并支撑。",
       "pokeRegions": [
         "huanan"
@@ -1061,7 +1061,7 @@
         "min": 371,
         "max": 1189,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "杆径D16-22cm · 净杆高H2.4-3.2m · P2.4-3.0m（全冠熟货）",
         "priceType": "批发价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -1073,37 +1073,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 371,
+          "spec": "净杆高H1.5-2.0m · P1.8-2.2m（袋苗/假植苗）",
+          "unitPrice": 394,
           "quota": {
-            "seedling": 252,
-            "soil": 30,
-            "planting": 56,
-            "care": 33
+            "seedling": 268,
+            "soil": 39,
+            "planting": 63,
+            "care": 24
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "杆径D16-22cm · 净杆高H2.4-3.2m · P2.4-3.0m（全冠熟货）",
           "unitPrice": 580,
           "quota": {
             "seedling": 394,
-            "soil": 46,
-            "planting": 87,
-            "care": 53
+            "soil": 58,
+            "planting": 93,
+            "care": 35
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 1189,
+          "spec": "杆径D24-30cm · 净杆高H3.5-4.5m · P3.2-3.8m（精品高杆阵列苗）",
+          "unitPrice": 1056,
           "quota": {
-            "seedling": 809,
-            "soil": 95,
-            "planting": 178,
-            "care": 107
+            "seedling": 718,
+            "soil": 106,
+            "planting": 169,
+            "care": 63
           }
         }
       },
@@ -1133,7 +1133,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "杆径D16-22cm · 净杆高H2.4-3.2m · P2.4-3.0m（全冠熟货）",
       "careNotes": "喜高温多湿，耐半阴较耐寒；宜肥沃湿润土壤，修剪老叶保持树冠整洁。",
       "pokeRegions": [
         "huanan"
@@ -1169,7 +1169,7 @@
         "min": 435,
         "max": 1394,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "杆径D16-22cm · 净杆高H2.4-3.2m · P2.4-3.0m（全冠熟货）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -1181,37 +1181,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 435,
+          "spec": "净杆高H1.5-2.0m · P1.8-2.2m（袋苗/假植苗）",
+          "unitPrice": 462,
           "quota": {
-            "seedling": 296,
-            "soil": 35,
-            "planting": 65,
-            "care": 39
+            "seedling": 314,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "杆径D16-22cm · 净杆高H2.4-3.2m · P2.4-3.0m（全冠熟货）",
           "unitPrice": 680,
           "quota": {
             "seedling": 462,
-            "soil": 54,
-            "planting": 102,
-            "care": 62
+            "soil": 68,
+            "planting": 109,
+            "care": 41
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 1394,
+          "spec": "杆径D24-30cm · 净杆高H3.5-4.5m · P3.2-3.8m（精品高杆阵列苗）",
+          "unitPrice": 1238,
           "quota": {
-            "seedling": 948,
-            "soil": 112,
-            "planting": 209,
-            "care": 125
+            "seedling": 842,
+            "soil": 124,
+            "planting": 198,
+            "care": 74
           }
         }
       },
@@ -1240,7 +1240,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "头径D45-55cm · 净杆高H2.2-2.8m · P3.5-4.2m（特选主景银海枣/大棕榈）",
       "careNotes": "喜光耐旱，较耐寒；宜排水良好土壤，移栽需带土球支撑，注意防治象甲。",
       "pokeRegions": [
         "huanan"
@@ -1276,7 +1276,7 @@
         "min": 3072,
         "max": 9840,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "头径D45-55cm · 净杆高H2.2-2.8m · P3.5-4.2m（特选主景银海枣/大棕榈）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -1288,37 +1288,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 3072,
+          "spec": "头径D35-42cm · 净杆高H1.6-2.0m · P2.8-3.4m",
+          "unitPrice": 3264,
           "quota": {
-            "seedling": 2089,
-            "soil": 246,
-            "planting": 461,
-            "care": 276
+            "seedling": 2220,
+            "soil": 326,
+            "planting": 522,
+            "care": 196
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "头径D45-55cm · 净杆高H2.2-2.8m · P3.5-4.2m（特选主景银海枣/大棕榈）",
           "unitPrice": 4800,
           "quota": {
             "seedling": 3264,
-            "soil": 384,
-            "planting": 720,
-            "care": 432
+            "soil": 480,
+            "planting": 768,
+            "care": 288
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 9840,
+          "spec": "头径D58-70cm · 净杆高H3.2-4.0m · P4.2-5.0m（地标级精品熟桩）",
+          "unitPrice": 8736,
           "quota": {
-            "seedling": 6691,
-            "soil": 787,
-            "planting": 1476,
-            "care": 886
+            "seedling": 5940,
+            "soil": 874,
+            "planting": 1398,
+            "care": 524
           }
         }
       },
@@ -1347,7 +1347,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
       "careNotes": "喜温暖湿润半阴，忌强光直射；越冬需10℃以上，保持较高空气湿度。",
       "pokeRegions": [
         "huanan"
@@ -1383,7 +1383,7 @@
         "min": 122,
         "max": 333,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -1395,37 +1395,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
-          "unitPrice": 122,
+          "spec": "H0.9-1.1m · P0.7-0.9m（多枝丛生苗）",
+          "unitPrice": 126,
           "quota": {
-            "seedling": 78,
-            "soil": 12,
+            "seedling": 79,
+            "soil": 13,
             "planting": 20,
-            "care": 12
+            "care": 14
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
           "unitPrice": 185,
           "quota": {
-            "seedling": 118,
+            "seedling": 117,
             "soil": 18,
             "planting": 30,
-            "care": 19
+            "care": 20
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 333,
+          "spec": "H1.7-2.2m · P1.4-1.8m（特选大丛骨架灌木）",
+          "unitPrice": 337,
           "quota": {
-            "seedling": 213,
-            "soil": 33,
-            "planting": 53,
-            "care": 34
+            "seedling": 212,
+            "soil": 34,
+            "planting": 54,
+            "care": 37
           }
         }
       },
@@ -1455,7 +1455,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜温暖湿润半阴，较耐寒；宜疏松肥沃酸性土，注意防风与修剪枯黄叶。",
       "pokeRegions": [
         "huanan"
@@ -1491,7 +1491,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "批发价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -1503,37 +1503,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -1563,7 +1563,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
       "careNotes": "喜光耐旱，忌积水；宜疏松排水好土壤，冬季防寒，注意防治介壳虫。",
       "pokeRegions": [
         "huanan"
@@ -1599,7 +1599,7 @@
         "min": 152,
         "max": 414,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
         "priceType": "行情价",
         "province": "河南",
         "climate": "华北温带",
@@ -1611,37 +1611,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
-          "unitPrice": 152,
+          "spec": "H0.9-1.1m · P0.7-0.9m（多枝丛生苗）",
+          "unitPrice": 156,
           "quota": {
-            "seedling": 97,
-            "soil": 15,
-            "planting": 24,
-            "care": 16
+            "seedling": 98,
+            "soil": 16,
+            "planting": 25,
+            "care": 17
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
           "unitPrice": 230,
           "quota": {
-            "seedling": 147,
+            "seedling": 145,
             "soil": 23,
             "planting": 37,
-            "care": 23
+            "care": 25
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 414,
+          "spec": "H1.7-2.2m · P1.4-1.8m（特选大丛骨架灌木）",
+          "unitPrice": 419,
           "quota": {
-            "seedling": 265,
-            "soil": 41,
-            "planting": 66,
-            "care": 42
+            "seedling": 264,
+            "soil": 42,
+            "planting": 67,
+            "care": 46
           }
         }
       },
@@ -1677,7 +1677,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+      "spec": "1加仑容器苗 · 地径D0.8-1.5cm · 藤长L1.2-1.8m",
       "careNotes": "喜光耐旱不耐寒，忌积水；控制浇水可促花，耐修剪，宜作花墙与造型。",
       "pokeRegions": [
         "huanan"
@@ -1713,7 +1713,7 @@
         "min": 20,
         "max": 56,
         "unit": "株",
-        "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+        "spec": "1加仑容器苗 · 地径D0.8-1.5cm · 藤长L1.2-1.8m",
         "priceType": "中标价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -1725,7 +1725,7 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "地径D1.5-2cm · 藤长L1.5-2.0m（容器苗）",
+          "spec": "容器杯苗 · 藤长L0.6-0.9m · 2-3分枝",
           "unitPrice": 20,
           "quota": {
             "seedling": 13,
@@ -1737,7 +1737,7 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+          "spec": "1加仑容器苗 · 地径D0.8-1.5cm · 藤长L1.2-1.8m",
           "unitPrice": 30,
           "quota": {
             "seedling": 19,
@@ -1749,13 +1749,13 @@
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "地径D4-6cm · 藤长L3.5-4.5m（多年老桩攀援苗）",
-          "unitPrice": 56,
+          "spec": "2加仑成品攀援苗 · 地径D1.6-2.4cm · 藤长L2.0-2.6m",
+          "unitPrice": 55,
           "quota": {
-            "seedling": 36,
+            "seedling": 34,
             "soil": 6,
             "planting": 9,
-            "care": 5
+            "care": 6
           }
         }
       },
@@ -1790,7 +1790,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
       "careNotes": "喜光耐半阴，喜温暖湿润；宜酸性土壤，花期长，注意防治红蜘蛛。",
       "pokeRegions": [
         "huanan"
@@ -1826,7 +1826,7 @@
         "min": 24,
         "max": 65,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
         "priceType": "批发价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -1838,7 +1838,7 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
+          "spec": "H0.35-0.45m · P0.30-0.40m（3-4分枝容器苗）",
           "unitPrice": 24,
           "quota": {
             "seedling": 15,
@@ -1850,24 +1850,24 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
           "unitPrice": 36,
           "quota": {
-            "seedling": 23,
+            "seedling": 22,
             "soil": 4,
             "planting": 6,
-            "care": 3
+            "care": 4
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 65,
+          "spec": "H0.80-1.00m · P0.70-0.85m（加密成景大丛苗）",
+          "unitPrice": 66,
           "quota": {
-            "seedling": 42,
-            "soil": 6,
-            "planting": 10,
+            "seedling": 41,
+            "soil": 7,
+            "planting": 11,
             "care": 7
           }
         }
@@ -1907,7 +1907,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.80-1.10m · P0.65-0.90m（精品多枝丛生花灌木）",
       "careNotes": "喜光喜温暖，耐修剪；宜肥沃排水好土壤，花期全年，注意防治蚜虫与煤污病。",
       "pokeRegions": [
         "huanan"
@@ -1943,7 +1943,7 @@
         "min": 45,
         "max": 122,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.80-1.10m · P0.65-0.90m（精品多枝丛生花灌木）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -1955,11 +1955,11 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
-          "unitPrice": 45,
+          "spec": "H0.55-0.75m · P0.45-0.60m（2加仑/多枝苗）",
+          "unitPrice": 46,
           "quota": {
             "seedling": 29,
-            "soil": 4,
+            "soil": 5,
             "planting": 7,
             "care": 5
           }
@@ -1967,25 +1967,25 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.80-1.10m · P0.65-0.90m（精品多枝丛生花灌木）",
           "unitPrice": 68,
           "quota": {
-            "seedling": 44,
+            "seedling": 43,
             "soil": 7,
             "planting": 11,
-            "care": 6
+            "care": 7
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 122,
+          "spec": "H1.20-1.50m · P1.00-1.25m（优选成景大冠灌木）",
+          "unitPrice": 124,
           "quota": {
             "seedling": 78,
             "soil": 12,
             "planting": 20,
-            "care": 12
+            "care": 14
           }
         }
       },
@@ -2013,7 +2013,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.80-1.10m · P0.65-0.90m（精品多枝丛生花灌木）",
       "careNotes": "喜温暖湿润半阴，忌强光；宜疏松肥沃土壤，修剪保持株形，汁液有毒注意防护。",
       "pokeRegions": [
         "huanan"
@@ -2049,7 +2049,7 @@
         "min": 38,
         "max": 104,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.80-1.10m · P0.65-0.90m（精品多枝丛生花灌木）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -2061,10 +2061,10 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
-          "unitPrice": 38,
+          "spec": "H0.55-0.75m · P0.45-0.60m（2加仑/多枝苗）",
+          "unitPrice": 39,
           "quota": {
-            "seedling": 24,
+            "seedling": 25,
             "soil": 4,
             "planting": 6,
             "care": 4
@@ -2073,7 +2073,7 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.80-1.10m · P0.65-0.90m（精品多枝丛生花灌木）",
           "unitPrice": 58,
           "quota": {
             "seedling": 37,
@@ -2085,13 +2085,13 @@
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 104,
+          "spec": "H1.20-1.50m · P1.00-1.25m（优选成景大冠灌木）",
+          "unitPrice": 106,
           "quota": {
-            "seedling": 67,
-            "soil": 10,
+            "seedling": 66,
+            "soil": 11,
             "planting": 17,
-            "care": 10
+            "care": 12
           }
         }
       },
@@ -2119,7 +2119,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
       "careNotes": "喜光喜温暖湿润，不耐寒；宜肥沃排水好土壤，保证光照叶色才鲜艳，汁液有毒。",
       "pokeRegions": [
         "huanan"
@@ -2155,7 +2155,7 @@
         "min": 26,
         "max": 72,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
         "priceType": "批发价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -2167,19 +2167,19 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
-          "unitPrice": 26,
+          "spec": "H0.35-0.45m · P0.30-0.40m（3-4分枝容器苗）",
+          "unitPrice": 27,
           "quota": {
             "seedling": 17,
             "soil": 3,
             "planting": 4,
-            "care": 2
+            "care": 3
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
           "unitPrice": 40,
           "quota": {
             "seedling": 26,
@@ -2191,13 +2191,13 @@
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 72,
+          "spec": "H0.80-1.00m · P0.70-0.85m（加密成景大丛苗）",
+          "unitPrice": 73,
           "quota": {
             "seedling": 46,
             "soil": 7,
             "planting": 12,
-            "care": 7
+            "care": 8
           }
         }
       },
@@ -2226,7 +2226,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
       "careNotes": "喜光耐半阴，喜温暖湿润；宜疏松肥沃土壤，花形似鸟，宜作花境焦点丛植。",
       "pokeRegions": [
         "huanan"
@@ -2262,7 +2262,7 @@
         "min": 50,
         "max": 103,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
         "priceType": "批发价",
         "province": "浙江",
         "climate": "华东暖温带",
@@ -2274,37 +2274,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 50,
+          "spec": "10cm营养杯苗 · P14-18cm · 16株/㎡",
+          "unitPrice": 46,
           "quota": {
-            "seedling": 29,
-            "soil": 7,
-            "planting": 9,
-            "care": 5
+            "seedling": 27,
+            "soil": 5,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
           "unitPrice": 68,
           "quota": {
             "seedling": 39,
-            "soil": 10,
-            "planting": 12,
-            "care": 7
+            "soil": 7,
+            "planting": 11,
+            "care": 11
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 103,
+          "spec": "1加仑满盆精品花境苗 · P28-35cm · H0.35-0.60m · 16株/㎡",
+          "unitPrice": 124,
           "quota": {
-            "seedling": 60,
-            "soil": 14,
-            "planting": 19,
-            "care": 10
+            "seedling": 72,
+            "soil": 12,
+            "planting": 20,
+            "care": 20
           }
         }
       },
@@ -2336,7 +2336,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+      "spec": "1加仑容器苗 · 地径D0.8-1.5cm · 藤长L1.2-1.8m",
       "careNotes": "喜光喜温暖，耐旱；宜排水良好土壤，需设支架攀援，花后修剪促分枝。",
       "pokeRegions": [
         "huanan"
@@ -2372,7 +2372,7 @@
         "min": 23,
         "max": 67,
         "unit": "株",
-        "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+        "spec": "1加仑容器苗 · 地径D0.8-1.5cm · 藤长L1.2-1.8m",
         "priceType": "批发价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -2384,37 +2384,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "地径D1.5-2cm · 藤长L1.5-2.0m（容器苗）",
-          "unitPrice": 23,
+          "spec": "容器杯苗 · 藤长L0.6-0.9m · 2-3分枝",
+          "unitPrice": 24,
           "quota": {
             "seedling": 15,
             "soil": 2,
             "planting": 4,
-            "care": 2
+            "care": 3
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+          "spec": "1加仑容器苗 · 地径D0.8-1.5cm · 藤长L1.2-1.8m",
           "unitPrice": 36,
           "quota": {
-            "seedling": 23,
+            "seedling": 22,
             "soil": 4,
             "planting": 6,
-            "care": 3
+            "care": 4
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "地径D4-6cm · 藤长L3.5-4.5m（多年老桩攀援苗）",
-          "unitPrice": 67,
+          "spec": "2加仑成品攀援苗 · 地径D1.6-2.4cm · 藤长L2.0-2.6m",
+          "unitPrice": 66,
           "quota": {
-            "seedling": 43,
+            "seedling": 41,
             "soil": 7,
             "planting": 11,
-            "care": 6
+            "care": 7
           }
         }
       },
@@ -2450,7 +2450,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+      "spec": "2加仑上架苗 · 地径D1.5-2.2cm · 藤长L1.6-2.2m",
       "careNotes": "喜光喜温暖，耐旱；花初白后转红且具芳香，需支架或攀附物，注意冬季防寒。",
       "pokeRegions": [
         "huanan"
@@ -2486,7 +2486,7 @@
         "min": 49,
         "max": 141,
         "unit": "株",
-        "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+        "spec": "2加仑上架苗 · 地径D1.5-2.2cm · 藤长L1.6-2.2m",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -2498,37 +2498,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "地径D1.5-2cm · 藤长L1.5-2.0m（容器苗）",
-          "unitPrice": 49,
+          "spec": "1加仑盆 · 藤长L0.8-1.2m · 2-3主蔓",
+          "unitPrice": 52,
           "quota": {
-            "seedling": 31,
+            "seedling": 33,
             "soil": 5,
             "planting": 8,
-            "care": 5
+            "care": 6
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "地径D2.5-3.5cm · 藤长L2.2-3.0m（上架成品苗）",
+          "spec": "2加仑上架苗 · 地径D1.5-2.2cm · 藤长L1.6-2.2m",
           "unitPrice": 76,
           "quota": {
-            "seedling": 49,
+            "seedling": 48,
             "soil": 8,
             "planting": 12,
-            "care": 7
+            "care": 8
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "地径D4-6cm · 藤长L3.5-4.5m（多年老桩攀援苗）",
-          "unitPrice": 141,
+          "spec": "5加仑成品拱门苗 · 地径D2.5-3.2cm · 藤长L2.5-3.2m",
+          "unitPrice": 138,
           "quota": {
-            "seedling": 90,
+            "seedling": 87,
             "soil": 14,
-            "planting": 23,
-            "care": 14
+            "planting": 22,
+            "care": 15
           }
         }
       },
@@ -2556,7 +2556,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
       "careNotes": "喜温暖湿润半阴，忌强光；保持较高空气湿度，宜林下、墙角与假山配置。",
       "pokeRegions": [
         "huanan"
@@ -2592,7 +2592,7 @@
         "min": 50,
         "max": 103,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -2604,37 +2604,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 50,
+          "spec": "10cm营养杯苗 · P14-18cm · 16株/㎡",
+          "unitPrice": 46,
           "quota": {
-            "seedling": 29,
-            "soil": 7,
-            "planting": 9,
-            "care": 5
+            "seedling": 27,
+            "soil": 5,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
           "unitPrice": 68,
           "quota": {
             "seedling": 39,
-            "soil": 10,
-            "planting": 12,
-            "care": 7
+            "soil": 7,
+            "planting": 11,
+            "care": 11
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 103,
+          "spec": "1加仑满盆精品花境苗 · P28-35cm · H0.35-0.60m · 16株/㎡",
+          "unitPrice": 124,
           "quota": {
-            "seedling": 60,
-            "soil": 14,
-            "planting": 19,
-            "care": 10
+            "seedling": 72,
+            "soil": 12,
+            "planting": 20,
+            "care": 20
           }
         }
       },
@@ -2663,7 +2663,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
       "careNotes": "喜半阴湿润，耐旱耐高温；扦插极易成活，生长迅速有入侵性，宜屋顶与林下地被。",
       "pokeRegions": [
         "huanan"
@@ -2699,7 +2699,7 @@
         "min": 48,
         "max": 99,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -2711,37 +2711,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 48,
+          "spec": "满铺草皮卷/混播坪 · H3-4cm（含3cm细砂找平层）",
+          "unitPrice": 44,
           "quota": {
-            "seedling": 28,
-            "soil": 7,
-            "planting": 9,
-            "care": 4
+            "seedling": 26,
+            "soil": 4,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
           "unitPrice": 65,
           "quota": {
-            "seedling": 38,
-            "soil": 9,
-            "planting": 12,
-            "care": 6
+            "seedling": 39,
+            "soil": 6,
+            "planting": 10,
+            "care": 10
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 99,
+          "spec": "果岭级高密精修草坪 · H2.5-3.5cm（含8cm硅砂透气排水坪床）",
+          "unitPrice": 118,
           "quota": {
-            "seedling": 57,
-            "soil": 14,
-            "planting": 18,
-            "care": 10
+            "seedling": 68,
+            "soil": 12,
+            "planting": 19,
+            "care": 19
           }
         }
       },
@@ -2777,7 +2777,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "2加仑精品盆 H0.7-1.1m · P0.45m · 9丛/㎡",
+      "spec": "2加仑精品饱满丛苗 · H0.6-1.0m · P0.40-0.50m · 9丛/㎡",
       "careNotes": "喜光耐旱耐瘠薄；宜作花境填充与观赏草，秋冬季保留枯草观姿，早春平茬。",
       "pokeRegions": [
         "huanan"
@@ -2813,7 +2813,7 @@
         "min": 49,
         "max": 105,
         "unit": "㎡",
-        "spec": "2加仑精品盆 H0.7-1.1m · P0.45m · 9丛/㎡",
+        "spec": "2加仑精品饱满丛苗 · H0.6-1.0m · P0.40-0.50m · 9丛/㎡",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -2825,37 +2825,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "1加仑盆 H0.4-0.6m · P0.3m · 9丛/㎡",
-          "unitPrice": 49,
+          "spec": "1加仑容器丛苗 · H0.4-0.6m · 6丛/㎡",
+          "unitPrice": 46,
           "quota": {
-            "seedling": 28,
-            "soil": 7,
-            "planting": 9,
-            "care": 5
+            "seedling": 27,
+            "soil": 5,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "2加仑精品盆 H0.7-1.1m · P0.45m · 9丛/㎡",
+          "spec": "2加仑精品饱满丛苗 · H0.6-1.0m · P0.40-0.50m · 9丛/㎡",
           "unitPrice": 68,
           "quota": {
             "seedling": 39,
-            "soil": 10,
-            "planting": 12,
-            "care": 7
+            "soil": 7,
+            "planting": 11,
+            "care": 11
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "3-5加仑熟货大丛 H1.0-1.5m · P0.65m · 6丛/㎡（即时成景）",
-          "unitPrice": 105,
+          "spec": "3-5加仑特选成型大丛 · H0.9-1.3m · P0.55-0.70m · 9丛/㎡",
+          "unitPrice": 124,
           "quota": {
-            "seedling": 61,
-            "soil": 15,
-            "planting": 19,
-            "care": 10
+            "seedling": 72,
+            "soil": 12,
+            "planting": 20,
+            "care": 20
           }
         }
       },
@@ -2890,7 +2890,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+      "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
       "careNotes": "喜温暖浅水环境，繁殖力强；宜水深0.1-0.4m，小水池需容器隔离防泛滥。",
       "pokeRegions": [
         "huanan"
@@ -2926,7 +2926,7 @@
         "min": 118,
         "max": 243,
         "unit": "㎡",
-        "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+        "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
         "priceType": "中标价",
         "province": "四川",
         "climate": "西南高原亚热带",
@@ -2938,37 +2938,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "营养钵苗 H0.3-0.5m · 9芽/㎡",
-          "unitPrice": 118,
+          "spec": "20cm水生营养钵苗 · 4-5盆/㎡",
+          "unitPrice": 109,
           "quota": {
-            "seedling": 68,
-            "soil": 17,
-            "planting": 21,
-            "care": 12
+            "seedling": 64,
+            "soil": 11,
+            "planting": 17,
+            "care": 17
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+          "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
           "unitPrice": 160,
           "quota": {
-            "seedling": 93,
-            "soil": 22,
-            "planting": 29,
-            "care": 16
+            "seedling": 92,
+            "soil": 16,
+            "planting": 26,
+            "care": 26
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "45cm套盆带蕾成景苗 H0.8-1.2m · 4盆/㎡（即装即开花）",
-          "unitPrice": 243,
+          "spec": "38cm大口径景观缸/定植盆带蕾熟苗 · 8盆/㎡",
+          "unitPrice": 291,
           "quota": {
-            "seedling": 141,
-            "soil": 34,
-            "planting": 44,
-            "care": 24
+            "seedling": 168,
+            "soil": 29,
+            "planting": 47,
+            "care": 47
           }
         }
       },
@@ -3001,7 +3001,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+      "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
       "careNotes": "喜光喜浅水，宜水深0-0.3m；与再力花、菖蒲组合营造滨水花境，冬季地上部枯萎。",
       "pokeRegions": [
         "huanan"
@@ -3037,7 +3037,7 @@
         "min": 130,
         "max": 268,
         "unit": "㎡",
-        "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+        "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
         "priceType": "中标价",
         "province": "四川",
         "climate": "西南高原亚热带",
@@ -3049,37 +3049,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "营养钵苗 H0.3-0.5m · 9芽/㎡",
-          "unitPrice": 130,
+          "spec": "20cm水生营养钵苗 · 4-5盆/㎡",
+          "unitPrice": 120,
           "quota": {
-            "seedling": 75,
-            "soil": 18,
-            "planting": 23,
-            "care": 14
+            "seedling": 70,
+            "soil": 12,
+            "planting": 19,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+          "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
           "unitPrice": 176,
           "quota": {
             "seedling": 102,
-            "soil": 25,
-            "planting": 32,
-            "care": 17
+            "soil": 18,
+            "planting": 28,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "45cm套盆带蕾成景苗 H0.8-1.2m · 4盆/㎡（即装即开花）",
-          "unitPrice": 268,
+          "spec": "38cm大口径景观缸/定植盆带蕾熟苗 · 8盆/㎡",
+          "unitPrice": 320,
           "quota": {
-            "seedling": 155,
-            "soil": 38,
-            "planting": 48,
-            "care": 27
+            "seedling": 186,
+            "soil": 32,
+            "planting": 51,
+            "care": 51
           }
         }
       },
@@ -3118,7 +3118,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+      "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
       "careNotes": "喜光喜肥，宜开阔水面与深厚淤泥；碗莲适合小池，注意控制水位与防治蚜虫。",
       "pokeRegions": [
         "huanan"
@@ -3154,7 +3154,7 @@
         "min": 47,
         "max": 97,
         "unit": "㎡",
-        "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+        "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
         "priceType": "信息价",
         "province": "山西",
         "climate": "华北温带",
@@ -3166,37 +3166,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "营养钵苗 H0.3-0.5m · 9芽/㎡",
-          "unitPrice": 47,
+          "spec": "20cm水生营养钵苗 · 4-5盆/㎡",
+          "unitPrice": 44,
           "quota": {
-            "seedling": 27,
-            "soil": 7,
-            "planting": 8,
-            "care": 5
+            "seedling": 26,
+            "soil": 4,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+          "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
           "unitPrice": 64,
           "quota": {
-            "seedling": 37,
-            "soil": 9,
-            "planting": 12,
-            "care": 6
+            "seedling": 38,
+            "soil": 6,
+            "planting": 10,
+            "care": 10
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "45cm套盆带蕾成景苗 H0.8-1.2m · 4盆/㎡（即装即开花）",
-          "unitPrice": 97,
+          "spec": "38cm大口径景观缸/定植盆带蕾熟苗 · 8盆/㎡",
+          "unitPrice": 116,
           "quota": {
-            "seedling": 56,
-            "soil": 14,
-            "planting": 17,
-            "care": 10
+            "seedling": 66,
+            "soil": 12,
+            "planting": 19,
+            "care": 19
           }
         }
       },
@@ -3230,7 +3230,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+      "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
       "careNotes": "喜光耐寒，宜静水与肥沃底泥；叶片浮水，昼开夜合，宜与荷花高低搭配。",
       "pokeRegions": [
         "huanan"
@@ -3266,7 +3266,7 @@
         "min": 47,
         "max": 97,
         "unit": "㎡",
-        "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+        "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
         "priceType": "信息价",
         "province": "山西",
         "climate": "华北温带",
@@ -3278,37 +3278,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "营养钵苗 H0.3-0.5m · 9芽/㎡",
-          "unitPrice": 47,
+          "spec": "20cm水生营养钵苗 · 4-5盆/㎡",
+          "unitPrice": 44,
           "quota": {
-            "seedling": 27,
-            "soil": 7,
-            "planting": 8,
-            "care": 5
+            "seedling": 26,
+            "soil": 4,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+          "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
           "unitPrice": 64,
           "quota": {
-            "seedling": 37,
-            "soil": 9,
-            "planting": 12,
-            "care": 6
+            "seedling": 38,
+            "soil": 6,
+            "planting": 10,
+            "care": 10
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "45cm套盆带蕾成景苗 H0.8-1.2m · 4盆/㎡（即装即开花）",
-          "unitPrice": 97,
+          "spec": "38cm大口径景观缸/定植盆带蕾熟苗 · 8盆/㎡",
+          "unitPrice": 116,
           "quota": {
-            "seedling": 56,
-            "soil": 14,
-            "planting": 17,
-            "care": 10
+            "seedling": 66,
+            "soil": 12,
+            "planting": 19,
+            "care": 19
           }
         }
       },
@@ -3338,7 +3338,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光稍耐阴，耐水湿耐旱；宜深厚肥沃土壤，树形端正，宜作行道树与庭荫树。",
       "pokeRegions": [
         "xinan"
@@ -3374,7 +3374,7 @@
         "min": 232,
         "max": 742,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "信息价",
         "province": "云南",
         "climate": "西南高原亚热带",
@@ -3386,37 +3386,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 232,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 246,
           "quota": {
-            "seedling": 158,
-            "soil": 19,
-            "planting": 35,
-            "care": 20
+            "seedling": 167,
+            "soil": 25,
+            "planting": 39,
+            "care": 15
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 362,
           "quota": {
             "seedling": 246,
-            "soil": 29,
-            "planting": 54,
-            "care": 33
+            "soil": 36,
+            "planting": 58,
+            "care": 22
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 742,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 659,
           "quota": {
-            "seedling": 505,
-            "soil": 59,
-            "planting": 111,
-            "care": 67
+            "seedling": 448,
+            "soil": 66,
+            "planting": 105,
+            "care": 40
           }
         }
       },
@@ -3446,7 +3446,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
       "careNotes": "喜光喜温暖湿润，深根性长寿；宜肥沃深厚酸性土，不耐水湿，枝叶具樟香。",
       "pokeRegions": [
         "xinan"
@@ -3482,7 +3482,7 @@
         "min": 736,
         "max": 2358,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -3494,37 +3494,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 736,
+          "spec": "Φ9-10cm · H3.6-4.2m · P2.4-2.8m",
+          "unitPrice": 782,
           "quota": {
-            "seedling": 500,
-            "soil": 59,
-            "planting": 110,
-            "care": 67
+            "seedling": 532,
+            "soil": 78,
+            "planting": 125,
+            "care": 47
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
           "unitPrice": 1150,
           "quota": {
             "seedling": 782,
-            "soil": 92,
-            "planting": 172,
-            "care": 104
+            "soil": 115,
+            "planting": 184,
+            "care": 69
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 2358,
+          "spec": "Φ15-17cm · H5.2-6.0m · P3.8-4.5m（特选饱满大冠乔木）",
+          "unitPrice": 2093,
           "quota": {
-            "seedling": 1603,
-            "soil": 189,
-            "planting": 354,
-            "care": 212
+            "seedling": 1423,
+            "soil": 209,
+            "planting": 335,
+            "care": 126
           }
         }
       },
@@ -3560,7 +3560,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光喜温暖湿润，不耐寒；宜深厚肥沃排水好土壤，为昆明著名观花行道树。",
       "pokeRegions": [
         "xinan"
@@ -3596,7 +3596,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "中标价",
         "province": "广东",
         "climate": "华南亚热带",
@@ -3608,37 +3608,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -3667,7 +3667,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光耐干旱瘠薄，适应性强；宜酸性土壤，荒山绿化先锋树种，注意防火。",
       "pokeRegions": [
         "xinan"
@@ -3703,7 +3703,7 @@
         "min": 271,
         "max": 867,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "信息价",
         "province": "云南",
         "climate": "西南高原亚热带",
@@ -3715,37 +3715,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 271,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 288,
           "quota": {
-            "seedling": 184,
-            "soil": 22,
-            "planting": 41,
-            "care": 24
+            "seedling": 196,
+            "soil": 29,
+            "planting": 46,
+            "care": 17
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 423,
           "quota": {
             "seedling": 288,
-            "soil": 34,
-            "planting": 63,
-            "care": 38
+            "soil": 42,
+            "planting": 68,
+            "care": 25
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 867,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 770,
           "quota": {
-            "seedling": 590,
-            "soil": 69,
-            "planting": 130,
-            "care": 78
+            "seedling": 524,
+            "soil": 77,
+            "planting": 123,
+            "care": 46
           }
         }
       },
@@ -3773,7 +3773,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H3.5-4.0m · P2.5-3.0m（精品全冠苗）",
+      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
       "careNotes": "喜光喜温凉湿润，耐寒；能适应多种土壤，宜高海拔庭园与风景林配置。",
       "pokeRegions": [
         "xinan"
@@ -3809,7 +3809,7 @@
         "min": 845,
         "max": 2432,
         "unit": "株",
-        "spec": "H3.5-4.0m · P2.5-3.0m（精品全冠苗）",
+        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -3821,37 +3821,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H2.5-3.0m · P1.8-2.2m（全冠带土球）",
-          "unitPrice": 845,
+          "spec": "Φ9-10cm · H3.6-4.2m · P2.4-2.8m",
+          "unitPrice": 870,
           "quota": {
-            "seedling": 575,
-            "soil": 68,
-            "planting": 127,
-            "care": 75
+            "seedling": 592,
+            "soil": 87,
+            "planting": 139,
+            "care": 52
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H3.5-4.0m · P2.5-3.0m（精品全冠苗）",
+          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
           "unitPrice": 1280,
           "quota": {
             "seedling": 870,
-            "soil": 102,
-            "planting": 192,
-            "care": 116
+            "soil": 128,
+            "planting": 205,
+            "care": 77
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H4.5-5.5m · P3.2-4.0m（特选骨架大苗）",
-          "unitPrice": 2432,
+          "spec": "Φ15-17cm · H5.2-6.0m · P3.8-4.5m（特选饱满大冠乔木）",
+          "unitPrice": 2330,
           "quota": {
-            "seedling": 1654,
-            "soil": 195,
-            "planting": 365,
-            "care": 218
+            "seedling": 1584,
+            "soil": 233,
+            "planting": 373,
+            "care": 140
           }
         }
       },
@@ -3881,7 +3881,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "H2.0-2.5m · P1.3-1.6m（标准工程全冠中苗）",
       "careNotes": "喜光耐旱耐瘠薄，抗污染；宜排水良好土壤，耐修剪，常用于陵园与绿篱。",
       "pokeRegions": [
         "xinan"
@@ -3917,7 +3917,7 @@
         "min": 224,
         "max": 717,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "H2.0-2.5m · P1.3-1.6m（标准工程全冠中苗）",
         "priceType": "信息价",
         "province": "北京",
         "climate": "华北温带",
@@ -3929,37 +3929,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 224,
+          "spec": "H1.5-1.8m · P0.9-1.2m（常规中小苗）",
+          "unitPrice": 238,
           "quota": {
-            "seedling": 152,
-            "soil": 18,
-            "planting": 34,
-            "care": 20
+            "seedling": 162,
+            "soil": 24,
+            "planting": 38,
+            "care": 14
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "H2.0-2.5m · P1.3-1.6m（标准工程全冠中苗）",
           "unitPrice": 350,
           "quota": {
             "seedling": 238,
-            "soil": 28,
-            "planting": 52,
-            "care": 32
+            "soil": 35,
+            "planting": 56,
+            "care": 21
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 717,
+          "spec": "H2.8-3.4m · P1.8-2.2m（优选大中苗）",
+          "unitPrice": 637,
           "quota": {
-            "seedling": 488,
-            "soil": 57,
-            "planting": 108,
-            "care": 64
+            "seedling": 433,
+            "soil": 64,
+            "planting": 102,
+            "care": 38
           }
         }
       },
@@ -3991,7 +3991,7 @@
         ],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
       "careNotes": "喜光喜温暖，耐旱耐水湿；秋叶红艳，宜作秋色叶树，注意根系较浅需防风。",
       "pokeRegions": [
         "xinan"
@@ -4027,7 +4027,7 @@
         "min": 640,
         "max": 2050,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
         "priceType": "中标价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -4039,37 +4039,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 640,
+          "spec": "Φ9-10cm · H3.6-4.2m · P2.4-2.8m",
+          "unitPrice": 680,
           "quota": {
-            "seedling": 435,
-            "soil": 51,
-            "planting": 96,
-            "care": 58
+            "seedling": 462,
+            "soil": 68,
+            "planting": 109,
+            "care": 41
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m（标准一级全冠乔木）",
           "unitPrice": 1000,
           "quota": {
             "seedling": 680,
-            "soil": 80,
-            "planting": 150,
-            "care": 90
+            "soil": 100,
+            "planting": 160,
+            "care": 60
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 2050,
+          "spec": "Φ15-17cm · H5.2-6.0m · P3.8-4.5m（特选饱满大冠乔木）",
+          "unitPrice": 1820,
           "quota": {
-            "seedling": 1394,
-            "soil": 164,
-            "planting": 308,
-            "care": 184
+            "seedling": 1238,
+            "soil": 182,
+            "planting": 291,
+            "care": 109
           }
         }
       },
@@ -4101,7 +4101,7 @@
         ],
         "source": "regional-reference"
       },
-      "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+      "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m（精品全冠庭院树）",
       "careNotes": "喜光耐半阴，忌烈日暴晒与积水；宜疏松肥沃微酸性土，为著名观叶小乔木。",
       "pokeRegions": [
         "xinan"
@@ -4137,7 +4137,7 @@
         "min": 664,
         "max": 1991,
         "unit": "株",
-        "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+        "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m（精品全冠庭院树）",
         "priceType": "中标价",
         "province": "江西",
         "climate": "华中过渡",
@@ -4149,37 +4149,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "D6-8cm · H2.2-2.6m · P1.6-2.0m",
-          "unitPrice": 664,
+          "spec": "D6-7cm · H2.2-2.6m · P1.6-2.0m",
+          "unitPrice": 694,
           "quota": {
-            "seedling": 452,
-            "soil": 53,
-            "planting": 100,
-            "care": 59
+            "seedling": 472,
+            "soil": 69,
+            "planting": 111,
+            "care": 42
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+          "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m（精品全冠庭院树）",
           "unitPrice": 1021,
           "quota": {
-            "seedling": 694,
-            "soil": 82,
-            "planting": 153,
-            "care": 92
+            "seedling": 695,
+            "soil": 102,
+            "planting": 163,
+            "care": 61
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "D12-15cm · H3.5-4.5m · P3.0-3.8m（特选精品冠）",
-          "unitPrice": 1991,
+          "spec": "D11-13cm · H3.5-4.2m · P2.8-3.4m（特选大冠主景苗）",
+          "unitPrice": 1858,
           "quota": {
-            "seedling": 1354,
-            "soil": 159,
-            "planting": 299,
-            "care": 179
+            "seedling": 1264,
+            "soil": 186,
+            "planting": 297,
+            "care": 111
           }
         }
       },
@@ -4211,7 +4211,7 @@
         ],
         "source": "regional-reference"
       },
-      "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+      "spec": "D6-8cm · H2.4-3.0m · P1.8-2.3m（标准工程全冠苗）",
       "careNotes": "喜光耐半阴，忌西晒与积水；宜湿润排水好土壤，秋色叶绚丽，宜庭园孤植。",
       "pokeRegions": [
         "xinan"
@@ -4247,7 +4247,7 @@
         "min": 247,
         "max": 741,
         "unit": "株",
-        "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+        "spec": "D6-8cm · H2.4-3.0m · P1.8-2.3m（标准工程全冠苗）",
         "priceType": "行情价",
         "province": "湖北",
         "climate": "华中过渡",
@@ -4259,37 +4259,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "D6-8cm · H2.2-2.6m · P1.6-2.0m",
-          "unitPrice": 247,
+          "spec": "D4.5-5.5cm · H1.8-2.2m · P1.3-1.6m",
+          "unitPrice": 258,
           "quota": {
-            "seedling": 168,
-            "soil": 20,
-            "planting": 37,
-            "care": 22
+            "seedling": 176,
+            "soil": 26,
+            "planting": 41,
+            "care": 15
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+          "spec": "D6-8cm · H2.4-3.0m · P1.8-2.3m（标准工程全冠苗）",
           "unitPrice": 380,
           "quota": {
             "seedling": 258,
-            "soil": 30,
-            "planting": 57,
-            "care": 35
+            "soil": 38,
+            "planting": 61,
+            "care": 23
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "D12-15cm · H3.5-4.5m · P3.0-3.8m（特选精品冠）",
-          "unitPrice": 741,
+          "spec": "D9-11cm · H3.0-3.6m · P2.4-2.9m（优选饱满树冠）",
+          "unitPrice": 692,
           "quota": {
-            "seedling": 504,
-            "soil": 59,
+            "seedling": 470,
+            "soil": 69,
             "planting": 111,
-            "care": 67
+            "care": 42
           }
         }
       },
@@ -4321,7 +4321,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+      "spec": "D4.5-6cm · H2.0-2.5m · P1.4-1.8m（常规工程直生苗）",
       "careNotes": "喜光喜温暖湿润，忌积水；宜深厚肥沃砂壤土，花期怕大风与霜冻，注意防治蚜虫。",
       "pokeRegions": [
         "xinan"
@@ -4357,7 +4357,7 @@
         "min": 209,
         "max": 628,
         "unit": "株",
-        "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+        "spec": "D4.5-6cm · H2.0-2.5m · P1.4-1.8m（常规工程直生苗）",
         "priceType": "信息价",
         "province": "云南",
         "climate": "西南高原亚热带",
@@ -4369,37 +4369,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "D6-8cm · H2.2-2.6m · P1.6-2.0m",
-          "unitPrice": 209,
+          "spec": "D3-4cm · H1.5-1.8m · P1.0-1.3m",
+          "unitPrice": 219,
           "quota": {
-            "seedling": 142,
-            "soil": 17,
-            "planting": 31,
-            "care": 19
+            "seedling": 149,
+            "soil": 22,
+            "planting": 35,
+            "care": 13
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+          "spec": "D4.5-6cm · H2.0-2.5m · P1.4-1.8m（常规工程直生苗）",
           "unitPrice": 322,
           "quota": {
             "seedling": 219,
-            "soil": 26,
-            "planting": 48,
-            "care": 29
+            "soil": 32,
+            "planting": 52,
+            "care": 19
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "D12-15cm · H3.5-4.5m · P3.0-3.8m（特选精品冠）",
-          "unitPrice": 628,
+          "spec": "D7-8cm · H2.6-3.2m · P1.9-2.4m（优选成景中大苗）",
+          "unitPrice": 586,
           "quota": {
-            "seedling": 427,
-            "soil": 50,
+            "seedling": 398,
+            "soil": 59,
             "planting": 94,
-            "care": 57
+            "care": 35
           }
         }
       },
@@ -4434,7 +4434,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+      "spec": "D6-8cm · H2.4-3.0m · P1.8-2.3m（标准工程全冠苗）",
       "careNotes": "喜光不耐阴，喜温暖湿润，忌水涝；宜深厚肥沃排水好土壤，花梗下垂花色粉红。",
       "pokeRegions": [
         "xinan"
@@ -4470,7 +4470,7 @@
         "min": 299,
         "max": 897,
         "unit": "株",
-        "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+        "spec": "D6-8cm · H2.4-3.0m · P1.8-2.3m（标准工程全冠苗）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -4482,37 +4482,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "D6-8cm · H2.2-2.6m · P1.6-2.0m",
-          "unitPrice": 299,
+          "spec": "D4.5-5.5cm · H1.8-2.2m · P1.3-1.6m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 203,
-            "soil": 24,
-            "planting": 45,
-            "care": 27
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "D8-10cm · H2.8-3.5m · P2.2-2.8m",
+          "spec": "D6-8cm · H2.4-3.0m · P1.8-2.3m（标准工程全冠苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "D12-15cm · H3.5-4.5m · P3.0-3.8m（特选精品冠）",
-          "unitPrice": 897,
+          "spec": "D9-11cm · H3.0-3.6m · P2.4-2.9m（优选饱满树冠）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 610,
-            "soil": 72,
-            "planting": 135,
-            "care": 80
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -4544,7 +4544,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光稍耐阴，先花后叶；宜肥沃排水好微酸性土，花期怕晚霜，注意防治天牛。",
       "pokeRegions": [
         "xinan"
@@ -4580,7 +4580,7 @@
         "min": 266,
         "max": 851,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "信息价",
         "province": "云南",
         "climate": "西南高原亚热带",
@@ -4593,37 +4593,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 266,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 282,
           "quota": {
-            "seedling": 181,
-            "soil": 21,
-            "planting": 40,
-            "care": 24
+            "seedling": 192,
+            "soil": 28,
+            "planting": 45,
+            "care": 17
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 415,
           "quota": {
             "seedling": 282,
-            "soil": 33,
-            "planting": 62,
-            "care": 38
+            "soil": 42,
+            "planting": 66,
+            "care": 25
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 851,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 755,
           "quota": {
-            "seedling": 579,
-            "soil": 68,
-            "planting": 128,
-            "care": 76
+            "seedling": 513,
+            "soil": 76,
+            "planting": 121,
+            "care": 45
           }
         }
       },
@@ -4653,7 +4653,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜光稍耐阴，耐旱耐修剪；宜肥沃排水好土壤，新叶红艳，秋果红色。",
       "pokeRegions": [
         "xinan"
@@ -4689,7 +4689,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -4701,37 +4701,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -4759,7 +4759,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "P1.0-1.2m · H0.9-1.1m（精品加密球）",
+      "spec": "D5-6cm · H1.6-2.0m · P1.2-1.5m（精品全冠大花灌木）",
       "careNotes": "喜光耐半阴，耐修剪；新叶鲜红，宜作绿篱与色块，注意防治叶斑病与红蜘蛛。",
       "pokeRegions": [
         "xinan"
@@ -4795,7 +4795,7 @@
         "min": 174,
         "max": 518,
         "unit": "株",
-        "spec": "P1.0-1.2m · H0.9-1.1m（精品加密球）",
+        "spec": "D5-6cm · H1.6-2.0m · P1.2-1.5m（精品全冠大花灌木）",
         "priceType": "中标价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -4807,37 +4807,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "P0.8m · H0.7-0.8m（规整修剪球）",
-          "unitPrice": 174,
+          "spec": "D3.5-4.5cm · H1.2-1.5m · P1.0-1.2m",
+          "unitPrice": 190,
           "quota": {
-            "seedling": 111,
-            "soil": 17,
-            "planting": 28,
-            "care": 18
+            "seedling": 120,
+            "soil": 19,
+            "planting": 30,
+            "care": 21
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "P1.0-1.2m · H0.9-1.1m（精品加密球）",
+          "spec": "D5-6cm · H1.6-2.0m · P1.2-1.5m（精品全冠大花灌木）",
           "unitPrice": 280,
           "quota": {
-            "seedling": 179,
+            "seedling": 176,
             "soil": 28,
             "planting": 45,
-            "care": 28
+            "care": 31
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "P1.5m · H1.3-1.5m（特选熟货大球）",
-          "unitPrice": 518,
+          "spec": "D7-8cm · H2.0-2.5m · P1.6-2.0m（特选老桩主景花灌木）",
+          "unitPrice": 510,
           "quota": {
-            "seedling": 332,
-            "soil": 52,
-            "planting": 83,
-            "care": 51
+            "seedling": 321,
+            "soil": 51,
+            "planting": 82,
+            "care": 56
           }
         }
       },
@@ -4872,7 +4872,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
       "careNotes": "喜半阴湿润，忌强光与积水；宜疏松肥沃酸性土，花期长，注意防治茶尺蠖。",
       "pokeRegions": [
         "xinan"
@@ -4908,7 +4908,7 @@
         "min": 24,
         "max": 65,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
         "priceType": "中标价",
         "province": "四川",
         "climate": "西南高原亚热带",
@@ -4920,7 +4920,7 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
+          "spec": "H0.35-0.45m · P0.30-0.40m（3-4分枝容器苗）",
           "unitPrice": 24,
           "quota": {
             "seedling": 15,
@@ -4932,24 +4932,24 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
           "unitPrice": 36,
           "quota": {
-            "seedling": 23,
+            "seedling": 22,
             "soil": 4,
             "planting": 6,
-            "care": 3
+            "care": 4
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 65,
+          "spec": "H0.80-1.00m · P0.70-0.85m（加密成景大丛苗）",
+          "unitPrice": 66,
           "quota": {
-            "seedling": 42,
-            "soil": 6,
-            "planting": 10,
+            "seedling": 41,
+            "soil": 7,
+            "planting": 11,
             "care": 7
           }
         }
@@ -4982,7 +4982,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
       "careNotes": "喜半阴湿润凉爽，忌强光积水；宜疏松酸性土壤，西南山地常见，花期繁花满枝。",
       "pokeRegions": [
         "xinan"
@@ -5018,7 +5018,7 @@
         "min": 24,
         "max": 65,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -5030,7 +5030,7 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
+          "spec": "H0.35-0.45m · P0.30-0.40m（3-4分枝容器苗）",
           "unitPrice": 24,
           "quota": {
             "seedling": 15,
@@ -5042,24 +5042,24 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
           "unitPrice": 36,
           "quota": {
-            "seedling": 23,
+            "seedling": 22,
             "soil": 4,
             "planting": 6,
-            "care": 3
+            "care": 4
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 65,
+          "spec": "H0.80-1.00m · P0.70-0.85m（加密成景大丛苗）",
+          "unitPrice": 66,
           "quota": {
-            "seedling": 42,
-            "soil": 6,
-            "planting": 10,
+            "seedling": 41,
+            "soil": 7,
+            "planting": 11,
             "care": 7
           }
         }
@@ -5092,7 +5092,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+      "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
       "careNotes": "喜凉爽湿润半阴，耐寒；宜酸性土壤，云南高山特有杜鹃，花序顶生红色，宜庭院孤植。",
       "pokeRegions": [
         "xinan"
@@ -5128,7 +5128,7 @@
         "min": 294,
         "max": 943,
         "unit": "株",
-        "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+        "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -5140,37 +5140,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "Φ8-10cm · H3.2-3.8m · P2.2-2.6m",
-          "unitPrice": 294,
+          "spec": "Φ5-6cm · H2.4-3.0m · P1.5-1.8m",
+          "unitPrice": 313,
           "quota": {
-            "seedling": 200,
-            "soil": 24,
-            "planting": 44,
-            "care": 26
+            "seedling": 213,
+            "soil": 31,
+            "planting": 50,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "Φ12-14cm · H4.2-5.0m · P3.0-3.5m",
+          "spec": "Φ7-9cm · H3.2-3.8m · P2.0-2.5m（常规中小规格工程苗）",
           "unitPrice": 460,
           "quota": {
-            "seedling": 313,
-            "soil": 37,
-            "planting": 69,
-            "care": 41
+            "seedling": 312,
+            "soil": 46,
+            "planting": 74,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "Φ16-18cm · H5.5-6.5m · P4.0-4.8m（特选全冠骨架树）",
-          "unitPrice": 943,
+          "spec": "Φ10-12cm · H4.0-4.6m · P2.6-3.2m（优选成景乔木）",
+          "unitPrice": 837,
           "quota": {
-            "seedling": 641,
-            "soil": 75,
-            "planting": 141,
-            "care": 86
+            "seedling": 569,
+            "soil": 84,
+            "planting": 134,
+            "care": 50
           }
         }
       },
@@ -5202,7 +5202,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "P1.0-1.2m · H0.9-1.1m（精品加密球）",
+      "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
       "careNotes": "喜光耐半阴，抗污染耐修剪；宜肥沃排水好土壤，花具芳香，秋果开裂露红种。",
       "pokeRegions": [
         "xinan"
@@ -5238,7 +5238,7 @@
         "min": 15,
         "max": 43,
         "unit": "株",
-        "spec": "P1.0-1.2m · H0.9-1.1m（精品加密球）",
+        "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -5250,37 +5250,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "P0.8m · H0.7-0.8m（规整修剪球）",
-          "unitPrice": 15,
+          "spec": "H0.35-0.45m · P0.30-0.40m（3-4分枝容器苗）",
+          "unitPrice": 16,
           "quota": {
-            "seedling": 10,
+            "seedling": 9,
             "soil": 2,
-            "planting": 2,
-            "care": 1
+            "planting": 3,
+            "care": 2
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "P1.0-1.2m · H0.9-1.1m（精品加密球）",
+          "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
           "unitPrice": 23,
           "quota": {
-            "seedling": 15,
+            "seedling": 14,
             "soil": 2,
             "planting": 4,
-            "care": 2
+            "care": 3
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "P1.5m · H1.3-1.5m（特选熟货大球）",
-          "unitPrice": 43,
+          "spec": "H0.80-1.00m · P0.70-0.85m（加密成景大丛苗）",
+          "unitPrice": 42,
           "quota": {
-            "seedling": 28,
+            "seedling": 26,
             "soil": 4,
             "planting": 7,
-            "care": 4
+            "care": 5
           }
         }
       },
@@ -5313,7 +5313,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
       "careNotes": "喜半阴温暖湿润，忌烈日；宜肥沃微酸性土，花小而芳香，宜庭院与花境配置。",
       "pokeRegions": [
         "xinan"
@@ -5349,7 +5349,7 @@
         "min": 145,
         "max": 396,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -5361,37 +5361,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
-          "unitPrice": 145,
+          "spec": "H0.9-1.1m · P0.7-0.9m（多枝丛生苗）",
+          "unitPrice": 150,
           "quota": {
-            "seedling": 93,
-            "soil": 14,
-            "planting": 23,
-            "care": 15
+            "seedling": 95,
+            "soil": 15,
+            "planting": 24,
+            "care": 16
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H1.2-1.6m · P1.0-1.3m（工程精品丰满丛生冠）",
           "unitPrice": 220,
           "quota": {
-            "seedling": 141,
+            "seedling": 139,
             "soil": 22,
             "planting": 35,
-            "care": 22
+            "care": 24
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 396,
+          "spec": "H1.7-2.2m · P1.4-1.8m（特选大丛骨架灌木）",
+          "unitPrice": 400,
           "quota": {
-            "seedling": 253,
+            "seedling": 252,
             "soil": 40,
-            "planting": 63,
-            "care": 40
+            "planting": 64,
+            "care": 44
           }
         }
       },
@@ -5421,7 +5421,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "杆径D2.5-3.5cm · H3.2-4.0m · 8杆/丛（含隔根板）",
+      "spec": "2加仑精品盆 · H0.35-0.45m · P0.35-0.45m（密实色叶矮丛）",
       "careNotes": "喜半阴湿润，耐寒；宜肥沃排水好土壤，秋冬叶红果红，全株有毒需注意。",
       "pokeRegions": [
         "xinan"
@@ -5457,7 +5457,7 @@
         "min": 26,
         "max": 63,
         "unit": "株",
-        "spec": "杆径D2.5-3.5cm · H3.2-4.0m · 8杆/丛（含隔根板）",
+        "spec": "2加仑精品盆 · H0.35-0.45m · P0.35-0.45m（密实色叶矮丛）",
         "priceType": "信息价",
         "province": "四川",
         "climate": "西南高原亚热带",
@@ -5469,19 +5469,19 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "杆径D1.5-2cm · H2.2-2.8m · 5杆/丛",
+          "spec": "1加仑容器苗 · H0.25-0.35m · P0.25-0.35m",
           "unitPrice": 26,
           "quota": {
-            "seedling": 17,
+            "seedling": 16,
             "soil": 3,
             "planting": 4,
-            "care": 2
+            "care": 3
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "杆径D2.5-3.5cm · H3.2-4.0m · 8杆/丛（含隔根板）",
+          "spec": "2加仑精品盆 · H0.35-0.45m · P0.35-0.45m（密实色叶矮丛）",
           "unitPrice": 38,
           "quota": {
             "seedling": 24,
@@ -5493,13 +5493,13 @@
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "杆径D3.5-4.5cm · H4.2-5.0m · 12杆/丛（成景竹丛）",
-          "unitPrice": 63,
+          "spec": "5加仑大丛 · H0.50-0.65m · P0.50-0.60m（满冠红叶球丛）",
+          "unitPrice": 69,
           "quota": {
-            "seedling": 40,
-            "soil": 6,
-            "planting": 10,
-            "care": 7
+            "seedling": 43,
+            "soil": 7,
+            "planting": 11,
+            "care": 8
           }
         }
       },
@@ -5534,7 +5534,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
       "careNotes": "喜半阴湿润，喜酸性土，忌积水碱土；花白芳香，注意防治黄化病与煤污病。",
       "pokeRegions": [
         "xinan"
@@ -5570,7 +5570,7 @@
         "min": 24,
         "max": 65,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -5582,7 +5582,7 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
+          "spec": "H0.35-0.45m · P0.30-0.40m（3-4分枝容器苗）",
           "unitPrice": 24,
           "quota": {
             "seedling": 15,
@@ -5594,24 +5594,24 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
           "unitPrice": 36,
           "quota": {
-            "seedling": 23,
+            "seedling": 22,
             "soil": 4,
             "planting": 6,
-            "care": 3
+            "care": 4
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 65,
+          "spec": "H0.80-1.00m · P0.70-0.85m（加密成景大丛苗）",
+          "unitPrice": 66,
           "quota": {
-            "seedling": 42,
-            "soil": 6,
-            "planting": 10,
+            "seedling": 41,
+            "soil": 7,
+            "planting": 11,
             "care": 7
           }
         }
@@ -5646,7 +5646,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+      "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
       "careNotes": "喜光喜温暖湿润，不耐寒；宜疏松肥沃土壤，花芳香浓郁，花期勤施薄肥。",
       "pokeRegions": [
         "xinan"
@@ -5682,7 +5682,7 @@
         "min": 32,
         "max": 86,
         "unit": "株",
-        "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+        "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -5694,10 +5694,10 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "H0.6-0.8m · P0.5-0.7m（容器丛生苗）",
-          "unitPrice": 32,
+          "spec": "H0.35-0.45m · P0.30-0.40m（3-4分枝容器苗）",
+          "unitPrice": 33,
           "quota": {
-            "seedling": 20,
+            "seedling": 21,
             "soil": 3,
             "planting": 5,
             "care": 4
@@ -5706,25 +5706,25 @@
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "H1.0-1.4m · P0.9-1.2m（工程精品丛生）",
+          "spec": "H0.50-0.70m · P0.45-0.60m（5分枝以上精品丛生苗）",
           "unitPrice": 48,
           "quota": {
-            "seedling": 31,
+            "seedling": 30,
             "soil": 5,
             "planting": 8,
-            "care": 4
+            "care": 5
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "H1.5-2.0m · P1.4-1.8m（特选满冠主景灌木）",
-          "unitPrice": 86,
+          "spec": "H0.80-1.00m · P0.70-0.85m（加密成景大丛苗）",
+          "unitPrice": 87,
           "quota": {
-            "seedling": 55,
+            "seedling": 54,
             "soil": 9,
             "planting": 14,
-            "care": 8
+            "care": 10
           }
         }
       },
@@ -5753,7 +5753,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
       "careNotes": "喜半阴湿润，耐旱耐阴；宜疏松肥沃土壤，常用作林下与阴湿地被，管理粗放。",
       "pokeRegions": [
         "xinan"
@@ -5789,7 +5789,7 @@
         "min": 130,
         "max": 268,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -5801,37 +5801,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 130,
+          "spec": "满铺草皮卷/混播坪 · H3-4cm（含3cm细砂找平层）",
+          "unitPrice": 120,
           "quota": {
-            "seedling": 75,
-            "soil": 18,
-            "planting": 23,
-            "care": 14
+            "seedling": 70,
+            "soil": 12,
+            "planting": 19,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
           "unitPrice": 176,
           "quota": {
             "seedling": 102,
-            "soil": 25,
-            "planting": 32,
-            "care": 17
+            "soil": 18,
+            "planting": 28,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 268,
+          "spec": "果岭级高密精修草坪 · H2.5-3.5cm（含8cm硅砂透气排水坪床）",
+          "unitPrice": 320,
           "quota": {
-            "seedling": 155,
-            "soil": 38,
-            "planting": 48,
-            "care": 27
+            "seedling": 186,
+            "soil": 32,
+            "planting": 51,
+            "care": 51
           }
         }
       },
@@ -5860,7 +5860,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
       "careNotes": "喜阴湿耐旱，适应性强；西南山地林下常见，宜作地被与花境镶边，分株繁殖。",
       "pokeRegions": [
         "xinan"
@@ -5896,7 +5896,7 @@
         "min": 130,
         "max": 268,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -5908,37 +5908,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 130,
+          "spec": "满铺草皮卷/混播坪 · H3-4cm（含3cm细砂找平层）",
+          "unitPrice": 120,
           "quota": {
-            "seedling": 75,
-            "soil": 18,
-            "planting": 23,
-            "care": 14
+            "seedling": 70,
+            "soil": 12,
+            "planting": 19,
+            "care": 19
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
           "unitPrice": 176,
           "quota": {
             "seedling": 102,
-            "soil": 25,
-            "planting": 32,
-            "care": 17
+            "soil": 18,
+            "planting": 28,
+            "care": 28
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 268,
+          "spec": "果岭级高密精修草坪 · H2.5-3.5cm（含8cm硅砂透气排水坪床）",
+          "unitPrice": 320,
           "quota": {
-            "seedling": 155,
-            "soil": 38,
-            "planting": 48,
-            "care": 27
+            "seedling": 186,
+            "soil": 32,
+            "planting": 51,
+            "care": 51
           }
         }
       },
@@ -5968,7 +5968,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
       "careNotes": "喜阴湿耐寒，忌强光；宜肥沃湿润土壤，宜林下与溪边地被，花粉红色具芳香。",
       "pokeRegions": [
         "xinan"
@@ -6004,7 +6004,7 @@
         "min": 50,
         "max": 103,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
         "priceType": "批发价",
         "province": "河南",
         "climate": "华北温带",
@@ -6016,37 +6016,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 50,
+          "spec": "满铺草皮卷/混播坪 · H3-4cm（含3cm细砂找平层）",
+          "unitPrice": 46,
           "quota": {
-            "seedling": 29,
-            "soil": 7,
-            "planting": 9,
-            "care": 5
+            "seedling": 27,
+            "soil": 5,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "精品无杂草成品草卷 · H3-5cm（含5cm泥炭河砂坪床改良）",
           "unitPrice": 68,
           "quota": {
             "seedling": 39,
-            "soil": 10,
-            "planting": 12,
-            "care": 7
+            "soil": 7,
+            "planting": 11,
+            "care": 11
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 103,
+          "spec": "果岭级高密精修草坪 · H2.5-3.5cm（含8cm硅砂透气排水坪床）",
+          "unitPrice": 124,
           "quota": {
-            "seedling": 60,
-            "soil": 14,
-            "planting": 19,
-            "care": 10
+            "seedling": 72,
+            "soil": 12,
+            "planting": 20,
+            "care": 20
           }
         }
       },
@@ -6081,7 +6081,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
       "careNotes": "喜阴湿忌强光；宜肥沃湿润土壤，花白芳香，宜林下与阴生花境主景，防蜗牛蛞蝓。",
       "pokeRegions": [
         "xinan"
@@ -6117,7 +6117,7 @@
         "min": 74,
         "max": 152,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
         "priceType": "信息价",
         "province": "山西",
         "climate": "华北温带",
@@ -6129,37 +6129,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 74,
+          "spec": "10cm营养杯苗 · P14-18cm · 16株/㎡",
+          "unitPrice": 68,
           "quota": {
-            "seedling": 43,
-            "soil": 10,
-            "planting": 13,
-            "care": 8
+            "seedling": 39,
+            "soil": 7,
+            "planting": 11,
+            "care": 11
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
           "unitPrice": 100,
           "quota": {
             "seedling": 58,
-            "soil": 14,
-            "planting": 18,
-            "care": 10
+            "soil": 10,
+            "planting": 16,
+            "care": 16
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 152,
+          "spec": "1加仑满盆精品花境苗 · P28-35cm · H0.35-0.60m · 16株/㎡",
+          "unitPrice": 182,
           "quota": {
-            "seedling": 88,
-            "soil": 21,
-            "planting": 27,
-            "care": 16
+            "seedling": 106,
+            "soil": 18,
+            "planting": 29,
+            "care": 29
           }
         }
       },
@@ -6188,7 +6188,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
       "careNotes": "喜光耐半阴，喜湿润忌积水；宜疏松肥沃土壤，宜花境与林缘丛植，分株繁殖。",
       "pokeRegions": [
         "xinan"
@@ -6224,7 +6224,7 @@
         "min": 50,
         "max": 102,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
         "priceType": "信息价",
         "province": "山西",
         "climate": "华北温带",
@@ -6236,37 +6236,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 50,
+          "spec": "10cm营养杯苗 · P14-18cm · 16株/㎡",
+          "unitPrice": 46,
           "quota": {
-            "seedling": 29,
-            "soil": 7,
-            "planting": 9,
-            "care": 5
+            "seedling": 27,
+            "soil": 5,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
           "unitPrice": 67,
           "quota": {
-            "seedling": 39,
-            "soil": 9,
-            "planting": 12,
-            "care": 7
+            "seedling": 38,
+            "soil": 7,
+            "planting": 11,
+            "care": 11
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 102,
+          "spec": "1加仑满盆精品花境苗 · P28-35cm · H0.35-0.60m · 16株/㎡",
+          "unitPrice": 122,
           "quota": {
-            "seedling": 59,
-            "soil": 14,
-            "planting": 18,
-            "care": 11
+            "seedling": 70,
+            "soil": 12,
+            "planting": 20,
+            "care": 20
           }
         }
       },
@@ -6297,7 +6297,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+      "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
       "careNotes": "喜湿润浅水，耐阴；宜水深0-0.3m，叶具清香，宜溪边石隙与水景配置。",
       "pokeRegions": [
         "xinan"
@@ -6333,7 +6333,7 @@
         "min": 50,
         "max": 103,
         "unit": "㎡",
-        "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+        "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
         "priceType": "批发价",
         "province": "江苏",
         "climate": "华东暖温带",
@@ -6345,37 +6345,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "营养钵苗 H0.3-0.5m · 9芽/㎡",
-          "unitPrice": 50,
+          "spec": "20cm水生营养钵苗 · 4-5盆/㎡",
+          "unitPrice": 46,
           "quota": {
-            "seedling": 29,
-            "soil": 7,
-            "planting": 9,
-            "care": 5
+            "seedling": 27,
+            "soil": 5,
+            "planting": 7,
+            "care": 7
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "30cm水生定植盆成品苗 H0.5-0.9m · 6盆/㎡",
+          "spec": "30cm水生定植盆成品苗 · H0.45-0.85m · 6盆/㎡",
           "unitPrice": 68,
           "quota": {
             "seedling": 39,
-            "soil": 10,
-            "planting": 12,
-            "care": 7
+            "soil": 7,
+            "planting": 11,
+            "care": 11
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "45cm套盆带蕾成景苗 H0.8-1.2m · 4盆/㎡（即装即开花）",
-          "unitPrice": 103,
+          "spec": "38cm大口径景观缸/定植盆带蕾熟苗 · 8盆/㎡",
+          "unitPrice": 124,
           "quota": {
-            "seedling": 60,
-            "soil": 14,
-            "planting": 19,
-            "care": 10
+            "seedling": 72,
+            "soil": 12,
+            "planting": 20,
+            "care": 20
           }
         }
       },
@@ -6405,7 +6405,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+      "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
       "careNotes": "喜光喜温暖湿润，水陆两生；宜肥沃土壤，花期长，冬季地上部枯萎需重剪。",
       "pokeRegions": [
         "xinan"
@@ -6441,7 +6441,7 @@
         "min": 60,
         "max": 123,
         "unit": "㎡",
-        "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+        "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
         "priceType": "信息价",
         "province": "山西",
         "climate": "华北温带",
@@ -6453,37 +6453,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "双色营养盆 P15-20cm · H0.2-0.3m · 25株/㎡",
-          "unitPrice": 60,
+          "spec": "10cm营养杯苗 · P14-18cm · 16株/㎡",
+          "unitPrice": 55,
           "quota": {
-            "seedling": 35,
-            "soil": 8,
-            "planting": 11,
-            "care": 6
+            "seedling": 31,
+            "soil": 6,
+            "planting": 9,
+            "care": 9
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "1加仑精品容器苗 P25-32cm · H0.3-0.5m · 16株/㎡",
+          "spec": "15cm双色盆精品苗 · P20-26cm · H0.25-0.45m · 20株/㎡",
           "unitPrice": 81,
           "quota": {
             "seedling": 47,
-            "soil": 11,
-            "planting": 15,
-            "care": 8
+            "soil": 8,
+            "planting": 13,
+            "care": 13
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "2加仑带花熟货苗 P35-45cm · H0.45-0.65m · 12株/㎡（花境即刻成景）",
-          "unitPrice": 123,
+          "spec": "1加仑满盆精品花境苗 · P28-35cm · H0.35-0.60m · 16株/㎡",
+          "unitPrice": 147,
           "quota": {
-            "seedling": 71,
-            "soil": 17,
-            "planting": 22,
-            "care": 13
+            "seedling": 84,
+            "soil": 15,
+            "planting": 24,
+            "care": 24
           }
         }
       },
@@ -6513,7 +6513,7 @@
         "colorMonths": [],
         "source": "regional-reference"
       },
-      "spec": "2加仑精品盆 H0.7-1.1m · P0.45m · 9丛/㎡",
+      "spec": "2加仑精品饱满丛苗 · H0.6-1.0m · P0.40-0.50m · 9丛/㎡",
       "careNotes": "喜光喜水湿，适应性强；宜浅水与湿地片植，净化水质，根茎蔓延强需控制范围。",
       "pokeRegions": [
         "xinan"
@@ -6549,7 +6549,7 @@
         "min": 66,
         "max": 143,
         "unit": "㎡",
-        "spec": "2加仑精品盆 H0.7-1.1m · P0.45m · 9丛/㎡",
+        "spec": "2加仑精品饱满丛苗 · H0.6-1.0m · P0.40-0.50m · 9丛/㎡",
         "priceType": "定额综合基准价",
         "province": "华中/全国基准",
         "climate": "华中过渡",
@@ -6561,37 +6561,37 @@
         "eco": {
           "key": "eco",
           "label": "中小规格",
-          "spec": "1加仑盆 H0.4-0.6m · P0.3m · 9丛/㎡",
-          "unitPrice": 66,
+          "spec": "1加仑容器丛苗 · H0.4-0.6m · 6丛/㎡",
+          "unitPrice": 63,
           "quota": {
-            "seedling": 38,
-            "soil": 9,
-            "planting": 12,
-            "care": 7
+            "seedling": 37,
+            "soil": 6,
+            "planting": 10,
+            "care": 10
           }
         },
         "std": {
           "key": "std",
           "label": "标配规格",
-          "spec": "2加仑精品盆 H0.7-1.1m · P0.45m · 9丛/㎡",
+          "spec": "2加仑精品饱满丛苗 · H0.6-1.0m · P0.40-0.50m · 9丛/㎡",
           "unitPrice": 92,
           "quota": {
             "seedling": 53,
-            "soil": 13,
-            "planting": 17,
-            "care": 9
+            "soil": 9,
+            "planting": 15,
+            "care": 15
           }
         },
         "premium": {
           "key": "premium",
           "label": "特选规格",
-          "spec": "3-5加仑熟货大丛 H1.0-1.5m · P0.65m · 6丛/㎡（即时成景）",
-          "unitPrice": 143,
+          "spec": "3-5加仑特选成型大丛 · H0.9-1.3m · P0.55-0.70m · 9丛/㎡",
+          "unitPrice": 167,
           "quota": {
-            "seedling": 83,
-            "soil": 20,
-            "planting": 26,
-            "care": 14
+            "seedling": 96,
+            "soil": 17,
+            "planting": 27,
+            "care": 27
           }
         }
       },

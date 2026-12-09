@@ -66,18 +66,28 @@ export function importedPlantEntry(p) {
   };
 }
 
-/** 合并植物：已核验层在前（优先），导入与区域层在后 */
+/** 合并植物：已核验层在前（优先），导入与区域层在后，并精准识别同名/同学名重复项 */
 export function mergePlants(verifiedDoc, importedDoc) {
   const verified = verifiedDoc.plants || [];
   const imported = importedDoc.plants || [];
-  const seen = new Set(verified.map(p => p.latinName && p.latinName.toLowerCase().trim()));
+  const normLatin = s => String(s || '').toLowerCase().trim();
+  const normCn = s => String(s || '').trim();
+
+  const seenVerifiedLatin = new Set(verified.map(p => normLatin(p.latinName)).filter(Boolean));
+  const seenVerifiedCn = new Set(verified.map(p => normCn(p.name)).filter(Boolean));
+  const seenImportedCn = new Set();
   const plants = [...verified];
   const engineeringEntries = {};
 
   for (const p of imported) {
-    if (seen.has((p.latinName || '').toLowerCase().trim())) {
+    const lat = normLatin(p.latinName);
+    const cn = normCn(p.name);
+    if (seenVerifiedLatin.has(lat) || seenVerifiedCn.has(cn)) {
       p.reviewStatus = 'imported-duplicate-of-verified';
+    } else if (seenImportedCn.has(cn)) {
+      p.reviewStatus = 'imported-duplicate';
     }
+    if (cn) seenImportedCn.add(cn);
     plants.push(p);
     engineeringEntries[p.id] = importedPlantEntry(p);
   }

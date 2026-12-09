@@ -1,8 +1,8 @@
 /**
  * 庭院设计百宝箱 · 核心计算与施工定额计价模块
  * 纯函数，无 DOM 依赖，可被浏览器与 Node 测试共用。
- * 支持：空间闭合配平、华中8区及多气候区选品筛选、植物多规格(Φ/D/P/H)定额计价、
- * 硬景四项构造定额拆解【面层材料费 + 找平结合层 + 结构基层 + 人工与机械安装费】及施工预算基准价汇总。
+ * 支持：空间闭合配平、华中8区及多气候区精准选品检索（零备注串词污染 + 相关性排序）、
+ * 植物多规格(Φ/D/P/H)定额计价、硬景四项构造定额拆解及施工预算基准价（含区域人工/物流/质保调差）汇总。
  */
 
 /** 空间配平：绿化 + 铺装 + 水景 = 100%，水景自动补差 */
@@ -39,22 +39,51 @@ export function matchClimate(plant, climate, engineering) {
   });
 }
 
-/** 选品筛选：气候区 + 分类 + 观赏属性 + 花境层次 + 季相(月份) + 关键词 */
+/** 计算关键词匹配相关性得分（越低越优先，未命中返回 -1；严格排除 zone8Note 等养护备注防止“搜罗汉松串出造型黑松/搜梅串出防梅雨”！） */
+function keywordScore(p, kw) {
+  const name = String(p.name || '').toLowerCase();
+  const baseName = name.replace(/[（(].*?[)）]/g, '').trim();
+  const aliases = (p.aliases || []).map(a => String(a).toLowerCase());
+  const latin = String(p.latinName || '').toLowerCase();
+  const genusFamily = `${p.genus || ''} ${p.family || ''}`.toLowerCase();
+  const catsFeats = [...(p.categories || []), ...(p.ornamentalFeatures || [])].join(' ').toLowerCase();
+  const verifiedBonus = p.reviewStatus === 'botanical-verified' ? 0 : 0.4;
+
+  if (name === kw || baseName === kw || aliases.includes(kw)) return 0 + verifiedBonus;
+  if (name.startsWith(kw) || baseName.startsWith(kw) || aliases.some(a => a.startsWith(kw))) return 1 + verifiedBonus;
+  if (name.includes(kw) || aliases.some(a => a.includes(kw))) return 2 + verifiedBonus;
+  if (latin.includes(kw) || genusFamily.includes(kw)) return 3 + verifiedBonus;
+  if (catsFeats.includes(kw)) return 4 + verifiedBonus;
+  return -1;
+}
+
+/** 选品筛选：气候区 + 分类 + 观赏属性 + 花境层次 + 季相(月份) + 精准关键词相关性检索 */
 export function filterPlants(plants, engineering, f = {}) {
   const kw = (f.keyword || '').trim().toLowerCase();
-  return plants.filter(p => {
-    if (!matchClimate(p, f.climate, engineering)) return false;
-    if (f.category && f.category !== '全部' && !(p.categories || []).includes(f.category)) return false;
-    if (f.feature && f.feature !== '全部' && !(p.ornamentalFeatures || []).includes(f.feature)) return false;
-    if (f.borderLayer && f.borderLayer !== '全部' && (p.borderLayer || '') !== f.borderLayer) return false;
-    if (f.season && f.season !== '全部' && !inSeason(p.phenology || {}, f.season)) return false;
-    if (f.month && !inMonth(p.phenology || {}, Number(f.month))) return false;
+  const scored = [];
+
+  for (let idx = 0; idx < plants.length; idx++) {
+    const p = plants[idx];
+    if (!matchClimate(p, f.climate, engineering)) continue;
+    if (f.category && f.category !== '全部' && !(p.categories || []).includes(f.category)) continue;
+    if (f.feature && f.feature !== '全部' && !(p.ornamentalFeatures || []).includes(f.feature)) continue;
+    if (f.borderLayer && f.borderLayer !== '全部' && (p.borderLayer || '') !== f.borderLayer) continue;
+    if (f.season && f.season !== '全部' && !inSeason(p.phenology || {}, f.season)) continue;
+    if (f.month && !inMonth(p.phenology || {}, Number(f.month))) continue;
+
     if (kw) {
-      const hay = [p.name, p.latinName, p.zone8Note || '', ...(p.aliases || []), ...(p.categories || [])].join(' ').toLowerCase();
-      if (!hay.includes(kw)) return false;
+      const sc = keywordScore(p, kw);
+      if (sc < 0) continue;
+      scored.push({ p, sc, idx });
+    } else {
+      scored.push({ p, sc: 0, idx });
     }
-    return true;
-  });
+  }
+
+  if (kw) {
+    scored.sort((a, b) => (a.sc - b.sc) || (a.idx - b.idx));
+  }
+  return scored.map(x => x.p);
 }
 
 /** 季相判断：春3-5 夏6-8 秋9-11 冬12,1,2；有任一物候月份落在区间即命中 */
@@ -279,6 +308,15 @@ export function materialBreakdownRows(mat, grade = 1, matTier = 'std') {
   };
 }
 
+/** 计算单个景观要素（构筑物/水系/小品/灯具）默认工程量 */
+export function defaultFeatureQty(feat, space) {
+  if (!feat) return 1;
+  if (feat.unit === '㎡') {
+    return feat.category === '水系' ? space.waterArea : round(Math.max(4, space.waterArea * 0.45), 2);
+  }
+  return 1;
+}
+
 /** 生成 BOQ 清单行（含完整规格 Φ/D/P/H 及四项定额构成文本，直接生成施工预算基准价） */
 export function buildBOQ(state, plants, engineering, materials, features = []) {
   const rows = [];
@@ -289,6 +327,7 @@ export function buildBOQ(state, plants, engineering, materials, features = []) {
   const tiers = state.specTiers || {};
   const matTier = state.materialTier || 'std';
   const qtyAdjust = state.qtyAdjust || {};
+  const featQtyAdjust = state.featQtyAdjust || {};
   const overrides = state.priceOverrides || {};
 
   // 1. 硬景铺装分部
@@ -340,12 +379,12 @@ export function buildBOQ(state, plants, engineering, materials, features = []) {
     }
   }
 
-  // 3. 景观构筑物、小品与水系分部
+  // 3. 景观构筑物、小品、水系与庭院灯分部（支持手动调节数量/面积）
   for (const id of (state.chosenFeatures || [])) {
     const f = features.find(x => x.id === id);
     if (!f) continue;
-    let qty = 1;
-    if (f.unit === '㎡') qty = f.category === '水系' ? space.waterArea : round(Math.max(4, space.waterArea * 0.45), 2);
+    const autoQty = defaultFeatureQty(f, space);
+    const qty = featQtyAdjust[f.id] !== undefined ? Math.max(0, Number(featQtyAdjust[f.id]) || 0) : autoQty;
     const rowKey = 'feat:' + f.id;
     const baseUnit = Math.round((f.price || 0) * grade);
     rows.push({
@@ -357,6 +396,7 @@ export function buildBOQ(state, plants, engineering, materials, features = []) {
       unitPrice: overrideUnitPrice(rowKey, baseUnit, overrides),
       quotaDetail: (f.layers || []).slice(0, 3).join(' + '),
       source: 'quota-baseline',
+      featureId: f.id,
       rowKey
     });
   }
@@ -381,7 +421,7 @@ export function boqTotal(rows) {
   return rows.reduce((s, r) => s + (Number(r.qty) || 0) * (Number(r.unitPrice) || 0), 0);
 }
 
-/** 施工预算基准价汇总：分部分项合计 + 场地工况措施费 + 9%园林工程增值税 */
+/** 施工预算基准价汇总：分部分项合计 + 场地工况措施费 + 区域人工/物流/质保调差 + 9%园林工程增值税 */
 export function buildBudgetSummary(rows, state = {}) {
   const directTotal = round(boqTotal(rows), 2);
   const byDivision = {};
@@ -389,26 +429,48 @@ export function buildBudgetSummary(rows, state = {}) {
     const sum = (Number(r.qty) || 0) * (Number(r.unitPrice) || 0);
     byDivision[r.division] = round((byDivision[r.division] || 0) + sum, 2);
   }
-  const isRenovation = String(state.site || '').includes('翻新');
+  const siteStr = String(state.site || '');
+  const isRenovation = siteStr.includes('翻新');
+  const isRestricted = siteStr.includes('窄巷') || siteStr.includes('受限') || siteStr.includes('二次搬运');
   const includeMeasures = !!state.includeMeasures;
   const includeTax = !!state.includeTax;
-  const measureRate = includeMeasures ? (isRenovation ? 0.075 : 0.035) : 0;
+
+  let measureRate = 0;
+  if (includeMeasures) {
+    measureRate = (isRenovation ? 0.075 : 0.035) + (isRestricted ? 0.025 : 0);
+  }
   const measureCost = Math.round(directTotal * measureRate);
-  const preTaxTotal = directTotal + measureCost;
+
+  // 区域人工调差（约占直接费28%权重）、远途物流调差（约占12%权重）与延长养护质保（2年精养 +4.5% 绿化费）
+  const laborAdjPct = Number(state.laborAdjPct) || 0;
+  const freightAdjPct = Number(state.freightAdjPct) || 0;
+  const warrantyYears = Number(state.warrantyYears) || 1;
+  const greenSubtotal = byDivision['绿化'] || 0;
+  const laborDelta = Math.round(directTotal * 0.28 * (laborAdjPct / 100));
+  const freightDelta = Math.round(directTotal * 0.12 * (freightAdjPct / 100));
+  const warrantyDelta = warrantyYears >= 2 ? Math.round(greenSubtotal * 0.045 * (warrantyYears - 1)) : 0;
+  const regionalAdjCost = laborDelta + freightDelta + warrantyDelta;
+
+  const preTaxTotal = Math.max(0, directTotal + measureCost + regionalAdjCost);
   const taxRate = includeTax ? 0.09 : 0;
   const taxCost = Math.round(preTaxTotal * taxRate);
   const grandTotal = round(preTaxTotal + taxCost, 2);
   const area = Math.max(1, Number(state.area) || 1);
+
   return {
     byDivision,
     directTotal,
     measureRate,
     measureCost,
+    regionalAdjCost,
+    laborDelta,
+    freightDelta,
+    warrantyDelta,
     taxRate,
     taxCost,
     grandTotal,
     perM2: Math.round(grandTotal / area),
-    closed: absDiff(directTotal + measureCost + taxCost, grandTotal) < 0.01
+    closed: absDiff(directTotal + measureCost + regionalAdjCost + taxCost, grandTotal) < 0.01
   };
 }
 
@@ -425,6 +487,9 @@ export function toCSV(rows, summary = null) {
     body.push(['汇总', '分部分项工程费合计', '', '项', 1, summary.directTotal, summary.directTotal, '', 'quota-summary']);
     if (summary.measureCost > 0) {
       body.push(['汇总', `安全文明与场地工况措施费(${(summary.measureRate * 100).toFixed(1)}%)`, '', '项', 1, summary.measureCost, summary.measureCost, '', 'quota-summary']);
+    }
+    if (summary.regionalAdjCost) {
+      body.push(['汇总', '区域人工/物流/延长质保调差', '', '项', 1, summary.regionalAdjCost, summary.regionalAdjCost, '', 'quota-summary']);
     }
     if (summary.taxCost > 0) {
       body.push(['汇总', `增值税销项税额(${(summary.taxRate * 100).toFixed(0)}%)`, '', '项', 1, summary.taxCost, summary.taxCost, '', 'quota-summary']);

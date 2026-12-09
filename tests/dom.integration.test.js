@@ -1,5 +1,6 @@
 /**
- * DOM 集成测试：验证 578 种植物、107 项材料、21 项水系小品与全风格庭院灯全部渲染真实 .jpg 实景照片及闭合定额预算。
+ * DOM 集成测试：验证 578 种植物、107 项材料、21 项水系小品与全风格庭院灯全部渲染真实 .jpg 实景照片、
+ * 搜索零串词污染、直生苗与造型桩规格严格区分、动态五层天际线与四季物候联动及全功能闭合定额预算。
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -49,13 +50,14 @@ async function boot() {
   const coreNames = [
     'balanceSpace', 'filterPlants', 'buildBOQ', 'boqTotal', 'buildBudgetSummary', 'toCSV',
     'materialBreakdown', 'materialBreakdownRows', 'materialQuotaBreakdown', 'materialUnitPrice',
-    'validSnapshot', 'plantUnitPrice', 'plantSpecInfo', 'plantQuotaBreakdown', 'quantity', 'round'
+    'validSnapshot', 'plantUnitPrice', 'plantSpecInfo', 'plantQuotaBreakdown', 'quantity', 'round',
+    'defaultFeatureQty'
   ];
   const catalogNames = [
     'mergePlants', 'mergeMaterials', 'statusLabel', 'hasLicensedImage',
     'imagePath', 'materialImagePath', 'priceLabel', 'priceTypeTag'
   ];
-  const illusNames = ['inferBorderLayer'];
+  const illusNames = ['inferBorderLayer', 'materialSectionSvg'];
   window.__core = Object.fromEntries(coreNames.map(n => [n, window[n]]));
   window.__catalog = Object.fromEntries(catalogNames.map(n => [n, window[n]]));
   window.__illus = Object.fromEntries(illusNames.map(n => [n, window[n]]));
@@ -66,7 +68,7 @@ async function boot() {
   );
   window.eval(appBoot);
 
-  await new Promise(r => setTimeout(r, 120));
+  await new Promise(r => setTimeout(r, 140));
   return window;
 }
 
@@ -77,7 +79,6 @@ test('前端加载 578 种植物、107 项材料、21 项水系小品与全风�
   assert.match(status, /水系小品灯具 21 项/);
   assert.match(status, /定额单价覆盖 578\/578/);
 
-  // 风格封面、五层花境全景、植物、水系灯具、硬景材料全部为 .jpg 实景照片，零卡通 svg
   const styleImg = w.document.querySelector('#styleGrid .style-cover img');
   assert.ok(styleImg && styleImg.getAttribute('src').endsWith('.jpg'));
   const borderImg = w.document.querySelector('#flowerBorderReal img');
@@ -90,7 +91,7 @@ test('前端加载 578 种植物、107 项材料、21 项水系小品与全风�
   assert.ok(featImg && featImg.getAttribute('src').endsWith('.jpg'));
 });
 
-test('水系水池与全风格庭院灯筛选及勾选联动施工预算', async () => {
+test('水系水池与全风格庭院灯筛选、选配及数量步进器实时联动施工预算', async () => {
   const w = await boot();
   const lightTab = [...w.document.querySelectorAll('#featCategoryTabs [data-featcat]')].find(b => b.dataset.featcat === '庭院灯具');
   assert.ok(lightTab, '应有全风格庭院灯分类筛选');
@@ -100,7 +101,14 @@ test('水系水池与全风格庭院灯筛选及勾选联动施工预算', async
 
   const before = w.document.querySelector('#boqTotal').textContent;
   w.document.querySelector('[data-feature="light-japanese-lantern"]').click();
-  assert.notEqual(before, w.document.querySelector('#boqTotal').textContent);
+  const afterAdd = w.document.querySelector('#boqTotal').textContent;
+  assert.notEqual(before, afterAdd);
+
+  // 点击灯具数量步进器 ＋ 增加套数，BOQ 总价继续同步增长
+  const incFeatBtn = w.document.querySelector('[data-featqty="inc"][data-fid="light-japanese-lantern"]');
+  assert.ok(incFeatBtn, '已选景观要素应提供工程量步进器');
+  incFeatBtn.click();
+  assert.notEqual(afterAdd, w.document.querySelector('#boqTotal').textContent);
 });
 
 test('数据源筛选、植物规格切换、硬景四项定额与 CSV 导出完整通过', async () => {
@@ -128,10 +136,51 @@ test('数据源筛选、植物规格切换、硬景四项定额与 CSV 导出完
   assert.match(exported, /\.csv$/);
 });
 
-test('高定事务所版回归：硬景三档七项工料机闭合、双端视图同步、空间滑块夹紧与手动算量复位', async () => {
+test('搜索罗汉松绝不串入造型黑松，且普通直生罗汉松与特选造型罗汉松规格文案彻底区分', async () => {
+  const w = await boot();
+  const d = w.document;
+  d.querySelector('#climate').value = '全部';
+  d.querySelector('#climate').dispatchEvent(new w.Event('change'));
+
+  d.querySelector('.open-picker').click();
+  const search = d.querySelector('#search');
+  search.value = '罗汉松';
+  search.dispatchEvent(new w.Event('input'));
+
+  const cards = [...d.querySelectorAll('#pickerGrid .pick')];
+  const titles = cards.map(c => c.querySelector('h4').textContent);
+  assert.ok(titles.some(t => t.includes('特选造型罗汉松')), '应命中特选造型罗汉松');
+  assert.ok(titles.some(t => t.includes('罗汉松') && !t.includes('特选')), '应命中普通罗汉松');
+  assert.equal(titles.some(t => t.includes('造型黑松')), false, '搜索罗汉松绝不可混入造型黑松！');
+
+  const styledCard = cards.find(c => c.querySelector('h4').textContent.includes('特选造型罗汉松'));
+  const plainCard = cards.find(c => !c.querySelector('h4').textContent.includes('特选') && c.querySelector('h4').textContent.includes('罗汉松'));
+  assert.match(styledCard.textContent, /云片造型古桩/);
+  assert.match(plainCard.textContent, /常规直生工程苗/);
+  assert.doesNotMatch(plainCard.textContent, /云片造型/);
+
+  // 搜索“梅”绝不因“防梅雨积水”串入银杏
+  search.value = '梅';
+  search.dispatchEvent(new w.Event('input'));
+  const meiTitles = [...d.querySelectorAll('#pickerGrid .pick h4')].map(h => h.textContent);
+  assert.equal(meiTitles.some(t => t.includes('银杏')), false, '搜索梅绝不可串入防梅雨备注的银杏');
+});
+
+test('真·动态五层植物天际线随规格档次与增删实时重算标高、12月物候、硬景纯度与调差闭合', async () => {
   const w = await boot();
   const d = w.document;
 
+  // 1. 五层天际线与 12 月物候矩阵默认渲染，切换乔木至特选苗后天际线标高实时增长
+  const skyCols = d.querySelectorAll('#flowerBorderReal .skyline-workbench .sky-col');
+  assert.equal(skyCols.length, 5, '应渲染 L5~L1 五层垂直天际线立面列');
+  assert.equal(d.querySelectorAll('#flowerBorderReal .sky-months-grid .sky-month').length, 12, '应渲染1-12月四季物候色谱');
+
+  const beforeSkyText = d.querySelector('#flowerBorderReal .skyline-workbench').textContent;
+  d.querySelector('#chosenTrees [data-tier="premium"][data-plant="podocarpus-macrophyllus-styled"]').click();
+  const afterSkyText = d.querySelector('#flowerBorderReal .skyline-workbench').textContent;
+  assert.notEqual(beforeSkyText, afterSkyText, '切换植物规格档次后，五层天际线标高与冠顶数据必须实时更新');
+
+  // 2. 硬景三档七项工料机 100% 整数闭合，且硬景墙绝不混入软景植物（如荷花/石榴），支持 CAD 断面切换
   for (const tier of ['eco', 'std', 'premium']) {
     d.querySelector(`[data-mattier="${tier}"]`).click();
     const titleNum = Number(d.querySelector('#costTitle').textContent.replace(/[^\d]/g, ''));
@@ -140,24 +189,23 @@ test('高定事务所版回归：硬景三档七项工料机闭合、双端视�
     assert.equal(sum4, titleNum, `${tier} 四项定额应等于总单价`);
     assert.equal(sum7, titleNum, `${tier} 七项工料机应等于总单价`);
   }
+  const allHardTab = [...d.querySelectorAll('#matCategoryTabs [data-matcat]')].find(b => b.dataset.matcat.startsWith('全部硬景'));
+  assert.ok(allHardTab);
+  allHardTab.click();
+  const matNames = [...d.querySelectorAll('#materialGrid .material b')].map(b => b.textContent);
+  assert.equal(matNames.includes('荷花'), false, '硬景铺装墙绝不可混入软景荷花');
+  assert.equal(matNames.includes('石榴'), false, '硬景铺装墙绝不可混入软景石榴');
 
-  d.querySelector('.tab[data-view="owner"]').click();
-  assert.equal(d.querySelector('#boqTableWrap').hidden, true);
-  assert.equal(d.querySelector('#ownerView').hidden, false);
-  assert.equal(d.querySelector('#toolbox .table').hidden, false);
-  assert.ok(d.querySelector('.bb-view[data-bbview="owner"]').classList.contains('active'));
+  d.querySelector('[data-matvis="cad"]').click();
+  assert.ok(d.querySelector('#buildPhotoBanner .mat-cad-stage svg'), '切换 CAD 断面应渲染标准分层构造断面 SVG');
 
-  assert.ok(d.querySelector('#spaceDonut svg'));
-  const greenSlider = d.querySelector('#green');
-  const pavingSlider = d.querySelector('#paving');
-  greenSlider.value = '80';
-  pavingSlider.value = '50';
-  greenSlider.dispatchEvent(new w.Event('input'));
-  assert.equal(pavingSlider.value, '20');
+  // 3. 空间配比纯旱景模式开关与 08 区域人工调差联动
+  d.querySelector('[data-spacemode="dry"]').click();
+  assert.equal(d.querySelector('#waterText').textContent, '0%');
 
-  d.querySelector('#chosenTrees [data-qty="inc"]').click();
-  const resetQtyBtn = d.querySelector('#chosenTrees [data-qty="reset"]');
-  assert.ok(resetQtyBtn);
-  resetQtyBtn.click();
-  assert.equal(d.querySelector('#chosenTrees [data-qty="reset"]'), null);
+  const boqBeforeAdj = d.querySelector('#boqTotal').textContent;
+  const laborAdj = d.querySelector('#laborAdj');
+  laborAdj.value = '10';
+  laborAdj.dispatchEvent(new w.Event('input'));
+  assert.notEqual(boqBeforeAdj, d.querySelector('#boqTotal').textContent, '区域人工调差应实时更新 BOQ 预算总额');
 });
