@@ -1,86 +1,604 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>庭院设计百宝箱 · 华中8区全实景与施工定额专业版</title><meta name="description" content="全本地实景图库庭院设计、百种植物花境分层、水系灯具与施工定额预算规划平台"><link rel="stylesheet" href="./styles.css"><script type="module" src="./app.js"></script></head><body>
-<header class="top"><div class="wrap topbar"><div><b>灵感屋 · 庭院设计百宝箱</b><small>ZONE-8 PHOTOREALISTIC LANDSCAPE &amp; QUOTA STUDIO · 全本地实景版</small></div><nav><a href="#project">工况</a><a href="#style">风格</a><a href="#space">配比</a><a href="#plants">植物花境</a><a href="#features">水系与灯具</a><a href="#materials">硬景定额</a><a href="#boq">施工预算</a></nav><button id="theme" class="ghost">深色</button></div></header>
-<div id="dataStrip" class="data-strip"><div class="wrap"><span class="dot"></span><span id="dataStatus">正在加载全本地实景植物与施工定额库…</span><span class="offline-pill">100% 本地高清实景照片 · 零外链防失效</span></div></div>
-<header class="hero"><div class="wrap hero-inner">
-  <div class="hero-copy"><div class="hero-kicker"><span class="hero-mark"></span> COURTYARD REAL-SCENE &amp; CONSTRUCTION QUOTA SYSTEM</div>
-    <h1>庭院设计百宝箱</h1>
-    <p>依据《600种景观园林植物图鉴》、华中过渡带（8区）实操规范与 GB/T 50858-2024 标准构建：植物、硬景铺装、廊架景墙、鱼池水系及全风格庭院灯具 100% 采用本地高清实景照片，多规格（Φ/D/P/H）定额与硬景四项构造单价直出施工预算基准价。</p>
-    <div class="hero-actions"><button class="button" data-goto="#boq">查看施工预算基准价</button><button class="ghost hero-ghost" data-goto="#features">浏览水系小品与庭院灯 →</button></div>
-  </div>
-  <div class="hero-stat"><small id="heroCostLabel">当前施工预算基准总价</small><strong id="heroCost">¥0</strong><span id="heroPerM2">约 ¥0/㎡</span>
-    <div class="hero-mini"><span>绿化 <b id="heroGreen">0㎡</b></span><span>铺装 <b id="heroPaving">0㎡</b></span><span>水景/构筑 <b id="heroWater">0㎡</b></span></div>
-  </div>
-</div>
-<nav class="stepnav"><div class="wrap steps" id="steps">
-  <a href="#project" data-step="project"><em>1</em><span>场地工况</span></a>
-  <a href="#style" data-step="style"><em>2</em><span>实景风格</span></a>
-  <a href="#space" data-step="space"><em>3</em><span>空间配比</span></a>
-  <a href="#plants" data-step="plants"><em>4</em><span>植物与花境分层</span></a>
-  <a href="#features" data-step="features"><em>5</em><span>水系小品与灯具</span></a>
-  <a href="#materials" data-step="materials"><em>6</em><span>硬景实景定额</span></a>
-  <a href="#boq" data-step="boq"><em>7</em><span>施工预算单</span></a>
-</div></nav></header>
-<div class="sticky"><div class="wrap budget"><span>面积 <b id="kArea">150㎡</b></span><span>绿化 <b id="kGreen">70.5㎡</b></span><span>铺装 <b id="kPaving">60㎡</b></span><span>水景/构筑 <b id="kWater">19.5㎡</b></span><span class="total">预算基准 <b id="kCost">¥0</b></span></div></div>
-<main class="wrap">
-<section id="project" class="section"><div class="heading"><div><em>01</em><div><h2>项目与华中8区场地工况</h2><p>地区、气候过渡带、庭院面积及新旧院进场工况联动全套苗木选型与措施定额。</p></div></div><div class="tools"><button class="ghost dark-btn slot-save" data-slot="A">保存 A</button><button class="ghost dark-btn slot-save" data-slot="B">保存 B</button><button class="ghost dark-btn slot-save" data-slot="C">保存 C</button><button id="compare" class="button">方案对比</button></div></div><div class="panel fields"><label>项目城市<input id="city" value="濮阳 / 武汉（8区过渡带）"></label><label>气候区<select id="climate"><option value="华中过渡" selected>华中过渡（8区实操基准）</option><option value="华北温带">华北温带（6-7区）</option><option value="华东暖温带">华东暖温带（8b-9a区）</option><option value="华南亚热带">华南亚热带（9b-11区）</option><option value="西南高原亚热带">西南高原亚热带（8-10区）</option><option value="全部">全部气候区（全库检索）</option></select></label><label>庭院面积（㎡）<input id="area" type="number" min="20" value="150"></label><label>朝向日照<select id="sun"><option>南向 / 全日照</option><option>东西向 / 半日照（避西晒）</option><option>北向 / 耐阴天井</option></select></label><label>定额品质系数<select id="grade"><option value="1">标准定额基价 (×1.00)</option><option value="1.15" selected>品质精工庭院 (×1.15)</option><option value="1.35">高定私享造园 (×1.35)</option></select></label><label>进场工况<select id="site"><option>毛坯新院（常规进场）</option><option>老院翻新（含破拆清运措施）</option></select></label></div></section>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>灵感屋 · 庭院设计百宝箱 — 东方造园美学与施工定额设计台</title>
+  <meta name="description" content="高定私享庭院景观设计、百种实景植物五层花境、水系灯具选型与 GB/T 50858-2024 施工定额预算系统">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <!-- 顶部高定设计事务所导航栏 -->
+  <header class="top">
+    <div class="wrap topbar">
+      <a href="#project" class="brand" aria-label="灵感屋 庭院设计百宝箱">
+        <span class="brand-mark" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+            <rect x="1" y="1" width="34" height="34" rx="9" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/>
+            <circle cx="18" cy="18.5" r="10.2" stroke="#EDE8DC" stroke-width="1.4"/>
+            <path d="M9.5 23.2C13.8 20.8 17.8 21.4 22.4 23.8C24.5 24.9 26.2 24.4 27.4 23.1" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+            <path d="M19.8 25.5V14.2M19.8 18.5L15.2 15.1M19.8 16.6L23.8 13.8" stroke="#8AD2AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14.8" cy="14.2" r="2.4" fill="#8AD2AE" fill-opacity="0.9"/>
+            <circle cx="19.8" cy="12.2" r="3" fill="#B9E8CE" fill-opacity="0.95"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <b>灵感屋 · 庭院设计百宝箱</b>
+          <small>ATELIER LINGGAN · LANDSCAPE ARCHITECTURE &amp; QUOTA STUDIO</small>
+        </span>
+      </a>
 
-<section id="style" class="section"><div class="heading"><div><em>02</em><div><h2>造园实景风格一键配景</h2><p>全部采用本地高清庭院实景大片；选中风格自动装入适生乔灌花境、铺装石材、水系及配套风格庭院灯。</p></div></div><span class="chip stat" id="styleStat">未选择</span></div>
-  <div id="styleGrid" class="style-grid"></div>
-  <div id="styleDetail" class="style-detail"></div>
-</section>
+      <nav aria-label="设计工作台主导航">
+        <a href="#project">场地工况</a>
+        <a href="#style">造园风格</a>
+        <a href="#space">空间配比</a>
+        <a href="#plants">植物花境</a>
+        <a href="#features">水系灯具</a>
+        <a href="#materials">硬景构造</a>
+        <a href="#boq">预算清单</a>
+        <a href="#toolbox">询价覆写</a>
+      </nav>
 
-<section id="space" class="section"><div class="heading"><div><em>03</em><div><h2>动态空间闭合配比</h2><p>绿化种植与硬质铺装自由调节，水景/构筑物自动补差，总面积严格 100% 闭合。</p></div></div></div><div class="space-layout"><div class="panel sliders"><label>绿化种植区 <strong id="greenText">47%</strong><input id="green" type="range" min="0" max="100" value="47"></label><label>硬质铺装区 <strong id="pavingText">40%</strong><input id="paving" type="range" min="0" max="100" value="40"></label><label>水景 / 构筑物区 <strong id="waterText">13%</strong><input id="water" type="range" min="0" max="100" value="13" disabled></label></div><div class="panel distribution"><div class="segments"><i id="segGreen"></i><i id="segPaving"></i><i id="segWater"></i></div><div class="legend"><span><i class="c green"></i>绿化 <b id="greenArea">70.5㎡</b></span><span><i class="c slate"></i>铺装 <b id="pavingArea">60㎡</b></span><span><i class="c blue"></i>水景/构筑 <b id="waterArea">19.5㎡</b></span></div><div class="metric"><div><small>绿地率</small><b id="greenRate">47%</b></div><div><small>硬景率</small><b id="hardRate">53%</b></div><div><small>面积校核</small><b class="ok">100% 闭合</b></div></div></div></div></section>
-
-<section id="plants" class="section"><div class="heading"><div><em>04</em><div><h2>实景植物配置与花境五层空间</h2><p>578 种植物全部配备本地实景照片（点击任意图片可放大细看），按 Φ/D/P/H 三档规格独立计取施工定额单价。</p></div></div><div class="tools"><span class="chip stat" id="plantLibStat">实景植物库加载中</span></div></div>
-  <div class="panel border-elevation-panel">
-    <div class="buildup-head"><div><small>REAL-SCENE 5-LAYER FLOWER BORDER · 华中8区五层花境实景示范</small><h3>庭院植物与花境五层实景空间导览（实时联动当前选配品种）</h3></div><span>点击实景可放大</span></div>
-    <div id="flowerBorderReal" class="border-real-wrap"></div>
-  </div>
-  <div class="plant-groups">
-    <article class="panel group"><div><h3>上木骨干与特选造型乔木（胸径Φ / 地径D / 株高H / 冠幅P）</h3><button class="button open-picker" data-default="乔木">＋ 从百种实景植物库选配乔木</button></div><div id="chosenTrees" class="chosen"></div></article>
-    <article class="panel group"><div><h3>花灌木、修剪灌木球与竹藤（冠幅P / 株高H）</h3><button class="button open-picker" data-default="灌木">＋ 选配灌木球类与竹藤</button></div><div id="chosenShrubs" class="chosen"></div></article>
-    <article class="panel group"><div><h3>花境宿根、观赏草与草坪地被（盆径 / 冠幅P / 每㎡密度）</h3><button class="button open-picker" data-default="地被">＋ 选配花境宿根与草坪地被</button></div><div id="chosenGround" class="chosen"></div></article>
-  </div>
-</section>
-
-<section id="features" class="section"><div class="heading"><div><em>05</em><div><h2>构筑物、水系水池、置石小品与全风格庭院灯</h2><p>涵盖廊架景墙、锦鲤池/镜面跌水/生态溪流/涌泉钵及现代、新中式、日式石灯笼、英式复古、照树与水下灯带实景选配。</p></div></div><div id="featCategoryTabs" class="chips"></div></div><div id="featureGrid" class="feature-grid"></div></section>
-
-<section id="materials" class="section"><div class="heading"><div><em>06</em><div><h2>硬景铺装实景图库与施工构造定额</h2><p>芝麻黑火烧面、芝麻灰、高耐炭化重竹、PC仿石砖、陶土烧结砖等全部配备实景微距照与四项闭合施工定额。</p></div></div><div id="matCategoryTabs" class="chips"></div></div>
-  <div id="materialGrid" class="material-grid"></div>
-  <div class="build-layout">
-    <div class="panel buildup">
-      <div class="buildup-head"><div><small>REAL MATERIAL &amp; CONSTRUCTION LAYERS · 实景特写与分层做法</small><h3 id="buildTitle">芝麻黑火烧面花岗岩</h3></div><div id="matTierTabs" class="mat-tier-tabs"></div></div>
-      <div id="buildPhotoBanner" class="build-photo-banner"></div>
-      <ol id="buildLayers"></ol>
+      <div class="top-actions">
+        <button id="theme" class="ghost theme-btn" type="button" aria-label="切换明暗主题">夜览模式</button>
+      </div>
     </div>
-    <div class="panel cost-breakdown">
-      <div class="buildup-head"><div><small>施工级综合单价定额拆解（100% 闭合）</small><h3 id="costTitle">¥0 /㎡</h3></div><span>四项定额 + 工料机</span></div>
-      <div id="quotaCards" class="quota-cards"></div>
-      <small class="sub-split-title">底层工料机七项核算明细</small>
-      <ul id="costRows"></ul>
-      <p class="note" id="wasteNote"></p>
+  </header>
+
+  <!-- 实时图库与定额状态丝带 -->
+  <div id="dataStrip" class="data-strip">
+    <div class="wrap">
+      <span class="dot"></span>
+      <span id="dataStatus">正在加载全本地实景植物与施工定额库…</span>
+      <span class="offline-pill">100% 本地高清实景图库 · 零外链静态架构</span>
     </div>
   </div>
-</section>
 
-<section id="boq" class="section"><div class="heading"><div><em>07</em><div><h2>施工预算基准价工程清单（BOQ）</h2><p>卡片标价、规格档次与清单合价 100% 同源闭合，支持直接输出施工预算基准价。</p></div></div><div class="tools"><label class="chk-pill"><input type="checkbox" id="chkMeasures" checked> 计入工况措施费</label><label class="chk-pill"><input type="checkbox" id="chkTax"> 计入9%增值税</label><div class="tabs"><button class="tab active" data-view="cost">施工预算定额版</button><button class="tab" data-view="owner">业主汇报汇总版</button></div><button id="printBoq" class="ghost dark-btn" type="button">打印预算单</button><button id="export" class="button" type="button">导出预算 CSV</button></div></div>
-  <div class="table"><table><thead><tr><th>分部</th><th>项目名称</th><th>选定施工规格（Φ/D/P/H 或构造厚度）</th><th>单位</th><th>工程量</th><th>综合单价</th><th>定额单价构成明细</th><th>合价</th></tr></thead><tbody id="boqBody"></tbody><tfoot id="boqFoot"><tr><td colspan="7">施工预算基准合计</td><td id="boqTotal">¥0</td></tr></tfoot></table></div>
-  <div id="ownerView" class="owner-view" hidden></div>
-  <p class="note">计价依据：GB/T 50858-2024《园林绿化工程工程量计算标准》与园林绿化消耗量定额华中过渡带（8区）市场综合基准价。现场地质特殊处理、远途超大苗特运及结构隐蔽工程请结合施工图实测复核。</p>
-</section>
+  <!-- 事务所级视觉主展台 Hero -->
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <div class="hero-kicker">
+          <span class="hero-mark"></span>
+          <span>ZONE-8 COURTYARD ARCHITECTURE &amp; GB/T 50858-2024 SYSTEM</span>
+        </div>
+        <h1>东方造园美学与<em>施工定额</em>设计台</h1>
+        <p class="hero-lead">
+          融合《600种景观园林植物图鉴》、华中过渡带（8区）微气候营造经验与 <strong>GB/T 50858-2024</strong> 工程量标准。从风格意境、空间闭合配比、五层花境群落，到水系夜景与硬景构造断面，全流程本地实景呈现并直出施工预算基准价。
+        </p>
+        <div class="hero-pillars">
+          <div><small>BOTANICAL ARCHIVE</small><b>578 种实景植物与五层花境</b></div>
+          <div><small>TECTONIC DETAIL</small><b>107 项硬景微距与四项定额</b></div>
+          <div><small>COURTYARD ELEMENTS</small><b>21 项水系构筑与全风格灯具</b></div>
+        </div>
+        <div class="hero-actions">
+          <button class="button hero-primary" type="button" data-goto="#style">探索实景造园风格</button>
+          <button class="ghost hero-ghost" type="button" data-goto="#boq">审阅施工预算清单 →</button>
+        </div>
+      </div>
 
-<section id="toolbox" class="section"><div class="heading"><div><em>08</em><div><h2>项目询价覆写工具箱</h2><p>可将当地苗圃实询价或石材到场价填入覆写栏，BOQ 与顶部总预算即时重算，标「自定」可一键恢复定额基准价。</p></div></div></div>
-  <div class="panel override-panel"><div class="buildup-head"><div><small>UNIT-PRICE OVERRIDES</small><h3>综合单价项目覆写表</h3></div><button id="resetOverrides" class="ghost dark-btn">全部恢复定额基价</button></div>
-    <div class="table"><table class="override-table"><thead><tr><th>项目与规格</th><th>单位</th><th>定额基准单价</th><th>询价覆写</th><th>当前执行单价</th></tr></thead><tbody id="overrideBody"></tbody></table></div>
+      <!-- 右侧高定造价与空间配比总览档案卡 -->
+      <aside class="hero-stat" aria-label="项目预算与配比实时总览">
+        <div class="dossier-head">
+          <small id="heroCostLabel">PROJECT VALUATION · 当前施工预算基准总价</small>
+          <span class="dossier-badge" id="heroMetaCity">华中8区 · 150㎡</span>
+        </div>
+        <strong id="heroCost">¥0</strong>
+        <div class="dossier-sub">
+          <span id="heroPerM2">约 ¥0/㎡</span>
+          <span class="dossier-sep">·</span>
+          <span id="heroSelectionMeta">植物 0 种 · 景观要素 0 项</span>
+        </div>
+        <div class="hero-bar" aria-hidden="true">
+          <i id="heroSegGreen" style="width:47%"></i>
+          <i id="heroSegPaving" style="width:40%"></i>
+          <i id="heroSegWater" style="width:13%"></i>
+        </div>
+        <div class="hero-mini">
+          <div><span>绿化种植</span><b id="heroGreen">0㎡</b></div>
+          <div><span>硬质铺装</span><b id="heroPaving">0㎡</b></div>
+          <div><span>水景/构筑</span><b id="heroWater">0㎡</b></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- 吸顶式八步建筑设计工作流与动态预算中枢 -->
+  <div class="sticky">
+    <div class="wrap sticky-console">
+      <nav class="stepnav" aria-label="设计流程步骤">
+        <div class="steps" id="steps">
+          <a href="#project" data-step="project" class="active"><em>01</em><span>场地工况</span></a>
+          <a href="#style" data-step="style"><em>02</em><span>实景风格</span></a>
+          <a href="#space" data-step="space"><em>03</em><span>空间配比</span></a>
+          <a href="#plants" data-step="plants"><em>04</em><span>植物花境</span></a>
+          <a href="#features" data-step="features"><em>05</em><span>水系灯具</span></a>
+          <a href="#materials" data-step="materials"><em>06</em><span>硬景定额</span></a>
+          <a href="#boq" data-step="boq"><em>07</em><span>施工预算</span></a>
+          <a href="#toolbox" data-step="toolbox"><em>08</em><span>询价覆写</span></a>
+        </div>
+      </nav>
+      <div class="budget" aria-label="实时空间与造价校核">
+        <span>面积 <b id="kArea">150㎡</b></span>
+        <span>绿化 <b id="kGreen">70.5㎡</b></span>
+        <span>铺装 <b id="kPaving">60㎡</b></span>
+        <span>水景/构筑 <b id="kWater">19.5㎡</b></span>
+        <span class="total">预算基准 <b id="kCost">¥0</b></span>
+      </div>
+    </div>
   </div>
-</section></main>
-<footer><div class="wrap">灵感屋 · 庭院设计百宝箱 <span>华中8区全本地高清实景 &amp; 施工定额全覆盖版 · 零外链静态架构</span></div></footer>
-<div class="bottombar"><div class="wrap budget-bottom">
-  <div class="bb-total"><small>施工预算基准总价</small><b id="bbCost">¥0</b><span id="bbPerM2">约 ¥0/㎡</span></div>
-  <div class="bb-break" id="bbBreak"></div>
-  <div class="bb-actions"><span class="bb-area" id="bbArea">150㎡</span><button class="bb-view" data-bbview="owner">业主汇报</button><button class="bb-view active" data-bbview="cost">施工算量</button></div>
-</div></div>
-<div id="drawer" class="drawer" aria-hidden="true"><div class="scrim" data-close></div><aside><header><div><small id="pickerClimate">华中过渡（8区）</small><h2>百种实景园林植物与花境选品库</h2></div><button class="close" data-close>×</button></header><input id="search" class="search" placeholder="搜索中文名 / 拉丁学名 / 8区习性（如：罗汉松、羽毛枫、海桐球、矾根）"><div class="filter"><b>植物分类</b><div id="categoryTabs" class="chips"></div></div><div class="filter"><b>花境立面分层</b><div id="layerTabs" class="chips"></div></div><div class="filter"><b>观赏属性</b><div id="featureTabs" class="chips"></div></div><div class="filter"><b>季相</b><div id="seasonTabs" class="chips"></div></div><div class="filter"><b>观赏月份</b><div id="monthTabs" class="chips"></div></div><div class="filter"><b>数据层级</b><div id="sourceTabs" class="chips"></div></div><div class="picker-meta"><span id="matchCount">0 个匹配</span><span id="pickerSource">已核验植物库</span></div><div id="pickerGrid" class="picker-grid"></div><div id="pickerPager" class="picker-pager"></div></aside></div>
-<div id="compareModal" class="modal" aria-hidden="true"><div class="scrim compare-close"></div><section><header><div><small>LOCAL SCHEME COMPARISON</small><h2>方案 A / B / C 横向造价与配比对比</h2></div><button class="close compare-close">×</button></header><div id="compareGrid" class="compare-grid"></div></section></div>
-<div id="imgModal" class="modal" aria-hidden="true"><div class="scrim img-modal-close"></div><section class="img-lightbox"><header><div><small>HIGH-RESOLUTION REAL SCENE</small><h2 id="lightboxTitle">实景大图预览</h2></div><button class="close img-modal-close">×</button></header><div class="lightbox-body"><img id="lightboxImg" src="" alt="实景预览"><p id="lightboxDesc"></p></div></section></div>
-<div id="toast" class="toast"></div></body></html>
+
+  <main class="wrap">
+    <!-- 01 场地工况 -->
+    <section id="project" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>01</em>
+          <div>
+            <span class="eyebrow">SITE &amp; MICROCLIMATE PARAMETERS</span>
+            <h2>项目与华中8区场地工况</h2>
+            <p>地区、气候过渡带、庭院面积及新旧院进场工况实时联动适生苗木筛选与施工措施定额。</p>
+          </div>
+        </div>
+        <div class="tools">
+          <button class="ghost dark-btn slot-save" type="button" data-slot="A">存档 A</button>
+          <button class="ghost dark-btn slot-save" type="button" data-slot="B">存档 B</button>
+          <button class="ghost dark-btn slot-save" type="button" data-slot="C">存档 C</button>
+          <button id="compare" class="button" type="button">多方案比选</button>
+        </div>
+      </div>
+
+      <div class="panel fields">
+        <label>
+          <span>项目城市 / 区位</span>
+          <input id="city" value="濮阳 / 武汉（8区过渡带）">
+        </label>
+        <label>
+          <span>适生气候分区</span>
+          <select id="climate">
+            <option value="华中过渡" selected>华中过渡（8区实操基准）</option>
+            <option value="华北温带">华北温带（6-7区）</option>
+            <option value="华东暖温带">华东暖温带（8b-9a区）</option>
+            <option value="华南亚热带">华南亚热带（9b-11区）</option>
+            <option value="西南高原亚热带">西南高原亚热带（8-10区）</option>
+            <option value="全部">全部气候区（全库检索）</option>
+          </select>
+        </label>
+        <label>
+          <span>庭院计价总面积（㎡）</span>
+          <input id="area" type="number" min="20" step="1" value="150">
+        </label>
+        <label>
+          <span>庭院朝向与日照</span>
+          <select id="sun">
+            <option>南向 / 全日照</option>
+            <option>东西向 / 半日照（避西晒）</option>
+            <option>北向 / 耐阴天井</option>
+          </select>
+        </label>
+        <label>
+          <span>营造工艺与定额档位</span>
+          <select id="grade">
+            <option value="1">标准定额基价 (×1.00)</option>
+            <option value="1.15" selected>品质精工庭院 (×1.15)</option>
+            <option value="1.35">高定私享造园 (×1.35)</option>
+          </select>
+        </label>
+        <label>
+          <span>现场进场工况</span>
+          <select id="site">
+            <option>毛坯新院（常规进场）</option>
+            <option>老院翻新（含破拆清运措施）</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <!-- 02 造园实景风格 -->
+    <section id="style" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>02</em>
+          <div>
+            <span class="eyebrow">CURATED COURTYARD ARCHETYPES</span>
+            <h2>造园实景风格一键配景</h2>
+            <p>甄选四大经典东方与现代庭院美学母题；点选风格即可自动载入适生乔灌花境、铺装石材、水系及主题庭院灯。</p>
+          </div>
+        </div>
+        <span class="chip stat" id="styleStat">自由定制方案</span>
+      </div>
+      <div id="styleGrid" class="style-grid"></div>
+      <div id="styleDetail" class="style-detail"></div>
+    </section>
+
+    <!-- 03 动态空间配比 -->
+    <section id="space" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>03</em>
+          <div>
+            <span class="eyebrow">SPATIAL PROPORTION &amp; CLOSURE</span>
+            <h2>动态空间闭合配比</h2>
+            <p>自由调配软景绿化与硬质铺装占比，水景及构筑空间自动补差配平，确保总面积严格 100% 闭合。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-layout">
+        <div class="panel sliders">
+          <label>
+            <span class="slider-label"><i class="c green"></i>绿化种植区（软景群落）</span>
+            <strong id="greenText">47%</strong>
+            <input id="green" type="range" min="0" max="100" value="47">
+          </label>
+          <label>
+            <span class="slider-label"><i class="c slate"></i>硬质铺装区（园路平台）</span>
+            <strong id="pavingText">40%</strong>
+            <input id="paving" type="range" min="0" max="100" value="40">
+          </label>
+          <label class="slider-locked">
+            <span class="slider-label"><i class="c blue"></i>水景 / 构筑物区（自动闭合补差）</span>
+            <strong id="waterText">13%</strong>
+            <input id="water" type="range" min="0" max="100" value="13" disabled>
+          </label>
+        </div>
+
+        <div class="panel distribution">
+          <div class="dist-visual">
+            <div id="spaceDonut" class="space-donut" aria-hidden="true"></div>
+            <div class="dist-bars">
+              <div class="dist-head">
+                <small>ARCHITECTURAL AREA BALANCE · 场地面积分配</small>
+                <span class="closure-pill">∑ = 100% 闭合</span>
+              </div>
+              <div class="segments">
+                <i id="segGreen"></i>
+                <i id="segPaving"></i>
+                <i id="segWater"></i>
+              </div>
+              <div class="legend">
+                <span><i class="c green"></i>绿化种植 <b id="greenArea">70.5㎡</b></span>
+                <span><i class="c slate"></i>硬质铺装 <b id="pavingArea">60㎡</b></span>
+                <span><i class="c blue"></i>水景/构筑 <b id="waterArea">19.5㎡</b></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric">
+            <div><small>生态绿地率</small><b id="greenRate">47%</b></div>
+            <div><small>硬景与水系率</small><b id="hardRate">53%</b></div>
+            <div><small>测绘面积校核</small><b class="ok">100% 闭合</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 植物与花境五层空间 -->
+    <section id="plants" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>04</em>
+          <div>
+            <span class="eyebrow">BOTANICAL STRATIFICATION &amp; FLOWER BORDER</span>
+            <h2>实景植物配置与花境五层空间</h2>
+            <p>578 种园林植物全量配备本地实景照片（点击任意图片可微距放大），按 Φ/D/P/H 三档工程规格独立核算四项定额。</p>
+          </div>
+        </div>
+        <div class="tools">
+          <span class="chip stat" id="plantLibStat">实景植物库加载中</span>
+        </div>
+      </div>
+
+      <div class="panel border-elevation-panel">
+        <div class="buildup-head">
+          <div>
+            <small>FIVE-LAYER BOTANICAL ELEVATION · 华中8区五层花境实景空间导览</small>
+            <h3>庭院植物群落五层垂直天际线（实时联动当前选配品种）</h3>
+          </div>
+          <span class="zoom-hint-badge">点击实景全景放大审阅</span>
+        </div>
+        <div id="flowerBorderReal" class="border-real-wrap"></div>
+      </div>
+
+      <div class="plant-groups">
+        <article class="panel group">
+          <div class="group-header">
+            <div>
+              <span class="group-kicker">UPPER CANOPY · 骨架天际线</span>
+              <h3>上木骨干与特选造型乔木 <small id="countTrees" class="group-count"></small></h3>
+              <p class="group-sub">计量口径：胸径 Φ / 地径 D / 株高 H / 冠幅 P（含土球吊装、支撑与一年成活养护）</p>
+            </div>
+            <button class="button open-picker" type="button" data-default="乔木">＋ 选配骨干与造型乔木</button>
+          </div>
+          <div id="chosenTrees" class="chosen"></div>
+        </article>
+
+        <article class="panel group">
+          <div class="group-header">
+            <div>
+              <span class="group-kicker">MID-STORY STRUCTURE · 中层围合与季相</span>
+              <h3>花灌木、修剪造型球类与竹藤 <small id="countShrubs" class="group-count"></small></h3>
+              <p class="group-sub">计量口径：冠幅 P / 株高 H（形成空间围合、视觉焦点与四时花叶转换）</p>
+            </div>
+            <button class="button open-picker" type="button" data-default="灌木">＋ 选配灌木球类与竹藤</button>
+          </div>
+          <div id="chosenShrubs" class="chosen"></div>
+        </article>
+
+        <article class="panel group">
+          <div class="group-header">
+            <div>
+              <span class="group-kicker">PERENNIAL BORDER &amp; GROUNDCOVER · 自然花境与基底</span>
+              <h3>花境宿根、观赏草与草坪地被 <small id="countGround" class="group-count"></small></h3>
+              <p class="group-sub">计量口径：盆径 / 冠幅 P / 每㎡栽植密度（按绿化分摊面积自动核算）</p>
+            </div>
+            <button class="button open-picker" type="button" data-default="地被">＋ 选配花境宿根与草坪地被</button>
+          </div>
+          <div id="chosenGround" class="chosen"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 构筑物、水系与全风格庭院灯 -->
+    <section id="features" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>05</em>
+          <div>
+            <span class="eyebrow">PAVILIONS, WATERSCAPES &amp; ARCHITECTURAL LIGHTING</span>
+            <h2>构筑物、水系水池、置石小品与全风格庭院灯</h2>
+            <p>涵盖榫卯/百叶廊架、月洞景墙、生态锦鲤池/镜面跌水/涌泉水钵，以及八大风格低压夜景照明系统实景选配。</p>
+          </div>
+        </div>
+        <div id="featCategoryTabs" class="chips"></div>
+      </div>
+      <div id="featureGrid" class="feature-grid"></div>
+    </section>
+
+    <!-- 06 硬景铺装与施工构造定额 -->
+    <section id="materials" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>06</em>
+          <div>
+            <span class="eyebrow">HARDSCAPE MATERIAL PALETTE &amp; TECTONIC QUOTA</span>
+            <h2>硬景铺装实景选材墙与施工构造定额</h2>
+            <p>芝麻黑火烧面、芝麻灰、黄金麻、高耐炭化重竹、陶土烧结砖等 107 项选材均配备微距实景与四项闭合施工定额。</p>
+          </div>
+        </div>
+        <div id="matCategoryTabs" class="chips"></div>
+      </div>
+
+      <div id="materialGrid" class="material-grid"></div>
+
+      <div class="build-layout">
+        <div class="panel buildup">
+          <div class="buildup-head">
+            <div>
+              <small>TECTONIC SECTION &amp; MACRO TEXTURE · 实景肌理与分层构造</small>
+              <h3 id="buildTitle">芝麻黑火烧面花岗岩</h3>
+            </div>
+            <div id="matTierTabs" class="mat-tier-tabs"></div>
+          </div>
+          <div id="buildPhotoBanner" class="build-photo-banner"></div>
+          <ol id="buildLayers"></ol>
+        </div>
+
+        <div class="panel cost-breakdown">
+          <div class="buildup-head">
+            <div>
+              <small>CLOSED QUOTA BREAKDOWN · 施工级综合单价拆解（100% 闭合）</small>
+              <h3 id="costTitle">¥0 /㎡</h3>
+            </div>
+            <span>四项定额 · 七项工料机</span>
+          </div>
+          <div id="quotaCards" class="quota-cards"></div>
+          <small class="sub-split-title">底层工料机七项同步核算明细</small>
+          <ul id="costRows"></ul>
+          <p class="note" id="wasteNote"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 施工预算清单 BOQ -->
+    <section id="boq" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>07</em>
+          <div>
+            <span class="eyebrow">BILL OF QUANTITIES &amp; EXECUTIVE SUMMARY</span>
+            <h2>施工预算基准价工程清单（BOQ）</h2>
+            <p>选材卡片单价、规格档次与清单合价 100% 同源平账，一键切换施工算量清单与高定业主汇报提案页。</p>
+          </div>
+        </div>
+        <div class="tools">
+          <label class="chk-pill"><input type="checkbox" id="chkMeasures" checked> 计入工况措施费</label>
+          <label class="chk-pill"><input type="checkbox" id="chkTax"> 计入9%增值税</label>
+          <div class="tabs">
+            <button class="tab active" type="button" data-view="cost">施工预算定额版</button>
+            <button class="tab" type="button" data-view="owner">业主汇报汇总版</button>
+          </div>
+          <button id="printBoq" class="ghost dark-btn" type="button">打印提案单</button>
+          <button id="export" class="button" type="button">导出 Excel/CSV</button>
+        </div>
+      </div>
+
+      <div id="boqTableWrap" class="table">
+        <table>
+          <thead>
+            <tr>
+              <th>分部</th>
+              <th>项目名称</th>
+              <th>选定施工规格（Φ/D/P/H 或构造厚度）</th>
+              <th>单位</th>
+              <th class="num">工程量</th>
+              <th class="num">综合单价</th>
+              <th>定额单价构成明细</th>
+              <th class="num">合价</th>
+            </tr>
+          </thead>
+          <tbody id="boqBody"></tbody>
+          <tfoot id="boqFoot">
+            <tr>
+              <td colspan="7">施工预算基准合计</td>
+              <td id="boqTotal" class="num">¥0</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div id="ownerView" class="owner-view" hidden></div>
+
+      <p class="note">
+        计价依据：GB/T 50858-2024《园林绿化工程工程量计算标准》及园林绿化消耗量定额华中过渡带（8区）市场综合基准价。现场特殊地质处理、远途超大特选苗专车吊运及地下隐蔽管网请结合施工图实测复核。
+      </p>
+    </section>
+
+    <!-- 08 项目询价覆写工具箱 -->
+    <section id="toolbox" class="section">
+      <div class="heading">
+        <div class="heading-title">
+          <em>08</em>
+          <div>
+            <span class="eyebrow">MARKET INQUIRY &amp; UNIT-PRICE OVERRIDES</span>
+            <h2>项目实询价穿透覆写工具箱</h2>
+            <p>支持将当地苗圃到场实询价或石材加工价填入覆写栏，BOQ 清单与全局总造价即时联动重算，可随时一键恢复定额基价。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel override-panel">
+        <div class="buildup-head">
+          <div>
+            <small>UNIT-PRICE OVERRIDE LEDGER · 单价穿透调差台账</small>
+            <h3>分部分项综合单价覆写表</h3>
+          </div>
+          <button id="resetOverrides" class="ghost dark-btn" type="button">全部恢复定额基价</button>
+        </div>
+        <div class="table">
+          <table class="override-table">
+            <thead>
+              <tr>
+                <th>项目名称与工程规格</th>
+                <th>单位</th>
+                <th class="num">定额基准单价</th>
+                <th class="num">实询价覆写</th>
+                <th class="num">当前执行单价</th>
+              </tr>
+            </thead>
+            <tbody id="overrideBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <b>灵感屋 · 庭院设计百宝箱</b>
+        <small>ATELIER LINGGAN · COURTYARD ARCHITECTURE &amp; CONSTRUCTION QUOTA STUDIO</small>
+      </div>
+      <div class="footer-meta">华中8区全本地高清实景 &amp; GB/T 50858-2024 施工定额全覆盖版 · 零外链静态架构</div>
+    </div>
+  </footer>
+
+  <!-- 底部悬浮造价指挥舱 -->
+  <div class="bottombar">
+    <div class="wrap budget-bottom">
+      <div class="bb-total">
+        <small>施工预算基准总价</small>
+        <div class="bb-total-row">
+          <b id="bbCost">¥0</b>
+          <span id="bbPerM2">约 ¥0/㎡</span>
+        </div>
+      </div>
+      <div class="bb-break" id="bbBreak"></div>
+      <div class="bb-actions">
+        <span class="bb-area" id="bbArea">150㎡</span>
+        <button class="bb-view" type="button" data-bbview="owner">业主汇报</button>
+        <button class="bb-view active" type="button" data-bbview="cost">施工算量</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 百种实景植物选品抽屉 -->
+  <div id="drawer" class="drawer" aria-hidden="true">
+    <div class="scrim" data-close></div>
+    <aside aria-label="园林植物与花境选品库">
+      <div class="drawer-head-sticky">
+        <header>
+          <div>
+            <small id="pickerClimate">华中过渡（8区）</small>
+            <h2>百种实景园林植物与花境选品图鉴</h2>
+          </div>
+          <div class="drawer-head-actions">
+            <button id="resetFilters" class="ghost dark-btn" type="button">重置筛选</button>
+            <button class="close" type="button" data-close aria-label="关闭选品库">×</button>
+          </div>
+        </header>
+        <div class="search-wrap">
+          <input id="search" class="search" placeholder="检索中文名 / 拉丁学名 / 8区营造习性（如：造型罗汉松、羽毛枫、海桐球、矾根）">
+        </div>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter"><b>植物品类</b><div id="categoryTabs" class="chips"></div></div>
+        <div class="filter"><b>花境分层</b><div id="layerTabs" class="chips"></div></div>
+        <div class="filter"><b>观赏特征</b><div id="featureTabs" class="chips"></div></div>
+        <div class="filter"><b>四时季相</b><div id="seasonTabs" class="chips"></div></div>
+        <div class="filter"><b>观赏月份</b><div id="monthTabs" class="chips"></div></div>
+        <div class="filter"><b>数据层级</b><div id="sourceTabs" class="chips"></div></div>
+      </div>
+
+      <div class="picker-meta">
+        <span id="matchCount">0 个匹配</span>
+        <span id="pickerSource">已核验植物库</span>
+      </div>
+      <div id="pickerGrid" class="picker-grid"></div>
+      <div id="pickerPager" class="picker-pager"></div>
+    </aside>
+  </div>
+
+  <!-- 方案对比弹窗 -->
+  <div id="compareModal" class="modal" aria-hidden="true">
+    <div class="scrim compare-close"></div>
+    <section aria-label="多方案横向比选">
+      <header>
+        <div>
+          <small>SCHEME BENCHMARKING · 多方案横向造价与配比比选</small>
+          <h2>当前方案与存档 A / B / C 对比分析</h2>
+        </div>
+        <button class="close compare-close" type="button" aria-label="关闭对比弹窗">×</button>
+      </header>
+      <div id="compareGrid" class="compare-grid"></div>
+    </section>
+  </div>
+
+  <!-- 高清实景大图审阅灯箱 -->
+  <div id="imgModal" class="modal" aria-hidden="true">
+    <div class="scrim img-modal-close"></div>
+    <section class="img-lightbox" aria-label="高清实景大图审阅">
+      <header>
+        <div>
+          <small>ATELIER LINGGAN · HIGH-RESOLUTION SPECIMEN VIEW</small>
+          <h2 id="lightboxTitle">实景大图预览</h2>
+        </div>
+        <button class="close img-modal-close" type="button" aria-label="关闭大图">×</button>
+      </header>
+      <div class="lightbox-body">
+        <div class="lightbox-stage">
+          <img id="lightboxImg" src="" alt="实景预览">
+          <span class="atelier-watermark">灵感屋</span>
+        </div>
+        <p id="lightboxDesc"></p>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

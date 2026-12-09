@@ -127,3 +127,37 @@ test('数据源筛选、植物规格切换、硬景四项定额与 CSV 导出完
   w.document.querySelector('#export').click();
   assert.match(exported, /\.csv$/);
 });
+
+test('高定事务所版回归：硬景三档七项工料机闭合、双端视图同步、空间滑块夹紧与手动算量复位', async () => {
+  const w = await boot();
+  const d = w.document;
+
+  for (const tier of ['eco', 'std', 'premium']) {
+    d.querySelector(`[data-mattier="${tier}"]`).click();
+    const titleNum = Number(d.querySelector('#costTitle').textContent.replace(/[^\d]/g, ''));
+    const sum7 = [...d.querySelectorAll('#costRows li b')].reduce((s, el) => s + Number(el.textContent.replace(/[^\d-]/g, '')), 0);
+    const sum4 = [...d.querySelectorAll('#quotaCards .q-head b')].reduce((s, el) => s + Number(el.textContent.replace(/[^\d-]/g, '')), 0);
+    assert.equal(sum4, titleNum, `${tier} 四项定额应等于总单价`);
+    assert.equal(sum7, titleNum, `${tier} 七项工料机应等于总单价`);
+  }
+
+  d.querySelector('.tab[data-view="owner"]').click();
+  assert.equal(d.querySelector('#boqTableWrap').hidden, true);
+  assert.equal(d.querySelector('#ownerView').hidden, false);
+  assert.equal(d.querySelector('#toolbox .table').hidden, false);
+  assert.ok(d.querySelector('.bb-view[data-bbview="owner"]').classList.contains('active'));
+
+  assert.ok(d.querySelector('#spaceDonut svg'));
+  const greenSlider = d.querySelector('#green');
+  const pavingSlider = d.querySelector('#paving');
+  greenSlider.value = '80';
+  pavingSlider.value = '50';
+  greenSlider.dispatchEvent(new w.Event('input'));
+  assert.equal(pavingSlider.value, '20');
+
+  d.querySelector('#chosenTrees [data-qty="inc"]').click();
+  const resetQtyBtn = d.querySelector('#chosenTrees [data-qty="reset"]');
+  assert.ok(resetQtyBtn);
+  resetQtyBtn.click();
+  assert.equal(d.querySelector('#chosenTrees [data-qty="reset"]'), null);
+});
