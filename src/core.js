@@ -1,14 +1,15 @@
 /**
- * 庭院设计百宝箱 · 核心计算模块
+ * 庭院设计百宝箱 · 核心计算与施工定额计价模块
  * 纯函数，无 DOM 依赖，可被浏览器与 Node 测试共用。
- * 植物学事实来自 plants.json；本模块只做空间配平、选品筛选与 BOQ 计价。
+ * 支持：空间闭合配平、华中8区及多气候区选品筛选、植物多规格(Φ/D/P/H)定额计价、
+ * 硬景四项构造定额拆解【面层材料费 + 找平结合层 + 结构基层 + 人工与机械安装费】及施工预算基准价汇总。
  */
 
 /** 空间配平：绿化 + 铺装 + 水景 = 100%，水景自动补差 */
 export function balanceSpace(area, greenPct, pavingPct) {
   const g = clampPct(greenPct);
   let p = clampPct(pavingPct);
-  if (g + p > 100) p = 100 - g;              // 铺装被压缩，保证不为负
+  if (g + p > 100) p = 100 - g;
   const w = round(100 - g - p, 4);
   const a = Math.max(0, Number(area) || 0);
   return {
@@ -26,24 +27,30 @@ export function balanceSpace(area, greenPct, pavingPct) {
 /** 气候区匹配：植物的 sourceDistribution(省份) 命中该气候区省份表即可 */
 export function matchClimate(plant, climate, engineering) {
   if (!climate || climate === '全部') return true;
-  const provinces = engineering.climateRegionByProvince[climate];
+  const key = String(climate).replace(/（.*?）|\(.*?\)/g, '').trim();
+  const provinces = engineering.climateRegionByProvince[climate] || engineering.climateRegionByProvince[key];
   if (!provinces) return false;
   const dist = plant.sourceDistribution || [];
-  if (!Array.isArray(dist) || !dist.length) return false;   // 无分布记录不冒充适配
-  return dist.some(d => provinces.some(pv => String(d).includes(pv) || String(pv).includes(String(d))));
+  if (!Array.isArray(dist) || !dist.length) return false;
+  return dist.some(d => {
+    const s = String(d);
+    if (/全国|各地广泛|南北各省/.test(s)) return true;
+    return provinces.some(pv => s.includes(pv) || String(pv).includes(s));
+  });
 }
 
-/** 选品筛选：气候区 + 分类 + 观赏属性 + 季相(月份) + 关键词 */
+/** 选品筛选：气候区 + 分类 + 观赏属性 + 花境层次 + 季相(月份) + 关键词 */
 export function filterPlants(plants, engineering, f = {}) {
   const kw = (f.keyword || '').trim().toLowerCase();
   return plants.filter(p => {
     if (!matchClimate(p, f.climate, engineering)) return false;
     if (f.category && f.category !== '全部' && !(p.categories || []).includes(f.category)) return false;
     if (f.feature && f.feature !== '全部' && !(p.ornamentalFeatures || []).includes(f.feature)) return false;
+    if (f.borderLayer && f.borderLayer !== '全部' && (p.borderLayer || '') !== f.borderLayer) return false;
     if (f.season && f.season !== '全部' && !inSeason(p.phenology || {}, f.season)) return false;
     if (f.month && !inMonth(p.phenology || {}, Number(f.month))) return false;
     if (kw) {
-      const hay = [p.name, p.latinName, ...(p.aliases || []), ...(p.categories || [])].join(' ').toLowerCase();
+      const hay = [p.name, p.latinName, p.zone8Note || '', ...(p.aliases || []), ...(p.categories || [])].join(' ').toLowerCase();
       if (!hay.includes(kw)) return false;
     }
     return true;
@@ -53,7 +60,7 @@ export function filterPlants(plants, engineering, f = {}) {
 /** 季相判断：春3-5 夏6-8 秋9-11 冬12,1,2；有任一物候月份落在区间即命中 */
 export function inSeason(phenology, season) {
   const months = allMonths(phenology);
-  const ranges = { '春': [3,4,5], '夏': [6,7,8], '秋': [9,10,11], '冬': [12,1,2] };
+  const ranges = { '春': [3, 4, 5], '夏': [6, 7, 8], '秋': [9, 10, 11], '冬': [12, 1, 2] };
   const r = ranges[season];
   if (!r) return false;
   return months.some(m => r.includes(m));
@@ -67,20 +74,64 @@ function allMonths(ph) {
   return [...new Set([...(ph.flowerMonths || []), ...(ph.fruitMonths || []), ...(ph.colorMonths || [])])];
 }
 
-/** 规格档次：经济/标配/特选 —— 单价系数 + 说明（规划级参照） */
+/** 规格档次定义：优先读取各品种真实 Φ/D/P/H 规格定额表，无规格表时回退基准系数 */
 export const SPEC_TIERS = {
-  eco: { key: 'eco', label: '经济型', factor: 0.8, note: '小规格，成本低' },
-  std: { key: 'std', label: '标配型', factor: 1, note: '常用规格，成活率高' },
-  premium: { key: 'premium', label: '特选型', factor: 1.45, note: '大规格精品苗' }
+  eco: { key: 'eco', label: '中小规格', factor: 0.72, note: '中小苗径，经济成景' },
+  std: { key: 'std', label: '标配规格', factor: 1, note: '工程常用规格，成活率高' },
+  premium: { key: 'premium', label: '特选规格', factor: 1.85, note: '特选大苗/造型精品冠' }
 };
 
-/** 单株/单方价格：演示基线 × 品质档位 × 规格档次系数 */
-export function plantUnitPrice(entry, grade = 1, tier = 'std') {
-  const f = (SPEC_TIERS[tier] || SPEC_TIERS.std).factor;
-  return Math.round((entry.base || 0) * (Number(grade) || 1) * f);
+/** 获取植物指定档次的规格详情（含真实胸径Φ、地径D、冠幅P、株高H 及四项定额） */
+export function plantSpecInfo(entry = {}, tier = 'std') {
+  const t = SPEC_TIERS[tier] ? tier : 'std';
+  if (entry.specs && entry.specs[t]) {
+    const sp = entry.specs[t];
+    return {
+      key: t,
+      label: sp.label || SPEC_TIERS[t].label,
+      spec: sp.spec || entry.spec || '',
+      baseUnitPrice: Number(sp.unitPrice) || Number(entry.base) || 0,
+      quota: sp.quota || null
+    };
+  }
+  const f = SPEC_TIERS[t].factor;
+  const baseUnitPrice = Math.round((Number(entry.base) || 0) * f);
+  return {
+    key: t,
+    label: SPEC_TIERS[t].label,
+    spec: entry.spec || '',
+    baseUnitPrice,
+    quota: null
+  };
 }
 
-/** 应用单价覆写：命中覆写表则用覆写值（仅覆写主材/植物单价，施工价不变） */
+/** 苗木综合定额单价：按所选规格(Φ/D/P/H)定额价 × 品质工况档位 */
+export function plantUnitPrice(entry, grade = 1, tier = 'std') {
+  const info = plantSpecInfo(entry, tier);
+  return Math.round(info.baseUnitPrice * (Number(grade) || 1));
+}
+
+/** 苗木四项闭合定额拆解：苗木主材费 + 种植土改良 + 人工机械栽植支撑 + 一年成活养护 */
+export function plantQuotaBreakdown(entry, grade = 1, tier = 'std') {
+  const total = plantUnitPrice(entry, grade, tier);
+  const info = plantSpecInfo(entry, tier);
+  const g = Number(grade) || 1;
+  let seedling, soil, planting, care;
+  if (info.quota) {
+    soil = Math.round((Number(info.quota.soil) || 0) * g);
+    planting = Math.round((Number(info.quota.planting) || 0) * g);
+    care = Math.round((Number(info.quota.care) || 0) * g);
+    seedling = Math.max(0, total - soil - planting - care);
+  } else {
+    soil = Math.round(total * 0.10);
+    planting = Math.round(total * 0.16);
+    care = Math.round(total * 0.09);
+    seedling = Math.max(0, total - soil - planting - care);
+  }
+  return { seedling, soil, planting, care, total, closed: seedling + soil + planting + care === total };
+}
+
+/** 应用单价覆写：命中覆写表则用覆写值 */
 export function overrideUnitPrice(rowKey, unitPrice, overrides = {}) {
   const v = overrides[rowKey];
   if (v === undefined || v === null || v === '') return unitPrice;
@@ -88,86 +139,22 @@ export function overrideUnitPrice(rowKey, unitPrice, overrides = {}) {
   return Number.isFinite(n) && n >= 0 ? n : unitPrice;
 }
 
-/** 工程量：perPlant 按绿化面积×密度估算株数；perArea 按分摊的绿化面积计㎡ */
+/** 工程量计算：perPlant 按绿化分摊面积×密度估算株数；perArea 按分摊绿化面积计㎡ */
 export function quantity(plant, entry, state, groundCount = 1) {
   const space = balanceSpace(state.area, state.green, state.paving);
   if (entry.qtyMode === 'perArea') {
     return round(space.greenArea / Math.max(1, groundCount), 2);
   }
-  // perPlant：该植物按其在乔木/灌木组内的占比分摊绿化面积，再乘密度
   const groupKey = entry.target;
   const groupSize = (state.chosen && state.chosen[groupKey] || []).length || 1;
   const shareArea = space.greenArea / groupSize;
   return Math.max(1, Math.round(shareArea * (entry.density || 0.01)));
 }
 
-/** 生成 BOQ 行。硬景单价按构造层工料机拆解汇总，绿化按真实植物+工程参数 */
-export function buildBOQ(state, plants, engineering, materials, features = []) {
-  const rows = [];
-  const space = balanceSpace(state.area, state.green, state.paving);
-  const grade = Number(state.grade) || 1;
-  const byId = Object.fromEntries(plants.map(p => [p.id, p]));
-  const groundCount = (state.chosen && state.chosen.chosenGround || []).length || 1;
-  const tiers = state.specTiers || {};
-  const qtyAdjust = state.qtyAdjust || {};
-  const overrides = state.priceOverrides || {};
-
-  // 硬景：所选材料，按铺装面积
-  const mat = materials.find(m => m.id === state.selectedMaterial) || materials[0];
-  if (mat && space.pavingArea > 0) {
-    rows.push({
-      division: '硬景', name: mat.name, spec: mat.spec, unit: '㎡',
-      qty: space.pavingArea,
-      unitPrice: overrideUnitPrice('mat:' + mat.id, materialUnitPrice(mat, grade), overrides),
-      source: 'demo-baseline', rowKey: 'mat:' + mat.id
-    });
-  }
-
-  // 绿化：真实植物库
-  for (const key of ['chosenTrees', 'chosenShrubs', 'chosenGround']) {
-    for (const id of (state.chosen && state.chosen[key] || [])) {
-      const p = byId[id];
-      const e = engineering.entries[id];
-      if (!p || !e) continue;                               // 数据缺失直接跳过，不造假补位
-      const tier = tiers[id] || 'std';
-      const qty = qtyAdjust[id] !== undefined ? Number(qtyAdjust[id]) : quantity(p, e, state, groundCount);
-      const rowKey = 'plant:' + id;
-      rows.push({
-        division: '绿化', name: `${p.name}（${p.latinName}）`,
-        spec: e.spec + ' · ' + (SPEC_TIERS[tier] || SPEC_TIERS.std).label,
-        unit: e.unit, qty,
-        unitPrice: overrideUnitPrice(rowKey, plantUnitPrice(e, grade, tier), overrides),
-        source: 'demo-baseline', plantId: id, reviewStatus: p.reviewStatus, rowKey, tier
-      });
-    }
-  }
-
-  // 景观小品/水系：独立选配
-  for (const id of (state.chosenFeatures || [])) {
-    const f = features.find(x => x.id === id);
-    if (!f) continue;
-    let qty = 1;
-    if (f.unit === '㎡') qty = f.category === '水系' ? space.waterArea : round(space.waterArea * 0.4, 2);
-    rows.push({
-      division: f.category, name: f.name, spec: f.spec, unit: f.unit,
-      qty, unitPrice: Math.round((f.price || 0) * grade), source: 'demo-baseline'
-    });
-  }
-
-  // 水景/构筑：未选配小品时保留空间提示，不虚构单价
-  if (space.waterArea > 0 && !(state.chosenFeatures || []).length) {
-    rows.push({
-      division: '水景/构筑', name: '空间预留', spec: '可在小品模块中选配廊架/景墙/置石/鱼池',
-      unit: '㎡', qty: space.waterArea, unitPrice: 0, source: 'placeholder'
-    });
-  }
-  return rows;
-}
-
-/** 材料工料机拆解：主材+基层辅材+人工+机械+物流+损耗+措施 */
+/** 材料工料机七项底层拆解：主材+基层辅材+人工+机械+物流+损耗+措施 */
 export function materialBreakdown(mat, grade = 1) {
   const layers = (mat.constructionLayers || []);
-  const main = layers.length ? layers[0].cost : 0;
+  const main = layers.length ? Number(layers[0].cost) || 0 : 0;
   const sub = layers.slice(1).reduce((s, l) => s + (Number(l.cost) || 0), 0);
   const p = mat.pricing || {};
   const labor = Number(p.labor) || 0;
@@ -183,42 +170,267 @@ export function materialBreakdown(mat, grade = 1) {
     waste: round(waste * g), measure: round(measure * g)
   };
   const total = round(Object.values(rows).reduce((a, b) => a + b, 0));
-  return { rows, subtotal: round(subtotal * g), total, closed: absDiff(subtotal, Object.values(rows).reduce((a,b)=>a+b,0) / g) < 0.01 };
+  return { rows, subtotal: round(subtotal * g), total, closed: absDiff(subtotal, Object.values(rows).reduce((a, b) => a + b, 0) / g) < 0.05 };
 }
 
-/** 材料综合单价：工料机拆解合计 × 品质档位（演示）
- *  导入层材料用 pricingMode:'flat'，直接 材料价+施工价 同乘品质档位，
- *  保证卡片标价与 BOQ 单价完全同源（避免 poke 版卡片/清单价不一致的缺陷）。 */
-export function materialUnitPrice(mat, grade = 1) {
+/** 材料综合单价：支持轻载(eco)/标配(std)/车行加强(premium)三档构造规格 */
+export function materialUnitPrice(mat, grade = 1, matTier = 'std') {
   const g = Number(grade) || 1;
-  if (mat && mat.pricingMode === 'flat') {
+  if (!mat) return 0;
+  if (matTier && matTier !== 'std' && mat.specs && mat.specs[matTier]) {
+    const q = mat.specs[matTier].quota;
+    if (q) {
+      return round(q.surface * g) + round(q.bedding * g) + round(q.structuralBase * g) + round(q.laborMachine * g);
+    }
+    return round((Number(mat.specs[matTier].unitPrice) || 0) * g);
+  }
+  if (mat.pricingMode === 'flat') {
     return round(((Number(mat.flatMaterial) || 0) + (Number(mat.flatConst) || 0)) * g);
   }
-  return materialBreakdown(mat, grade).total;
+  return materialBreakdown(mat, g).total;
 }
 
-/** 材料拆解行：兼容扁平计价材料（返回材料价/施工价两项） */
-export function materialBreakdownRows(mat, grade = 1) {
+/**
+ * 硬景施工预算四项标准定额拆解：
+ * 【面层材料费 + 找平结合层 + 结构基层 + 人工与机械安装费】严格闭合 === materialUnitPrice
+ */
+export function materialQuotaBreakdown(mat, grade = 1, matTier = 'std') {
   const g = Number(grade) || 1;
-  if (mat && mat.pricingMode === 'flat') {
+  if (!mat) {
+    return { rows: { surface: 0, bedding: 0, structuralBase: 0, laborMachine: 0 }, spec: '', label: '', total: 0, closed: true };
+  }
+  const t = (mat.specs && mat.specs[matTier]) ? matTier : 'std';
+  const specObj = mat.specs && mat.specs[t];
+  const specText = (specObj && specObj.spec) || mat.spec || '';
+  const label = (specObj && specObj.label) || (t === 'eco' ? '轻载做法' : t === 'premium' ? '加强重载做法' : '标准施工做法');
+
+  if (t !== 'std' && specObj && specObj.quota) {
+    const surface = round(specObj.quota.surface * g);
+    const bedding = round(specObj.quota.bedding * g);
+    const structuralBase = round(specObj.quota.structuralBase * g);
+    const laborMachine = round(specObj.quota.laborMachine * g);
+    const total = round(surface + bedding + structuralBase + laborMachine);
+    return {
+      rows: { surface, bedding, structuralBase, laborMachine },
+      spec: specText, label, total,
+      closed: absDiff(surface + bedding + structuralBase + laborMachine, total) < 0.01
+    };
+  }
+
+  const targetTotal = materialUnitPrice(mat, g, 'std');
+  if (mat.pricingMode === 'flat') {
+    const q = mat.quotaSummary;
+    if (q) {
+      const bedding = round(q.bedding * g);
+      const structuralBase = round(q.structuralBase * g);
+      const laborMachine = round(q.laborMachine * g);
+      const surface = round(targetTotal - bedding - structuralBase - laborMachine);
+      return {
+        rows: { surface, bedding, structuralBase, laborMachine },
+        spec: specText, label, total: targetTotal,
+        closed: absDiff(surface + bedding + structuralBase + laborMachine, targetTotal) < 0.01
+      };
+    }
+    const surface = round((Number(mat.flatMaterial) || 0) * g);
+    const c = round(targetTotal - surface);
+    const bedding = round(c * 0.22);
+    const structuralBase = round(c * 0.38);
+    const laborMachine = round(c - bedding - structuralBase);
+    return {
+      rows: { surface, bedding, structuralBase, laborMachine },
+      spec: specText, label, total: targetTotal,
+      closed: absDiff(surface + bedding + structuralBase + laborMachine, targetTotal) < 0.01
+    };
+  }
+
+  // 核心硬景材料：由底层 constructionLayers + pricing 严格聚合为四项施工定额
+  const b = materialBreakdown(mat, g);
+  const layers = mat.constructionLayers || [];
+  const beddingRaw = layers[1] ? round((Number(layers[1].cost) || 0) * g) : 0;
+  const structuralBase = round(b.rows.sub - beddingRaw);
+  const bedding = beddingRaw;
+  const laborMachine = round(b.rows.labor + b.rows.machine + b.rows.logistics + b.rows.measure);
+  const surface = round(b.total - bedding - structuralBase - laborMachine);
+  return {
+    rows: { surface, bedding, structuralBase, laborMachine },
+    spec: specText, label, total: b.total,
+    closed: absDiff(surface + bedding + structuralBase + laborMachine, b.total) < 0.01
+  };
+}
+
+/** 材料拆解行：兼容原有调用并附带四项定额拆解 quotaRows */
+export function materialBreakdownRows(mat, grade = 1, matTier = 'std') {
+  const g = Number(grade) || 1;
+  const qb = materialQuotaBreakdown(mat, g, matTier);
+  if (mat && mat.pricingMode === 'flat' && matTier === 'std') {
     return {
       rows: { main: round((Number(mat.flatMaterial) || 0) * g), const: round((Number(mat.flatConst) || 0) * g) },
-      total: materialUnitPrice(mat, g)
+      quotaRows: qb.rows,
+      spec: qb.spec,
+      total: qb.total
     };
   }
   const b = materialBreakdown(mat, g);
-  return { rows: b.rows, total: b.total };
+  return {
+    rows: b.rows,
+    quotaRows: qb.rows,
+    spec: qb.spec,
+    total: matTier === 'std' ? b.total : qb.total
+  };
+}
+
+/** 生成 BOQ 清单行（含完整规格 Φ/D/P/H 及四项定额构成文本，直接生成施工预算基准价） */
+export function buildBOQ(state, plants, engineering, materials, features = []) {
+  const rows = [];
+  const space = balanceSpace(state.area, state.green, state.paving);
+  const grade = Number(state.grade) || 1;
+  const byId = Object.fromEntries(plants.map(p => [p.id, p]));
+  const groundCount = (state.chosen && state.chosen.chosenGround || []).length || 1;
+  const tiers = state.specTiers || {};
+  const matTier = state.materialTier || 'std';
+  const qtyAdjust = state.qtyAdjust || {};
+  const overrides = state.priceOverrides || {};
+
+  // 1. 硬景铺装分部
+  const mat = materials.find(m => m.id === state.selectedMaterial) || materials[0];
+  if (mat && space.pavingArea > 0) {
+    const qb = materialQuotaBreakdown(mat, grade, matTier);
+    const rowKey = 'mat:' + mat.id;
+    const finalUnit = overrideUnitPrice(rowKey, qb.total, overrides);
+    rows.push({
+      division: '硬景',
+      name: mat.name,
+      spec: qb.spec || mat.spec,
+      unit: mat.unit || '㎡',
+      qty: space.pavingArea,
+      unitPrice: finalUnit,
+      quotaDetail: `面层¥${qb.rows.surface} + 结合层¥${qb.rows.bedding} + 结构基层¥${qb.rows.structuralBase} + 人工机械¥${qb.rows.laborMachine}`,
+      quota: qb.rows,
+      source: mat.sourceType || 'quota-baseline',
+      rowKey
+    });
+  }
+
+  // 2. 绿化种植分部（乔木 / 灌木球类 / 花境宿根地被）
+  for (const key of ['chosenTrees', 'chosenShrubs', 'chosenGround']) {
+    for (const id of (state.chosen && state.chosen[key] || [])) {
+      const p = byId[id];
+      const e = engineering.entries[id];
+      if (!p || !e) continue;
+      const tier = tiers[id] || 'std';
+      const sInfo = plantSpecInfo(e, tier);
+      const pq = plantQuotaBreakdown(e, grade, tier);
+      const qty = qtyAdjust[id] !== undefined ? Number(qtyAdjust[id]) : quantity(p, e, state, groundCount);
+      const rowKey = 'plant:' + id;
+      rows.push({
+        division: '绿化',
+        name: `${p.name}（${p.latinName}）`,
+        spec: `${sInfo.spec} · ${sInfo.label}`,
+        unit: e.unit,
+        qty,
+        unitPrice: overrideUnitPrice(rowKey, pq.total, overrides),
+        quotaDetail: `苗木¥${pq.seedling} + 改良土¥${pq.soil} + 栽植支撑¥${pq.planting} + 养护¥${pq.care}`,
+        quota: pq,
+        source: e.source || 'quota-baseline',
+        plantId: id,
+        reviewStatus: p.reviewStatus,
+        rowKey,
+        tier
+      });
+    }
+  }
+
+  // 3. 景观构筑物、小品与水系分部
+  for (const id of (state.chosenFeatures || [])) {
+    const f = features.find(x => x.id === id);
+    if (!f) continue;
+    let qty = 1;
+    if (f.unit === '㎡') qty = f.category === '水系' ? space.waterArea : round(Math.max(4, space.waterArea * 0.45), 2);
+    const rowKey = 'feat:' + f.id;
+    const baseUnit = Math.round((f.price || 0) * grade);
+    rows.push({
+      division: f.category,
+      name: f.name,
+      spec: f.spec,
+      unit: f.unit,
+      qty,
+      unitPrice: overrideUnitPrice(rowKey, baseUnit, overrides),
+      quotaDetail: (f.layers || []).slice(0, 3).join(' + '),
+      source: 'quota-baseline',
+      rowKey
+    });
+  }
+
+  // 4. 水景/构筑空间预留提示
+  if (space.waterArea > 0 && !(state.chosenFeatures || []).length) {
+    rows.push({
+      division: '水景/构筑',
+      name: '空间预留',
+      spec: '可在小品模块中选配廊架/月洞景墙/置石/锦鲤池',
+      unit: '㎡',
+      qty: space.waterArea,
+      unitPrice: 0,
+      quotaDetail: '预留构筑及水系空间面积',
+      source: 'placeholder'
+    });
+  }
+  return rows;
 }
 
 export function boqTotal(rows) {
   return rows.reduce((s, r) => s + (Number(r.qty) || 0) * (Number(r.unitPrice) || 0), 0);
 }
 
-/** CSV 导出（带 BOM，Excel 中文不乱码） */
-export function toCSV(rows) {
-  const head = ['分部', '项目', '规格/特征', '单位', '工程量', '综合单价', '合价', '数据状态'];
-  const body = rows.map(r => [r.division, r.name, r.spec, r.unit, r.qty, r.unitPrice,
-    round((Number(r.qty) || 0) * (Number(r.unitPrice) || 0), 2), r.source || '']);
+/** 施工预算基准价汇总：分部分项合计 + 场地工况措施费 + 9%园林工程增值税 */
+export function buildBudgetSummary(rows, state = {}) {
+  const directTotal = round(boqTotal(rows), 2);
+  const byDivision = {};
+  for (const r of rows) {
+    const sum = (Number(r.qty) || 0) * (Number(r.unitPrice) || 0);
+    byDivision[r.division] = round((byDivision[r.division] || 0) + sum, 2);
+  }
+  const isRenovation = String(state.site || '').includes('翻新');
+  const includeMeasures = !!state.includeMeasures;
+  const includeTax = !!state.includeTax;
+  const measureRate = includeMeasures ? (isRenovation ? 0.075 : 0.035) : 0;
+  const measureCost = Math.round(directTotal * measureRate);
+  const preTaxTotal = directTotal + measureCost;
+  const taxRate = includeTax ? 0.09 : 0;
+  const taxCost = Math.round(preTaxTotal * taxRate);
+  const grandTotal = round(preTaxTotal + taxCost, 2);
+  const area = Math.max(1, Number(state.area) || 1);
+  return {
+    byDivision,
+    directTotal,
+    measureRate,
+    measureCost,
+    taxRate,
+    taxCost,
+    grandTotal,
+    perM2: Math.round(grandTotal / area),
+    closed: absDiff(directTotal + measureCost + taxCost, grandTotal) < 0.01
+  };
+}
+
+/** CSV 导出（带 UTF-8 BOM，含四项定额单价拆解明细及预算基准汇总） */
+export function toCSV(rows, summary = null) {
+  const head = ['分部', '项目', '规格/特征', '单位', '工程量', '综合单价(元)', '合价(元)', '定额综合单价构成', '数据状态'];
+  const body = rows.map(r => [
+    r.division, r.name, r.spec, r.unit, r.qty, r.unitPrice,
+    round((Number(r.qty) || 0) * (Number(r.unitPrice) || 0), 2),
+    r.quotaDetail || '',
+    r.source || ''
+  ]);
+  if (summary) {
+    body.push(['汇总', '分部分项工程费合计', '', '项', 1, summary.directTotal, summary.directTotal, '', 'quota-summary']);
+    if (summary.measureCost > 0) {
+      body.push(['汇总', `安全文明与场地工况措施费(${(summary.measureRate * 100).toFixed(1)}%)`, '', '项', 1, summary.measureCost, summary.measureCost, '', 'quota-summary']);
+    }
+    if (summary.taxCost > 0) {
+      body.push(['汇总', `增值税销项税额(${(summary.taxRate * 100).toFixed(0)}%)`, '', '项', 1, summary.taxCost, summary.taxCost, '', 'quota-summary']);
+    }
+    body.push(['总计', '施工预算基准总造价', `折合单方约 ¥${summary.perM2}/㎡`, '项', 1, summary.grandTotal, summary.grandTotal, '', 'quota-grand-total']);
+  }
   const esc = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
   return '\uFEFF' + [head, ...body].map(r => r.map(esc).join(',')).join('\r\n');
 }

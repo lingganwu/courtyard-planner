@@ -13,12 +13,31 @@
         "structures": "仿古廊架、月洞门景墙、黑山石置石、跌水照壁与静水池。"
       },
       "defaults": {
-        "trees": ["pinus-bungeana", "acer-palmatum"],
-        "shrubs": ["nandina-domestica", "buxus-megistophylla"],
-        "ground": ["ophiopogon-japonicus", "hosta-plantaginea"],
+        "trees": [
+          "podocarpus-macrophyllus-styled",
+          "triadica-sebifera",
+          "acer-palmatum"
+        ],
+        "shrubs": [
+          "ilex-cornuta-fortunei",
+          "viburnum-macrocephalum",
+          "nandina-domestica"
+        ],
+        "ground": [
+          "ophiopogon-japonicus-nanus",
+          "farfugium-japonicum",
+          "acorus-gramineus"
+        ],
         "material": "granite",
-        "features": ["feature-wall", "rock"]
-      }
+        "features": [
+          "moon-gate-wall",
+          "rock",
+          "fountain-bowl",
+          "light-chinese-palace",
+          "light-tree-uplight"
+        ]
+      },
+      "coverImage": "./public/assets/styles/new-chinese.jpg"
     },
     {
       "id": "minimal-modern",
@@ -33,12 +52,28 @@
         "structures": "极简铝合金廊架、镜面无边界水池、线性排水与低压洗墙灯。"
       },
       "defaults": {
-        "trees": ["ginkgo-biloba"],
-        "shrubs": ["euonymus-japonicus"],
-        "ground": ["miscanthus-sinensis", "hylotelephium-erythrostictum"],
-        "material": "granite",
-        "features": ["pergola", "pond"]
-      }
+        "trees": [
+          "celtis-sinensis",
+          "ginkgo-biloba"
+        ],
+        "shrubs": [
+          "pittosporum-tobira",
+          "ilex-cornuta-fortunei"
+        ],
+        "ground": [
+          "miscanthus-sinensis-gracillimus",
+          "festuca-glauca",
+          "cynodon-dactylon-greens"
+        ],
+        "material": "sesame-grey",
+        "features": [
+          "alu-louver-pergola",
+          "mirror-water",
+          "light-modern-bollard",
+          "light-linear-water"
+        ]
+      },
+      "coverImage": "./public/assets/styles/minimal-modern.jpg"
     },
     {
       "id": "cottage-natural",
@@ -53,12 +88,31 @@
         "structures": "防腐木花架、自然式置石、浅溪跌水与木平台。"
       },
       "defaults": {
-        "trees": ["malus-micromalus", "prunus-serrulata"],
-        "shrubs": ["rosa-chinensis", "paeonia-suffruticosa"],
-        "ground": ["hemerocallis-fulva", "iris-tectorum", "paeonia-lactiflora"],
+        "trees": [
+          "malus-halliana",
+          "prunus-yedoensis"
+        ],
+        "shrubs": [
+          "hydrangea-macrophylla-endless",
+          "hydrangea-paniculata-limelight",
+          "rosa-chinensis"
+        ],
+        "ground": [
+          "salvia-nemorosa",
+          "echinacea-purpurea",
+          "heuchera-micrantha",
+          "nepeta-faassenii"
+        ],
         "material": "brick",
-        "features": ["pergola", "rock"]
-      }
+        "features": [
+          "pergola",
+          "courtyard-stream",
+          "irrigation",
+          "light-cottage-vintage",
+          "light-reed-ambient"
+        ]
+      },
+      "coverImage": "./public/assets/styles/cottage-natural.jpg"
     },
     {
       "id": "zen-shansui",
@@ -73,12 +127,29 @@
         "structures": "竹篱隔断、置石组景、惊鹿蹲踞与低矮景墙。"
       },
       "defaults": {
-        "trees": ["acer-palmatum-atropurpureum", "chimonanthus-praecox"],
-        "shrubs": ["nandina-domestica", "buxus-megistophylla"],
-        "ground": ["ophiopogon-japonicus", "hosta-plantaginea"],
-        "material": "imp-m-h-d-whitegravel",
-        "features": ["rock", "feature-wall"]
-      }
+        "trees": [
+          "pinus-thunbergii-styled",
+          "acer-palmatum-dissectum"
+        ],
+        "shrubs": [
+          "ilex-crenata-convexa",
+          "bambusa-multiplex"
+        ],
+        "ground": [
+          "leucobryum-glaucum",
+          "ophiopogon-japonicus-nanus",
+          "cyrtomium-fortunei"
+        ],
+        "material": "zen-gravel",
+        "features": [
+          "bamboo-fence",
+          "rock",
+          "zen-basin",
+          "light-japanese-lantern",
+          "light-tree-uplight"
+        ]
+      },
+      "coverImage": "./public/assets/styles/zen-shansui.jpg"
     }
   ]
 }

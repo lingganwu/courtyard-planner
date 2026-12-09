@@ -1,16 +1,18 @@
 {
   "name": "courtyard-planner",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "庭院设计百宝箱 · 专业版重构",
+  "description": "庭院设计百宝箱 · 华中8区百种植物硬景库与施工定额全本地版",
   "scripts": {
+    "build:svg": "node scripts/generate-local-svgs.mjs",
+    "build:offline": "node scripts/build-offline-html.mjs dist/courtyard-planner-offline.html",
     "test": "node --test tests/core.test.js && node --test tests/catalog.test.js && node --test tests/dom.integration.test.js",
-    "audit": "node scripts/audit-plants.mjs && node scripts/audit-assets.mjs && node scripts/audit-engineering.mjs && node scripts/audit-imports.mjs",
+    "audit": "node scripts/audit-plants.mjs && node scripts/audit-assets.mjs && node scripts/audit-engineering.mjs && node scripts/audit-imports.mjs && node scripts/audit-offline.mjs",
     "check": "npm run audit && npm test",
     "serve": "python3 -m http.server 8080"
   },
   "devDependencies": {
-    "jsdom": "^26.0.0"
+    "jsdom": "^22.1.0"
   }
 }

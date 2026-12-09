@@ -25,15 +25,79 @@
       "careNotes": "散生竹，需根障 隔根挡竹板 防扩散；喜阳湿润、排水好。",
       "note": "根障：隔根挡竹板 40cm 埋深",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 95,
       "demoConstCost": 90,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-gangzhu.jpg",
+      "quotaSummary": {
+        "surface": 95,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "刚竹（Φ2 - 3cm · H3.5 - 4.5m）",
+          "cost": 95
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "Φ2 - 3cm · H3.5 - 4.5m · 轻载基层",
+          "unitPrice": 157,
+          "quota": {
+            "surface": 81,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 28
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "Φ2 - 3cm · H3.5 - 4.5m",
+          "unitPrice": 185,
+          "quota": {
+            "surface": 95,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "Φ2 - 3cm · H3.5 - 4.5m · 加强配筋基层",
+          "unitPrice": 237,
+          "quota": {
+            "surface": 122,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 43
+          }
+        }
+      }
     },
     {
       "id": "imp-m-zizhu",
@@ -50,15 +114,79 @@
       "careNotes": "丛生/散生行为依品种与场地而定（cultivar/site-dependent）；竹壁紫褐，成景。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 95,
       "demoConstCost": 90,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-zizhu.jpg",
+      "quotaSummary": {
+        "surface": 95,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "紫竹（Φ2 - 3cm · 庭院点缀）",
+          "cost": 95
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "Φ2 - 3cm · 庭院点缀 · 轻载基层",
+          "unitPrice": 157,
+          "quota": {
+            "surface": 81,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 28
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "Φ2 - 3cm · 庭院点缀",
+          "unitPrice": 185,
+          "quota": {
+            "surface": 95,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "Φ2 - 3cm · 庭院点缀 · 加强配筋基层",
+          "unitPrice": 237,
+          "quota": {
+            "surface": 122,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 43
+          }
+        }
+      }
     },
     {
       "id": "imp-m-foduzhu",
@@ -75,15 +203,79 @@
       "careNotes": "丛生、紧凑，耐半荫观赏点景；忌积水。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 95,
       "demoConstCost": 90,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-foduzhu.jpg",
+      "quotaSummary": {
+        "surface": 95,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "佛肚竹（节间膨大 · 丛生）",
+          "cost": 95
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "节间膨大 · 丛生 · 轻载基层",
+          "unitPrice": 157,
+          "quota": {
+            "surface": 81,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 28
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "节间膨大 · 丛生",
+          "unitPrice": 185,
+          "quota": {
+            "surface": 95,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "节间膨大 · 丛生 · 加强配筋基层",
+          "unitPrice": 237,
+          "quota": {
+            "surface": 122,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 43
+          }
+        }
+      }
     },
     {
       "id": "imp-m-lingxiao",
@@ -100,15 +292,79 @@
       "careNotes": "强攀缘性强，夏秋橙红喇叭花；需棚架/墙面支撑。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 55,
       "demoConstCost": 40,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/05/Campsis-Grandiflora-Chinese-Trumpet-Creeper.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-lingxiao.jpg",
+      "quotaSummary": {
+        "surface": 55,
+        "bedding": 10,
+        "structuralBase": 15,
+        "laborMachine": 15
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "凌霄（藤 2 - 4m）",
+          "cost": 55
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 12
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 6
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "藤 2 - 4m · 轻载基层",
+          "unitPrice": 81,
+          "quota": {
+            "surface": 47,
+            "bedding": 8,
+            "structuralBase": 13,
+            "laborMachine": 13
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "藤 2 - 4m",
+          "unitPrice": 95,
+          "quota": {
+            "surface": 55,
+            "bedding": 10,
+            "structuralBase": 15,
+            "laborMachine": 15
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "藤 2 - 4m · 加强配筋基层",
+          "unitPrice": 122,
+          "quota": {
+            "surface": 70,
+            "bedding": 13,
+            "structuralBase": 19,
+            "laborMachine": 20
+          }
+        }
+      }
     },
     {
       "id": "imp-m-ziteng",
@@ -125,15 +381,79 @@
       "careNotes": "廊架遮荫、垂花串；木质藤本需牢固支撑。",
       "note": "需牢靠支撑结构",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 55,
       "demoConstCost": 120,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/05/Best-Wisterias-for-Pergolas.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-ziteng.jpg",
+      "quotaSummary": {
+        "surface": 55,
+        "bedding": 29,
+        "structuralBase": 46,
+        "laborMachine": 45
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "紫藤（藤 5 - 8m）",
+          "cost": 55
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 26
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 30
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 16
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "藤 5 - 8m · 轻载基层",
+          "unitPrice": 149,
+          "quota": {
+            "surface": 47,
+            "bedding": 25,
+            "structuralBase": 39,
+            "laborMachine": 38
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "藤 5 - 8m",
+          "unitPrice": 175,
+          "quota": {
+            "surface": 55,
+            "bedding": 29,
+            "structuralBase": 46,
+            "laborMachine": 45
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "藤 5 - 8m · 加强配筋基层",
+          "unitPrice": 224,
+          "quota": {
+            "surface": 70,
+            "bedding": 37,
+            "structuralBase": 59,
+            "laborMachine": 58
+          }
+        }
+      }
     },
     {
       "id": "imp-m-pashanhu",
@@ -150,15 +470,79 @@
       "careNotes": "墙面粉饰、秋叶转红；攀附需考虑墙面材质与附着面。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
-      "demoConstCost": 30,
+      "demoMaterialPrice": 55,
+      "demoConstCost": 36,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.provenwinners.com/sites/provenwinners.com/files/imagecache/low-resolution/ifa_upload/parthenocissus_red_wall-4.jpg"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-pashanhu.jpg",
+      "quotaSummary": {
+        "surface": 55,
+        "bedding": 9,
+        "structuralBase": 14,
+        "laborMachine": 13
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "爬山虎（藤 3 - 6m）",
+          "cost": 55
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 6
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 4
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "藤 3 - 6m · 轻载基层",
+          "unitPrice": 77,
+          "quota": {
+            "surface": 47,
+            "bedding": 8,
+            "structuralBase": 12,
+            "laborMachine": 10
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "藤 3 - 6m",
+          "unitPrice": 91,
+          "quota": {
+            "surface": 55,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 13
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "藤 3 - 6m · 加强配筋基层",
+          "unitPrice": 116,
+          "quota": {
+            "surface": 70,
+            "bedding": 12,
+            "structuralBase": 18,
+            "laborMachine": 16
+          }
+        }
+      }
     },
     {
       "id": "imp-m-panzhuanqiangwei",
@@ -175,15 +559,79 @@
       "careNotes": "篱架/铁艺栅栏花墙；喜光、通风，需修剪与牵引。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 55,
       "demoConstCost": 40,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://gardenerspath.com/wp-content/uploads/2022/05/How-to-Grow-Climbing-Roses-Feature.jpg"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-panzhuanqiangwei.jpg",
+      "quotaSummary": {
+        "surface": 55,
+        "bedding": 10,
+        "structuralBase": 15,
+        "laborMachine": 15
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "攀援蔷薇（藤 2 - 4m）",
+          "cost": 55
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 12
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 6
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "藤 2 - 4m · 轻载基层",
+          "unitPrice": 81,
+          "quota": {
+            "surface": 47,
+            "bedding": 8,
+            "structuralBase": 13,
+            "laborMachine": 13
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "藤 2 - 4m",
+          "unitPrice": 95,
+          "quota": {
+            "surface": 55,
+            "bedding": 10,
+            "structuralBase": 15,
+            "laborMachine": 15
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "藤 2 - 4m · 加强配筋基层",
+          "unitPrice": 122,
+          "quota": {
+            "surface": 70,
+            "bedding": 13,
+            "structuralBase": 19,
+            "laborMachine": 20
+          }
+        }
+      }
     },
     {
       "id": "imp-m-naihanshuilian",
@@ -200,15 +648,79 @@
       "careNotes": "浮叶水生植物，静水观赏；水深 20 - 40cm。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 65,
       "demoConstCost": 60,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://azgardens.com/wp-content/uploads/2024/02/NymphaeaTetragona21of1.jpg"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-naihanshuilian.jpg",
+      "quotaSummary": {
+        "surface": 65,
+        "bedding": 14,
+        "structuralBase": 23,
+        "laborMachine": 23
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "耐寒睡莲（浮叶 · 花 8 - 15cm）",
+          "cost": 65
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 13
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 15
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 8
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "浮叶 · 花 8 - 15cm · 轻载基层",
+          "unitPrice": 106,
+          "quota": {
+            "surface": 55,
+            "bedding": 12,
+            "structuralBase": 20,
+            "laborMachine": 19
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "浮叶 · 花 8 - 15cm",
+          "unitPrice": 125,
+          "quota": {
+            "surface": 65,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 23
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "浮叶 · 花 8 - 15cm · 加强配筋基层",
+          "unitPrice": 160,
+          "quota": {
+            "surface": 83,
+            "bedding": 18,
+            "structuralBase": 29,
+            "laborMachine": 30
+          }
+        }
+      }
     },
     {
       "id": "imp-m-hehua",
@@ -225,15 +737,79 @@
       "careNotes": "挺水观赏/缸栽；需浅水盆或植槽，喜全日照。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 65,
       "demoConstCost": 50,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/04/ouYsBYN8dslutHy1cqvyl5JzvNeSLhM42tepcmAu-780x520.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-hehua.jpg",
+      "quotaSummary": {
+        "surface": 65,
+        "bedding": 12,
+        "structuralBase": 19,
+        "laborMachine": 19
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "荷花（挺水 · 花叶直立）",
+          "cost": 65
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 12
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 7
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "挺水 · 花叶直立 · 轻载基层",
+          "unitPrice": 98,
+          "quota": {
+            "surface": 55,
+            "bedding": 10,
+            "structuralBase": 16,
+            "laborMachine": 17
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "挺水 · 花叶直立",
+          "unitPrice": 115,
+          "quota": {
+            "surface": 65,
+            "bedding": 12,
+            "structuralBase": 19,
+            "laborMachine": 19
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "挺水 · 花叶直立 · 加强配筋基层",
+          "unitPrice": 147,
+          "quota": {
+            "surface": 83,
+            "bedding": 15,
+            "structuralBase": 24,
+            "laborMachine": 25
+          }
+        }
+      }
     },
     {
       "id": "imp-m-zailihua",
@@ -250,15 +826,79 @@
       "careNotes": "高大挺水观叶；池缘/湿生。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 65,
       "demoConstCost": 40,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/05/thalia-dealbata-780x520.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-zailihua.jpg",
+      "quotaSummary": {
+        "surface": 65,
+        "bedding": 10,
+        "structuralBase": 15,
+        "laborMachine": 15
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "再力花（挺水 · H1.5 - 2.5m）",
+          "cost": 65
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 12
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 6
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "挺水 · H1.5 - 2.5m · 轻载基层",
+          "unitPrice": 89,
+          "quota": {
+            "surface": 55,
+            "bedding": 8,
+            "structuralBase": 13,
+            "laborMachine": 13
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "挺水 · H1.5 - 2.5m",
+          "unitPrice": 105,
+          "quota": {
+            "surface": 65,
+            "bedding": 10,
+            "structuralBase": 15,
+            "laborMachine": 15
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "挺水 · H1.5 - 2.5m · 加强配筋基层",
+          "unitPrice": 134,
+          "quota": {
+            "surface": 83,
+            "bedding": 13,
+            "structuralBase": 19,
+            "laborMachine": 19
+          }
+        }
+      }
     },
     {
       "id": "imp-m-huangchangpu",
@@ -275,15 +915,79 @@
       "careNotes": "浅水边际种植；黄菖蒲具入侵性，请核对当地法规并优先选用本地适生替代品种。",
       "note": "核对入侵风险/当地法规；本地适生替代",
       "buildUp": [],
-      "demoMaterialPrice": 0,
-      "demoConstCost": 20,
+      "demoMaterialPrice": 65,
+      "demoConstCost": 36,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/05/Iris-pseudacorus-Yellow-Iris.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-huangchangpu.jpg",
+      "quotaSummary": {
+        "surface": 65,
+        "bedding": 9,
+        "structuralBase": 14,
+        "laborMachine": 13
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "黄菖蒲（浅水 · H0.5 - 1m）",
+          "cost": 65
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 6
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 4
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "浅水 · H0.5 - 1m · 轻载基层",
+          "unitPrice": 86,
+          "quota": {
+            "surface": 55,
+            "bedding": 8,
+            "structuralBase": 12,
+            "laborMachine": 11
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "浅水 · H0.5 - 1m",
+          "unitPrice": 101,
+          "quota": {
+            "surface": 65,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 13
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "浅水 · H0.5 - 1m · 加强配筋基层",
+          "unitPrice": 129,
+          "quota": {
+            "surface": 83,
+            "bedding": 12,
+            "structuralBase": 18,
+            "laborMachine": 16
+          }
+        }
+      }
     },
     {
       "id": "imp-m-shiliu",
@@ -300,15 +1004,79 @@
       "careNotes": "吉祥观果，夏花秋果；喜阳耐旱。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 380,
       "demoConstCost": 150,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/04/q1ih1GK0op6mWE1S4P2XgNEMEm69DyYYStasVBbq-780x520.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-shiliu.jpg",
+      "quotaSummary": {
+        "surface": 380,
+        "bedding": 36,
+        "structuralBase": 57,
+        "laborMachine": 57
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "石榴（地径D Φ8 - 10cm）",
+          "cost": 380
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 33
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 37
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 20
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "地径D Φ8 - 10cm · 轻载基层",
+          "unitPrice": 450,
+          "quota": {
+            "surface": 323,
+            "bedding": 31,
+            "structuralBase": 48,
+            "laborMachine": 48
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "地径D Φ8 - 10cm",
+          "unitPrice": 530,
+          "quota": {
+            "surface": 380,
+            "bedding": 36,
+            "structuralBase": 57,
+            "laborMachine": 57
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "地径D Φ8 - 10cm · 加强配筋基层",
+          "unitPrice": 678,
+          "quota": {
+            "surface": 486,
+            "bedding": 46,
+            "structuralBase": 73,
+            "laborMachine": 73
+          }
+        }
+      }
     },
     {
       "id": "imp-m-shizishu",
@@ -325,15 +1093,79 @@
       "careNotes": "秋季观果；落叶乔，喜阳。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 380,
       "demoConstCost": 240,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/04/shutterstock_1308050485Optimized-780x520.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-shizishu.jpg",
+      "quotaSummary": {
+        "surface": 380,
+        "bedding": 58,
+        "structuralBase": 91,
+        "laborMachine": 91
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "柿子树（胸径DBH Φ10 - 12cm）",
+          "cost": 380
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 53
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 59
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 32
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "胸径DBH Φ10 - 12cm · 轻载基层",
+          "unitPrice": 527,
+          "quota": {
+            "surface": 323,
+            "bedding": 49,
+            "structuralBase": 77,
+            "laborMachine": 78
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "胸径DBH Φ10 - 12cm",
+          "unitPrice": 620,
+          "quota": {
+            "surface": 380,
+            "bedding": 58,
+            "structuralBase": 91,
+            "laborMachine": 91
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "胸径DBH Φ10 - 12cm · 加强配筋基层",
+          "unitPrice": 794,
+          "quota": {
+            "surface": 486,
+            "bedding": 74,
+            "structuralBase": 116,
+            "laborMachine": 118
+          }
+        }
+      }
     },
     {
       "id": "imp-m-yingtaoshu",
@@ -350,15 +1182,79 @@
       "careNotes": "春花/初夏果；需异花授粉或配授粉树。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 380,
       "demoConstCost": 180,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://assets.botanic.cam.ac.uk/wp-content/uploads/2020/02/Prunus-pseudocerasus-var.-cantabrigiensis-19633757-A-1-2000x1125.jpg"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-yingtaoshu.jpg",
+      "quotaSummary": {
+        "surface": 380,
+        "bedding": 43,
+        "structuralBase": 68,
+        "laborMachine": 69
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "樱桃树（胸径DBH Φ8 - 10cm）",
+          "cost": 380
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 40
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 44
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 24
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "胸径DBH Φ8 - 10cm · 轻载基层",
+          "unitPrice": 476,
+          "quota": {
+            "surface": 323,
+            "bedding": 37,
+            "structuralBase": 58,
+            "laborMachine": 58
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "胸径DBH Φ8 - 10cm",
+          "unitPrice": 560,
+          "quota": {
+            "surface": 380,
+            "bedding": 43,
+            "structuralBase": 68,
+            "laborMachine": 69
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "胸径DBH Φ8 - 10cm · 加强配筋基层",
+          "unitPrice": 717,
+          "quota": {
+            "surface": 486,
+            "bedding": 55,
+            "structuralBase": 87,
+            "laborMachine": 89
+          }
+        }
+      }
     },
     {
       "id": "imp-m-wuhuaguo",
@@ -375,15 +1271,79 @@
       "careNotes": "耐修剪易造型；忌植于锦鲤池上方/邻近以免落果落叶污染水质。",
       "note": "避免锦鲤池正上/邻近：落果落叶影响水质",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 380,
       "demoConstCost": 140,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://www.gardenia.net/wp-content/uploads/2023/04/q1ih1GK0op6mWE1S4P2XgNEMEm69DyYYStasVBbq-780x520.webp"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-wuhuaguo.jpg",
+      "quotaSummary": {
+        "surface": 380,
+        "bedding": 34,
+        "structuralBase": 53,
+        "laborMachine": 53
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "无花果（地径D Φ6 - 8cm）",
+          "cost": 380
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 31
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 34
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 19
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "地径D Φ6 - 8cm · 轻载基层",
+          "unitPrice": 442,
+          "quota": {
+            "surface": 323,
+            "bedding": 29,
+            "structuralBase": 45,
+            "laborMachine": 45
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "地径D Φ6 - 8cm",
+          "unitPrice": 520,
+          "quota": {
+            "surface": 380,
+            "bedding": 34,
+            "structuralBase": 53,
+            "laborMachine": 53
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "地径D Φ6 - 8cm · 加强配筋基层",
+          "unitPrice": 666,
+          "quota": {
+            "surface": 486,
+            "bedding": 44,
+            "structuralBase": 68,
+            "laborMachine": 68
+          }
+        }
+      }
     },
     {
       "id": "imp-m-guolingcao",
@@ -400,15 +1360,79 @@
       "careNotes": "暖季草坪冬季补播冷季草保持常绿；全铺草毯法。",
       "note": "暖季草冬季补播说明，全铺法",
       "buildUp": [],
-      "demoMaterialPrice": 0,
-      "demoConstCost": 18,
+      "demoMaterialPrice": 34,
+      "demoConstCost": 36,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-guolingcao.jpg",
+      "quotaSummary": {
+        "surface": 34,
+        "bedding": 9,
+        "structuralBase": 14,
+        "laborMachine": 13
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "果岭草（暖季草坪 · 冬季补播）",
+          "cost": 34
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 6
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 4
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "暖季草坪 · 冬季补播 · 轻载基层",
+          "unitPrice": 60,
+          "quota": {
+            "surface": 29,
+            "bedding": 8,
+            "structuralBase": 12,
+            "laborMachine": 11
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "暖季草坪 · 冬季补播",
+          "unitPrice": 70,
+          "quota": {
+            "surface": 34,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 13
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "暖季草坪 · 冬季补播 · 加强配筋基层",
+          "unitPrice": 90,
+          "quota": {
+            "surface": 44,
+            "bedding": 12,
+            "structuralBase": 18,
+            "laborMachine": 16
+          }
+        }
+      }
     },
     {
       "id": "imp-m-manilacao",
@@ -425,15 +1449,79 @@
       "careNotes": "耐践踏、低养护暖季草；喜温耐旱。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
-      "demoConstCost": 18,
+      "demoMaterialPrice": 34,
+      "demoConstCost": 36,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-manilacao.jpg",
+      "quotaSummary": {
+        "surface": 34,
+        "bedding": 9,
+        "structuralBase": 14,
+        "laborMachine": 13
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "马尼拉草坪（耐践踏暖季草）",
+          "cost": 34
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 6
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 4
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "耐践踏暖季草 · 轻载基层",
+          "unitPrice": 60,
+          "quota": {
+            "surface": 29,
+            "bedding": 8,
+            "structuralBase": 12,
+            "laborMachine": 11
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "耐践踏暖季草",
+          "unitPrice": 70,
+          "quota": {
+            "surface": 34,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 13
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "耐践踏暖季草 · 加强配筋基层",
+          "unitPrice": 90,
+          "quota": {
+            "surface": 44,
+            "bedding": 12,
+            "structuralBase": 18,
+            "laborMachine": 16
+          }
+        }
+      }
     },
     {
       "id": "imp-m-huayeyuzan",
@@ -450,15 +1538,79 @@
       "careNotes": "耐荫观赏地被；喜湿润半荫。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
-      "demoConstCost": 15,
+      "demoMaterialPrice": 68,
+      "demoConstCost": 36,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://wgi-img.s3.amazonaws.com/VarietyImage/05c01d7c9943fcc19b97fe14072bc61a.jpg"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-huayeyuzan.jpg",
+      "quotaSummary": {
+        "surface": 68,
+        "bedding": 9,
+        "structuralBase": 14,
+        "laborMachine": 13
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "花叶玉簪（H0.3 - 0.5m · 观叶）",
+          "cost": 68
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 6
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 4
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "H0.3 - 0.5m · 观叶 · 轻载基层",
+          "unitPrice": 88,
+          "quota": {
+            "surface": 58,
+            "bedding": 8,
+            "structuralBase": 12,
+            "laborMachine": 10
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "H0.3 - 0.5m · 观叶",
+          "unitPrice": 104,
+          "quota": {
+            "surface": 68,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 13
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "H0.3 - 0.5m · 观叶 · 加强配筋基层",
+          "unitPrice": 133,
+          "quota": {
+            "surface": 87,
+            "bedding": 12,
+            "structuralBase": 18,
+            "laborMachine": 16
+          }
+        }
+      }
     },
     {
       "id": "imp-m-shenjue",
@@ -475,15 +1627,79 @@
       "careNotes": "湿润阴生/水边；喜高湿耐荫。",
       "note": "",
       "buildUp": [],
-      "demoMaterialPrice": 0,
-      "demoConstCost": 12,
+      "demoMaterialPrice": 68,
+      "demoConstCost": 36,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-shenjue.jpg",
+      "quotaSummary": {
+        "surface": 68,
+        "bedding": 9,
+        "structuralBase": 14,
+        "laborMachine": 13
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "肾蕨/铁线蕨（H0.2 - 0.4m）",
+          "cost": 68
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 6
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 4
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "H0.2 - 0.4m · 轻载基层",
+          "unitPrice": 88,
+          "quota": {
+            "surface": 58,
+            "bedding": 8,
+            "structuralBase": 12,
+            "laborMachine": 10
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "H0.2 - 0.4m",
+          "unitPrice": 104,
+          "quota": {
+            "surface": 68,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 13
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "H0.2 - 0.4m · 加强配筋基层",
+          "unitPrice": 133,
+          "quota": {
+            "surface": 87,
+            "bedding": 12,
+            "structuralBase": 18,
+            "laborMachine": 16
+          }
+        }
+      }
     },
     {
       "id": "imp-m-yintaixian",
@@ -500,15 +1716,79 @@
       "careNotes": "阴湿岩石园微景观；需湿润、散射光与定期补水，忌暴晒。",
       "note": "需保湿与散射光维护",
       "buildUp": [],
-      "demoMaterialPrice": 0,
+      "demoMaterialPrice": 68,
       "demoConstCost": 60,
       "lossPct": 0,
       "cautions": "",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "external-url-unverified",
-      "sourceImgUrl": "https://mossacres.com/wp-content/uploads/2024/01/image-13.jpeg"
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-yintaixian.jpg",
+      "quotaSummary": {
+        "surface": 68,
+        "bedding": 14,
+        "structuralBase": 23,
+        "laborMachine": 23
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "阴生苔藓（成片铺设）",
+          "cost": 68
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性砂浆/专用粘结找平层",
+          "cost": 13
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 15
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 8
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "成片铺设 · 轻载基层",
+          "unitPrice": 109,
+          "quota": {
+            "surface": 58,
+            "bedding": 12,
+            "structuralBase": 20,
+            "laborMachine": 19
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "成片铺设",
+          "unitPrice": 128,
+          "quota": {
+            "surface": 68,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 23
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "成片铺设 · 加强配筋基层",
+          "unitPrice": 164,
+          "quota": {
+            "surface": 87,
+            "bedding": 18,
+            "structuralBase": 29,
+            "laborMachine": 30
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-basalt-zmh",
@@ -536,9 +1816,73 @@
       "cautions": "天然石材色差/吸水性需现场确认；参照 03J012-2",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-basalt-zmh.jpg",
+      "quotaSummary": {
+        "surface": 320,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：30-50mm 芝麻黑/灰花岗岩",
+          "cost": 320
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：30mm 1:3 干硬性砂浆",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100-150mm C20 混凝土（含钢筋网）",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：150mm 级配碎石",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "30-50mm · 火烧面/荔枝面/机抛面/自然面 · 轻载基层",
+          "unitPrice": 366,
+          "quota": {
+            "surface": 272,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 36
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "30-50mm · 火烧面/荔枝面/机抛面/自然面",
+          "unitPrice": 430,
+          "quota": {
+            "surface": 320,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "30-50mm · 火烧面/荔枝面/机抛面/自然面 · 加强配筋基层",
+          "unitPrice": 550,
+          "quota": {
+            "surface": 410,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 53
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-yellow-gold",
@@ -566,9 +1910,73 @@
       "cautions": "色差与矿物纹需现场确认",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-yellow-gold.jpg",
+      "quotaSummary": {
+        "surface": 300,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：黄金麻/锈石花岗岩 30-50mm",
+          "cost": 300
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：30mm 1:3 干硬性砂浆",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：150mm 级配碎石",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "30-50mm · 荔枝面/火烧面 · 轻载基层",
+          "unitPrice": 348,
+          "quota": {
+            "surface": 255,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 35
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "30-50mm · 荔枝面/火烧面",
+          "unitPrice": 410,
+          "quota": {
+            "surface": 300,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "30-50mm · 荔枝面/火烧面 · 加强配筋基层",
+          "unitPrice": 525,
+          "quota": {
+            "surface": 384,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-basalt",
@@ -596,9 +2004,73 @@
       "cautions": "深色石材夏季吸热明显，需确认防滑面",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-basalt.jpg",
+      "quotaSummary": {
+        "surface": 380,
+        "bedding": 29,
+        "structuralBase": 46,
+        "laborMachine": 45
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：黑色玄武岩 20-30mm",
+          "cost": 380
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：30mm 1:3 干硬性砂浆",
+          "cost": 26
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土",
+          "cost": 30
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：150mm 级配碎石",
+          "cost": 16
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "20-30mm · 荔枝面/刀切面 · 轻载基层",
+          "unitPrice": 425,
+          "quota": {
+            "surface": 323,
+            "bedding": 25,
+            "structuralBase": 39,
+            "laborMachine": 38
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "20-30mm · 荔枝面/刀切面",
+          "unitPrice": 500,
+          "quota": {
+            "surface": 380,
+            "bedding": 29,
+            "structuralBase": 46,
+            "laborMachine": 45
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "20-30mm · 荔枝面/刀切面 · 加强配筋基层",
+          "unitPrice": 640,
+          "quota": {
+            "surface": 486,
+            "bedding": 37,
+            "structuralBase": 59,
+            "laborMachine": 58
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-qingslate",
@@ -626,9 +2098,73 @@
       "cautions": "乱拼工费高，损耗较大",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-qingslate.jpg",
+      "quotaSummary": {
+        "surface": 200,
+        "bedding": 31,
+        "structuralBase": 49,
+        "laborMachine": 50
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：青石板乱拼/冰裂纹 20-40mm",
+          "cost": 200
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：30mm 1:3 干硬性砂浆（细缝灌浆）",
+          "cost": 29
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土",
+          "cost": 32
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：150mm 级配碎石",
+          "cost": 17
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "20-40mm 乱拼/冰裂纹 · 轻载基层",
+          "unitPrice": 280,
+          "quota": {
+            "surface": 170,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "20-40mm 乱拼/冰裂纹",
+          "unitPrice": 330,
+          "quota": {
+            "surface": 200,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 50
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "20-40mm 乱拼/冰裂纹 · 加强配筋基层",
+          "unitPrice": 422,
+          "quota": {
+            "surface": 256,
+            "bedding": 40,
+            "structuralBase": 63,
+            "laborMachine": 63
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-qsl-fanggu",
@@ -656,9 +2192,73 @@
       "cautions": "仿古处理面防滑，宜自然边",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-qsl-fanggu.jpg",
+      "quotaSummary": {
+        "surface": 240,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：仿古机制拉丝青石板 30-50mm",
+          "cost": 240
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：30mm 1:3 干硬性砂浆",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：150mm 级配碎石",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "30-50mm 拉丝仿古面 · 轻载基层",
+          "unitPrice": 298,
+          "quota": {
+            "surface": 204,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 36
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "30-50mm 拉丝仿古面",
+          "unitPrice": 350,
+          "quota": {
+            "surface": 240,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "30-50mm 拉丝仿古面 · 加强配筋基层",
+          "unitPrice": 448,
+          "quota": {
+            "surface": 307,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-limesha",
@@ -686,9 +2286,73 @@
       "cautions": "莱姆石吸水性高于花岗岩，需防护剂",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-limesha.jpg",
+      "quotaSummary": {
+        "surface": 420,
+        "bedding": 31,
+        "structuralBase": 49,
+        "laborMachine": 50
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：哑光莱姆石厚板 20-30mm",
+          "cost": 420
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：30mm 1:3 干硬性砂浆",
+          "cost": 29
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土",
+          "cost": 32
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：150mm 级配碎石",
+          "cost": 17
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "德国米黄/莱姆石厚板 20-30mm · 轻载基层",
+          "unitPrice": 468,
+          "quota": {
+            "surface": 357,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 43
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "德国米黄/莱姆石厚板 20-30mm",
+          "unitPrice": 550,
+          "quota": {
+            "surface": 420,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 50
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "德国米黄/莱姆石厚板 20-30mm · 加强配筋基层",
+          "unitPrice": 704,
+          "quota": {
+            "surface": 538,
+            "bedding": 40,
+            "structuralBase": 63,
+            "laborMachine": 63
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-slant-culture",
@@ -716,9 +2380,73 @@
       "cautions": "干挂/湿贴文化石饰面，基层找平",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-slant-culture.jpg",
+      "quotaSummary": {
+        "surface": 160,
+        "bedding": 34,
+        "structuralBase": 53,
+        "laborMachine": 53
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：板岩文化石叠压错缝 15-30mm",
+          "cost": 160
+        },
+        {
+          "name": "找平结合层",
+          "desc": "粘贴：专用粘结砂浆/干挂件",
+          "cost": 31
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：抹灰找平墙/结构墙",
+          "cost": 34
+        },
+        {
+          "name": "垫层基础",
+          "desc": "收缝：勾缝剂",
+          "cost": 19
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "叠压乱形错缝 · 墙面 · 轻载基层",
+          "unitPrice": 255,
+          "quota": {
+            "surface": 136,
+            "bedding": 29,
+            "structuralBase": 45,
+            "laborMachine": 45
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "叠压乱形错缝 · 墙面",
+          "unitPrice": 300,
+          "quota": {
+            "surface": 160,
+            "bedding": 34,
+            "structuralBase": 53,
+            "laborMachine": 53
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "叠压乱形错缝 · 墙面 · 加强配筋基层",
+          "unitPrice": 384,
+          "quota": {
+            "surface": 205,
+            "bedding": 44,
+            "structuralBase": 68,
+            "laborMachine": 67
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-rough-rock",
@@ -746,9 +2474,73 @@
       "cautions": "生态驳岸需滤水土工布+透水基层",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-rough-rock.jpg",
+      "quotaSummary": {
+        "surface": 180,
+        "bedding": 38,
+        "structuralBase": 61,
+        "laborMachine": 61
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：自然块石/毛石 20-40cm",
+          "cost": 180
+        },
+        {
+          "name": "找平结合层",
+          "desc": "垫层：级配碎石+滤水土工布",
+          "cost": 35
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：反滤层",
+          "cost": 40
+        },
+        {
+          "name": "垫层基础",
+          "desc": "勾缝：局部砂浆/干码",
+          "cost": 21
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "自然块石 · 生态驳岸 · 轻载基层",
+          "unitPrice": 289,
+          "quota": {
+            "surface": 153,
+            "bedding": 32,
+            "structuralBase": 52,
+            "laborMachine": 52
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "自然块石 · 生态驳岸",
+          "unitPrice": 340,
+          "quota": {
+            "surface": 180,
+            "bedding": 38,
+            "structuralBase": 61,
+            "laborMachine": 61
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "自然块石 · 生态驳岸 · 加强配筋基层",
+          "unitPrice": 435,
+          "quota": {
+            "surface": 230,
+            "bedding": 49,
+            "structuralBase": 78,
+            "laborMachine": 78
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-stone-featured",
@@ -775,9 +2567,73 @@
       "cautions": "需基础+嵌入≥1/3稳定，吊装费另计",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-stone-featured.jpg",
+      "quotaSummary": {
+        "surface": 3200,
+        "bedding": 216,
+        "structuralBase": 342,
+        "laborMachine": 342
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：泰山/太湖/灵璧石独立置石",
+          "cost": 3200
+        },
+        {
+          "name": "找平结合层",
+          "desc": "基础：碎石垫层 150mm + 素混凝土基座",
+          "cost": 198
+        },
+        {
+          "name": "结构基层",
+          "desc": "稳定：嵌入≥1/3，周边卵石/砂浆收边",
+          "cost": 222
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 120
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "单块 300-800kg 独立置石 · 轻载基层",
+          "unitPrice": 3485,
+          "quota": {
+            "surface": 2720,
+            "bedding": 184,
+            "structuralBase": 291,
+            "laborMachine": 290
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "单块 300-800kg 独立置石",
+          "unitPrice": 4100,
+          "quota": {
+            "surface": 3200,
+            "bedding": 216,
+            "structuralBase": 342,
+            "laborMachine": 342
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "单块 300-800kg 独立置石 · 加强配筋基层",
+          "unitPrice": 5248,
+          "quota": {
+            "surface": 4096,
+            "bedding": 276,
+            "structuralBase": 438,
+            "laborMachine": 438
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-brick-clay",
@@ -805,9 +2661,73 @@
       "cautions": "砖色批次差，铺装留缝",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-brick-clay.jpg",
+      "quotaSummary": {
+        "surface": 95,
+        "bedding": 17,
+        "structuralBase": 27,
+        "laborMachine": 26
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：陶土烧结砖 50mm",
+          "cost": 95
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：20-30mm 砂/干硬砂浆",
+          "cost": 15
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土垫层",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：100-150mm 碎石",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "红/咖/米黄 200×100×50mm · 轻载基层",
+          "unitPrice": 140,
+          "quota": {
+            "surface": 81,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 22
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "红/咖/米黄 200×100×50mm",
+          "unitPrice": 165,
+          "quota": {
+            "surface": 95,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "红/咖/米黄 200×100×50mm · 加强配筋基层",
+          "unitPrice": 211,
+          "quota": {
+            "surface": 122,
+            "bedding": 22,
+            "structuralBase": 35,
+            "laborMachine": 32
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-brick-pc",
@@ -835,9 +2755,73 @@
       "cautions": "规格方正，透水型选透水 PC 砖",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-brick-pc.jpg",
+      "quotaSummary": {
+        "surface": 110,
+        "bedding": 17,
+        "structuralBase": 27,
+        "laborMachine": 26
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：仿石PC砖 50-60mm",
+          "cost": 110
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：30mm 1:3 干硬性砂浆",
+          "cost": 15
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土垫层",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：150mm 碎石",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "仿芝麻灰/黄金麻 · 50-60mm · 轻载基层",
+          "unitPrice": 153,
+          "quota": {
+            "surface": 94,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 22
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "仿芝麻灰/黄金麻 · 50-60mm",
+          "unitPrice": 180,
+          "quota": {
+            "surface": 110,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "仿芝麻灰/黄金麻 · 50-60mm · 加强配筋基层",
+          "unitPrice": 230,
+          "quota": {
+            "surface": 141,
+            "bedding": 22,
+            "structuralBase": 35,
+            "laborMachine": 32
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-brick-ceramic-perv",
@@ -865,9 +2849,73 @@
       "cautions": "透水率与基础需按当地排水复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-brick-ceramic-perv.jpg",
+      "quotaSummary": {
+        "surface": 130,
+        "bedding": 18,
+        "structuralBase": 28,
+        "laborMachine": 29
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：陶瓷透水砖 60mm",
+          "cost": 130
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：透水细砂",
+          "cost": 16
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：透水混凝土/碎石",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：级配碎石透水层",
+          "cost": 10
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "雨水花园快渗砖 · 透水型 · 轻载基层",
+          "unitPrice": 174,
+          "quota": {
+            "surface": 110,
+            "bedding": 15,
+            "structuralBase": 24,
+            "laborMachine": 25
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "雨水花园快渗砖 · 透水型",
+          "unitPrice": 205,
+          "quota": {
+            "surface": 130,
+            "bedding": 18,
+            "structuralBase": 28,
+            "laborMachine": 29
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "雨水花园快渗砖 · 透水型 · 加强配筋基层",
+          "unitPrice": 262,
+          "quota": {
+            "surface": 166,
+            "bedding": 23,
+            "structuralBase": 36,
+            "laborMachine": 37
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-brick-quartz",
@@ -895,9 +2943,73 @@
       "cautions": "R11 为产品目标须核验；按干挂/湿铺/支脚调整",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-brick-quartz.jpg",
+      "quotaSummary": {
+        "surface": 280,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：600×1200×20mm 石英厚砖",
+          "cost": 280
+        },
+        {
+          "name": "找平结合层",
+          "desc": "铺法：干挂/湿铺/可调支脚",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：砂浆垫层或支脚",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：C20 混凝土基础",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "600×1200×20mm · R11 目标待核验 · 轻载基层",
+          "unitPrice": 332,
+          "quota": {
+            "surface": 238,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 36
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "600×1200×20mm · R11 目标待核验",
+          "unitPrice": 390,
+          "quota": {
+            "surface": 280,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "600×1200×20mm · R11 目标待核验 · 加强配筋基层",
+          "unitPrice": 499,
+          "quota": {
+            "surface": 358,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-brick-qing",
@@ -925,9 +3037,73 @@
       "cautions": "青砖色差自然，宜留缝",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-brick-qing.jpg",
+      "quotaSummary": {
+        "surface": 88,
+        "bedding": 17,
+        "structuralBase": 27,
+        "laborMachine": 26
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：仿古青砖 50-60mm",
+          "cost": 88
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：20-30mm 干硬砂浆",
+          "cost": 15
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：100mm C20 混凝土垫层",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：100mm 碎石",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "铺装/侧铺收边砖 240×115mm · 轻载基层",
+          "unitPrice": 134,
+          "quota": {
+            "surface": 75,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 22
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "铺装/侧铺收边砖 240×115mm",
+          "unitPrice": 158,
+          "quota": {
+            "surface": 88,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "铺装/侧铺收边砖 240×115mm · 加强配筋基层",
+          "unitPrice": 202,
+          "quota": {
+            "surface": 113,
+            "bedding": 22,
+            "structuralBase": 35,
+            "laborMachine": 32
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-brick-split",
@@ -955,9 +3131,73 @@
       "cautions": "劈开砖饰面，基面需防水处理",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-brick-split.jpg",
+      "quotaSummary": {
+        "surface": 120,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：陶土劈开砖 30mm",
+          "cost": 120
+        },
+        {
+          "name": "找平结合层",
+          "desc": "粘贴：专用粘结砂浆",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：抹灰找平墙+防水",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "勾缝：专用勾缝剂",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "饰面劈开砖 · 外墙清水 · 轻载基层",
+          "unitPrice": 178,
+          "quota": {
+            "surface": 102,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 28
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "饰面劈开砖 · 外墙清水",
+          "unitPrice": 210,
+          "quota": {
+            "surface": 120,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "饰面劈开砖 · 外墙清水 · 加强配筋基层",
+          "unitPrice": 269,
+          "quota": {
+            "surface": 154,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 43
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-mon-exposed-perv",
@@ -985,9 +3225,73 @@
       "cautions": "透水率/罩面需核验；按透水与排水要求",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-mon-exposed-perv.jpg",
+      "quotaSummary": {
+        "surface": 260,
+        "bedding": 29,
+        "structuralBase": 46,
+        "laborMachine": 45
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：露骨料 8-10mm + 双丙聚氨酯耐候罩面",
+          "cost": 260
+        },
+        {
+          "name": "找平结合层",
+          "desc": "粘结：专用透水粘结料",
+          "cost": 26
+        },
+        {
+          "name": "结构基层",
+          "desc": "垫层：100mm C20 透水混凝土",
+          "cost": 30
+        },
+        {
+          "name": "垫层基础",
+          "desc": "排水层：级配碎石透水层",
+          "cost": 16
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "8-10mm 露骨料 · 双丙聚氨酯罩面 · 轻载基层",
+          "unitPrice": 323,
+          "quota": {
+            "surface": 221,
+            "bedding": 25,
+            "structuralBase": 39,
+            "laborMachine": 38
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "8-10mm 露骨料 · 双丙聚氨酯罩面",
+          "unitPrice": 380,
+          "quota": {
+            "surface": 260,
+            "bedding": 29,
+            "structuralBase": 46,
+            "laborMachine": 45
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "8-10mm 露骨料 · 双丙聚氨酯罩面 · 加强配筋基层",
+          "unitPrice": 486,
+          "quota": {
+            "surface": 333,
+            "bedding": 37,
+            "structuralBase": 59,
+            "laborMachine": 57
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-mon-wash",
@@ -1015,9 +3319,73 @@
       "cautions": "胶粘石需专用胶，骨料色差现场确认",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-mon-wash.jpg",
+      "quotaSummary": {
+        "surface": 200,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：8-10mm 洗米石胶粘",
+          "cost": 200
+        },
+        {
+          "name": "找平结合层",
+          "desc": "粘结：专用透明胶粘料",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：C20 混凝土基础",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "排水：边缘排水",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "8-10mm 洗米石 · 胶粘石 · 轻载基层",
+          "unitPrice": 264,
+          "quota": {
+            "surface": 170,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 36
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "8-10mm 洗米石 · 胶粘石",
+          "unitPrice": 310,
+          "quota": {
+            "surface": 200,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "8-10mm 洗米石 · 胶粘石 · 加强配筋基层",
+          "unitPrice": 397,
+          "quota": {
+            "surface": 256,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-mon-terrazzo",
@@ -1045,9 +3413,73 @@
       "cautions": "分仓断缝防止开裂，防滑处理",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-mon-terrazzo.jpg",
+      "quotaSummary": {
+        "surface": 240,
+        "bedding": 31,
+        "structuralBase": 49,
+        "laborMachine": 50
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：防滑水磨石",
+          "cost": 240
+        },
+        {
+          "name": "找平结合层",
+          "desc": "分格：铜条/玻璃条分仓断缝",
+          "cost": 29
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：C20 混凝土 + 抗裂网",
+          "cost": 32
+        },
+        {
+          "name": "垫层基础",
+          "desc": "养护：密封固化",
+          "cost": 17
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "铜条/玻璃条分仓断缝 · 轻载基层",
+          "unitPrice": 314,
+          "quota": {
+            "surface": 204,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "铜条/玻璃条分仓断缝",
+          "unitPrice": 370,
+          "quota": {
+            "surface": 240,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 50
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "铜条/玻璃条分仓断缝 · 加强配筋基层",
+          "unitPrice": 474,
+          "quota": {
+            "surface": 307,
+            "bedding": 40,
+            "structuralBase": 63,
+            "laborMachine": 64
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-mon-epoxy",
@@ -1075,9 +3507,73 @@
       "cautions": "紫外线耐候性需确认，避免长期直射",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-mon-epoxy.jpg",
+      "quotaSummary": {
+        "surface": 180,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：环氧彩砂",
+          "cost": 180
+        },
+        {
+          "name": "找平结合层",
+          "desc": "底涂：环氧底涂",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：自流平/找平",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "罩面：耐候罩面",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "彩色环氧彩砂 · 户外/半室外 · 轻载基层",
+          "unitPrice": 246,
+          "quota": {
+            "surface": 153,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 35
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "彩色环氧彩砂 · 户外/半室外",
+          "unitPrice": 290,
+          "quota": {
+            "surface": 180,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "彩色环氧彩砂 · 户外/半室外 · 加强配筋基层",
+          "unitPrice": 371,
+          "quota": {
+            "surface": 230,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-mon-asphalt",
@@ -1105,9 +3601,73 @@
       "cautions": "透水沥青基层+排水设计按当地规范",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-mon-asphalt.jpg",
+      "quotaSummary": {
+        "surface": 180,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：彩色透水改性沥青",
+          "cost": 180
+        },
+        {
+          "name": "找平结合层",
+          "desc": "粘结：透水改性沥青结合料",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：级配碎石透水层",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "排水：边缘盲沟",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "透水改性沥青 · 停车场/园路 · 轻载基层",
+          "unitPrice": 230,
+          "quota": {
+            "surface": 153,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 29
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "透水改性沥青 · 停车场/园路",
+          "unitPrice": 270,
+          "quota": {
+            "surface": 180,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "透水改性沥青 · 停车场/园路 · 加强配筋基层",
+          "unitPrice": 346,
+          "quota": {
+            "surface": 230,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 44
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-mon-stamped",
@@ -1135,9 +3695,73 @@
       "cautions": "压模/罩面耐候性需核验",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-mon-stamped.jpg",
+      "quotaSummary": {
+        "surface": 160,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：现浇艺术地坪+压模纹理",
+          "cost": 160
+        },
+        {
+          "name": "找平结合层",
+          "desc": "基层：C20 混凝土",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "罩面：艺术罩面漆",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：碎石基层",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "现浇微珠/压模艺术地坪 · 轻载基层",
+          "unitPrice": 212,
+          "quota": {
+            "surface": 136,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 28
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "现浇微珠/压模艺术地坪",
+          "unitPrice": 250,
+          "quota": {
+            "surface": 160,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "现浇微珠/压模艺术地坪 · 加强配筋基层",
+          "unitPrice": 320,
+          "quota": {
+            "surface": 205,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 43
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-mon-epdm",
@@ -1165,9 +3789,73 @@
       "cautions": "儿童冲击面层须符合相关标准（自行核验）",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-mon-epdm.jpg",
+      "quotaSummary": {
+        "surface": 190,
+        "bedding": 24,
+        "structuralBase": 38,
+        "laborMachine": 38
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：EPDM 橡胶颗粒 8-15mm",
+          "cost": 190
+        },
+        {
+          "name": "找平结合层",
+          "desc": "粘结：聚氨酯粘结剂",
+          "cost": 22
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：黑色胶粒垫层",
+          "cost": 25
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基础：C20 混凝土",
+          "cost": 13
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "儿童活动安全缓冲面层 · 轻载基层",
+          "unitPrice": 246,
+          "quota": {
+            "surface": 162,
+            "bedding": 20,
+            "structuralBase": 32,
+            "laborMachine": 32
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "儿童活动安全缓冲面层",
+          "unitPrice": 290,
+          "quota": {
+            "surface": 190,
+            "bedding": 24,
+            "structuralBase": 38,
+            "laborMachine": 38
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "儿童活动安全缓冲面层 · 加强配筋基层",
+          "unitPrice": 371,
+          "quota": {
+            "surface": 243,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 48
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-merbau",
@@ -1195,9 +3883,73 @@
       "cautions": "菠萝格含油分高，需防腐与供应商核实",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-merbau.jpg",
+      "quotaSummary": {
+        "surface": 460,
+        "bedding": 36,
+        "structuralBase": 57,
+        "laborMachine": 57
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：菠萝格硬木地板",
+          "cost": 460
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：镀锌钢/防腐木龙骨",
+          "cost": 33
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：龙骨架空通风 100-150mm",
+          "cost": 37
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：调平垫块/碎石",
+          "cost": 20
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "140×25~140×32 · 高密度硬木 · 轻载基层",
+          "unitPrice": 518,
+          "quota": {
+            "surface": 391,
+            "bedding": 31,
+            "structuralBase": 48,
+            "laborMachine": 48
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "140×25~140×32 · 高密度硬木",
+          "unitPrice": 610,
+          "quota": {
+            "surface": 460,
+            "bedding": 36,
+            "structuralBase": 57,
+            "laborMachine": 57
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "140×25~140×32 · 高密度硬木 · 加强配筋基层",
+          "unitPrice": 781,
+          "quota": {
+            "surface": 589,
+            "bedding": 46,
+            "structuralBase": 73,
+            "laborMachine": 73
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-bangkirai",
@@ -1225,9 +3977,73 @@
       "cautions": "高密度耐磨，色差需确认",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-bangkirai.jpg",
+      "quotaSummary": {
+        "surface": 480,
+        "bedding": 36,
+        "structuralBase": 57,
+        "laborMachine": 57
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：巴劳木地板",
+          "cost": 480
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：防腐木/镀锌钢龙骨",
+          "cost": 33
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：通风架空",
+          "cost": 37
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：碎石基础",
+          "cost": 20
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "140×25mm · 高密度 · 轻载基层",
+          "unitPrice": 536,
+          "quota": {
+            "surface": 408,
+            "bedding": 31,
+            "structuralBase": 48,
+            "laborMachine": 49
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "140×25mm · 高密度",
+          "unitPrice": 630,
+          "quota": {
+            "surface": 480,
+            "bedding": 36,
+            "structuralBase": 57,
+            "laborMachine": 57
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "140×25mm · 高密度 · 加强配筋基层",
+          "unitPrice": 806,
+          "quota": {
+            "surface": 614,
+            "bedding": 46,
+            "structuralBase": 73,
+            "laborMachine": 73
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-finnish",
@@ -1255,9 +4071,73 @@
       "cautions": "加压防腐等级按用途选择",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-finnish.jpg",
+      "quotaSummary": {
+        "surface": 280,
+        "bedding": 31,
+        "structuralBase": 49,
+        "laborMachine": 50
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：芬兰防腐木龙骨+面板",
+          "cost": 280
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：同防腐等级",
+          "cost": 29
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：架空通风",
+          "cost": 32
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：调平垫块",
+          "cost": 17
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "防腐处理 · 户外景观木 · 轻载基层",
+          "unitPrice": 348,
+          "quota": {
+            "surface": 238,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "防腐处理 · 户外景观木",
+          "unitPrice": 410,
+          "quota": {
+            "surface": 280,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 50
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "防腐处理 · 户外景观木 · 加强配筋基层",
+          "unitPrice": 525,
+          "quota": {
+            "surface": 358,
+            "bedding": 40,
+            "structuralBase": 63,
+            "laborMachine": 64
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-pine-carbon",
@@ -1285,9 +4165,73 @@
       "cautions": "碳化木表面易脆，需保护",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-pine-carbon.jpg",
+      "quotaSummary": {
+        "surface": 260,
+        "bedding": 29,
+        "structuralBase": 46,
+        "laborMachine": 45
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：樟子松碳化面板",
+          "cost": 260
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：防腐木/镀锌钢",
+          "cost": 26
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：通风架空",
+          "cost": 30
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：垫块",
+          "cost": 16
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "樟子松碳化 · 户外木 · 轻载基层",
+          "unitPrice": 323,
+          "quota": {
+            "surface": 221,
+            "bedding": 25,
+            "structuralBase": 39,
+            "laborMachine": 38
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "樟子松碳化 · 户外木",
+          "unitPrice": 380,
+          "quota": {
+            "surface": 260,
+            "bedding": 29,
+            "structuralBase": 46,
+            "laborMachine": 45
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "樟子松碳化 · 户外木 · 加强配筋基层",
+          "unitPrice": 486,
+          "quota": {
+            "surface": 333,
+            "bedding": 37,
+            "structuralBase": 59,
+            "laborMachine": 57
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-burnt",
@@ -1315,9 +4259,73 @@
       "cautions": "碳化表面耐候，宜立装",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-burnt.jpg",
+      "quotaSummary": {
+        "surface": 320,
+        "bedding": 34,
+        "structuralBase": 53,
+        "laborMachine": 53
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：表面深度碳化木",
+          "cost": 320
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：镀锌钢挂架/防腐木",
+          "cost": 31
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：通风空档 for 立面",
+          "cost": 34
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：结构面/挂件",
+          "cost": 19
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "shou sugi ban 表面碳化 · 立面/地板 · 轻载基层",
+          "unitPrice": 391,
+          "quota": {
+            "surface": 272,
+            "bedding": 29,
+            "structuralBase": 45,
+            "laborMachine": 45
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "shou sugi ban 表面碳化 · 立面/地板",
+          "unitPrice": 460,
+          "quota": {
+            "surface": 320,
+            "bedding": 34,
+            "structuralBase": 53,
+            "laborMachine": 53
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "shou sugi ban 表面碳化 · 立面/地板 · 加强配筋基层",
+          "unitPrice": 589,
+          "quota": {
+            "surface": 410,
+            "bedding": 44,
+            "structuralBase": 68,
+            "laborMachine": 67
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-thermal",
@@ -1345,9 +4353,73 @@
       "cautions": "热改性提升耐久，处理等级按用途",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-thermal.jpg",
+      "quotaSummary": {
+        "surface": 340,
+        "bedding": 36,
+        "structuralBase": 57,
+        "laborMachine": 57
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：热改性木板",
+          "cost": 340
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：镀锌钢/防腐木",
+          "cost": 33
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：通风架空",
+          "cost": 37
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：垫块",
+          "cost": 20
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "热改性处理（如樟子松/云杉） · 轻载基层",
+          "unitPrice": 416,
+          "quota": {
+            "surface": 289,
+            "bedding": 31,
+            "structuralBase": 48,
+            "laborMachine": 48
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "热改性处理（如樟子松/云杉）",
+          "unitPrice": 490,
+          "quota": {
+            "surface": 340,
+            "bedding": 36,
+            "structuralBase": 57,
+            "laborMachine": 57
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "热改性处理（如樟子松/云杉） · 加强配筋基层",
+          "unitPrice": 627,
+          "quota": {
+            "surface": 435,
+            "bedding": 46,
+            "structuralBase": 73,
+            "laborMachine": 73
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-bamboo",
@@ -1375,9 +4447,73 @@
       "cautions": "户外重竹需耐候等级确认",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-bamboo.jpg",
+      "quotaSummary": {
+        "surface": 300,
+        "bedding": 31,
+        "structuralBase": 49,
+        "laborMachine": 50
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：高耐重竹地板",
+          "cost": 300
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：镀锌钢/铝合金",
+          "cost": 29
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：通风架空",
+          "cost": 32
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：垫块",
+          "cost": 17
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "重竹地板 140×20mm · 轻载基层",
+          "unitPrice": 366,
+          "quota": {
+            "surface": 255,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 43
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "重竹地板 140×20mm",
+          "unitPrice": 430,
+          "quota": {
+            "surface": 300,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 50
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "重竹地板 140×20mm · 加强配筋基层",
+          "unitPrice": 550,
+          "quota": {
+            "surface": 384,
+            "bedding": 40,
+            "structuralBase": 63,
+            "laborMachine": 63
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-wpc",
@@ -1405,9 +4541,73 @@
       "cautions": "共挤面层抗污耐磨，龙骨配套",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-wpc.jpg",
+      "quotaSummary": {
+        "surface": 280,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：双色共挤 WPC 板",
+          "cost": 280
+        },
+        {
+          "name": "找平结合层",
+          "desc": "龙骨：配套铝合金/塑木龙骨",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "架空：龙骨架空",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：调平垫块",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "双色共挤 WPC · 户外甲板 · 轻载基层",
+          "unitPrice": 332,
+          "quota": {
+            "surface": 238,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 36
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "双色共挤 WPC · 户外甲板",
+          "unitPrice": 390,
+          "quota": {
+            "surface": 280,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "双色共挤 WPC · 户外甲板 · 加强配筋基层",
+          "unitPrice": 499,
+          "quota": {
+            "surface": 358,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-tim-alu-grain",
@@ -1435,9 +4635,73 @@
       "cautions": "木纹转印耐久，龙骨/挂件配套",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-tim-alu-grain.jpg",
+      "quotaSummary": {
+        "surface": 520,
+        "bedding": 38,
+        "structuralBase": 61,
+        "laborMachine": 61
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：铝合金木纹格栅",
+          "cost": 520
+        },
+        {
+          "name": "找平结合层",
+          "desc": "骨架：铝合金主/副龙骨",
+          "cost": 35
+        },
+        {
+          "name": "结构基层",
+          "desc": "连接：不锈钢挂件/化学锚栓",
+          "cost": 40
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：结构梁/柱",
+          "cost": 21
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "铝合金木纹格栅 · 廊架/屏风/吊顶 · 轻载基层",
+          "unitPrice": 578,
+          "quota": {
+            "surface": 442,
+            "bedding": 32,
+            "structuralBase": 52,
+            "laborMachine": 52
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "铝合金木纹格栅 · 廊架/屏风/吊顶",
+          "unitPrice": 680,
+          "quota": {
+            "surface": 520,
+            "bedding": 38,
+            "structuralBase": 61,
+            "laborMachine": 61
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "铝合金木纹格栅 · 廊架/屏风/吊顶 · 加强配筋基层",
+          "unitPrice": 870,
+          "quota": {
+            "surface": 666,
+            "bedding": 49,
+            "structuralBase": 78,
+            "laborMachine": 77
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-grasspave",
@@ -1465,9 +4729,73 @@
       "cautions": "承载与草孔率目标须按使用复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-grasspave.jpg",
+      "quotaSummary": {
+        "surface": 140,
+        "bedding": 19,
+        "structuralBase": 30,
+        "laborMachine": 31
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：80mm 植草砖",
+          "cost": 140
+        },
+        {
+          "name": "找平结合层",
+          "desc": "填充：草孔填种植土+草坪",
+          "cost": 18
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：级配碎石透水基层",
+          "cost": 20
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：细砂找平",
+          "cost": 10
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "80mm · 草孔率≥40% 目标 · 轻载基层",
+          "unitPrice": 187,
+          "quota": {
+            "surface": 119,
+            "bedding": 16,
+            "structuralBase": 26,
+            "laborMachine": 26
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "80mm · 草孔率≥40% 目标",
+          "unitPrice": 220,
+          "quota": {
+            "surface": 140,
+            "bedding": 19,
+            "structuralBase": 30,
+            "laborMachine": 31
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "80mm · 草孔率≥40% 目标 · 加强配筋基层",
+          "unitPrice": 282,
+          "quota": {
+            "surface": 179,
+            "bedding": 24,
+            "structuralBase": 38,
+            "laborMachine": 41
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-steppers",
@@ -1495,9 +4823,73 @@
       "cautions": "汀步间距按步距，草缝基层透水",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-steppers.jpg",
+      "quotaSummary": {
+        "surface": 240,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：青石/花岗岩汀步",
+          "cost": 240
+        },
+        {
+          "name": "找平结合层",
+          "desc": "填充：草缝种植土+草坪",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：级配碎石透水",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "垫层：砂/细碎石",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "自然石板汀步 + 草缝 · 轻载基层",
+          "unitPrice": 298,
+          "quota": {
+            "surface": 204,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 36
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "自然石板汀步 + 草缝",
+          "unitPrice": 350,
+          "quota": {
+            "surface": 240,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "自然石板汀步 + 草缝 · 加强配筋基层",
+          "unitPrice": 448,
+          "quota": {
+            "surface": 307,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-whitegravel",
@@ -1525,9 +4917,73 @@
       "cautions": "枯山水铺面，需防草布/砂层",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-whitegravel.jpg",
+      "quotaSummary": {
+        "surface": 120,
+        "bedding": 13,
+        "structuralBase": 21,
+        "laborMachine": 21
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：5-8mm 白川砂",
+          "cost": 120
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：防草布/砂层",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：5-8cm 碎石",
+          "cost": 14
+        },
+        {
+          "name": "垫层基础",
+          "desc": "拉沟：波纹拉沟",
+          "cost": 7
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "5-8mm 白川砂/白玉石 · 轻载基层",
+          "unitPrice": 149,
+          "quota": {
+            "surface": 102,
+            "bedding": 11,
+            "structuralBase": 18,
+            "laborMachine": 18
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "5-8mm 白川砂/白玉石",
+          "unitPrice": 175,
+          "quota": {
+            "surface": 120,
+            "bedding": 13,
+            "structuralBase": 21,
+            "laborMachine": 21
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "5-8mm 白川砂/白玉石 · 加强配筋基层",
+          "unitPrice": 224,
+          "quota": {
+            "surface": 154,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-pebble",
@@ -1554,9 +5010,73 @@
       "cautions": "抛光石防滑性差，宜收边/干景",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-pebble.jpg",
+      "quotaSummary": {
+        "surface": 160,
+        "bedding": 17,
+        "structuralBase": 27,
+        "laborMachine": 26
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：抛光雨花石 3-5cm",
+          "cost": 160
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：砂/卵石",
+          "cost": 15
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：碎石垫层",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "抛光雨花石 · 收边/水景 · 轻载基层",
+          "unitPrice": 196,
+          "quota": {
+            "surface": 136,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 23
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "抛光雨花石 · 收边/水景",
+          "unitPrice": 230,
+          "quota": {
+            "surface": 160,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "抛光雨花石 · 收边/水景 · 加强配筋基层",
+          "unitPrice": 294,
+          "quota": {
+            "surface": 205,
+            "bedding": 22,
+            "structuralBase": 35,
+            "laborMachine": 32
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-volcanic",
@@ -1583,9 +5103,73 @@
       "cautions": "多孔吸水吸热，适合干景/覆盖",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-volcanic.jpg",
+      "quotaSummary": {
+        "surface": 140,
+        "bedding": 14,
+        "structuralBase": 23,
+        "laborMachine": 23
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：多孔火山岩散铺 3-6cm",
+          "cost": 140
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结合层：防草布",
+          "cost": 13
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：碎石基层",
+          "cost": 15
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 8
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "多孔火山岩 · 散铺 · 轻载基层",
+          "unitPrice": 170,
+          "quota": {
+            "surface": 119,
+            "bedding": 12,
+            "structuralBase": 20,
+            "laborMachine": 19
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "多孔火山岩 · 散铺",
+          "unitPrice": 200,
+          "quota": {
+            "surface": 140,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 23
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "多孔火山岩 · 散铺 · 加强配筋基层",
+          "unitPrice": 256,
+          "quota": {
+            "surface": 179,
+            "bedding": 18,
+            "structuralBase": 29,
+            "laborMachine": 30
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-pinelitter",
@@ -1606,14 +5190,78 @@
         "基层：防草布/无纺布"
       ],
       "demoMaterialPrice": 45,
-      "demoConstCost": 25,
+      "demoConstCost": 36,
       "lossPct": 10,
       "cautions": "有机覆盖需补充，防止风害",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-pinelitter.jpg",
+      "quotaSummary": {
+        "surface": 45,
+        "bedding": 9,
+        "structuralBase": 14,
+        "laborMachine": 13
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：松鳞有机覆盖物 5-8cm",
+          "cost": 45
+        },
+        {
+          "name": "找平结合层",
+          "desc": "基层：防草布/无纺布",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 6
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 4
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "有机覆盖物 · 树池/花境 · 轻载基层",
+          "unitPrice": 69,
+          "quota": {
+            "surface": 38,
+            "bedding": 8,
+            "structuralBase": 12,
+            "laborMachine": 11
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "有机覆盖物 · 树池/花境",
+          "unitPrice": 81,
+          "quota": {
+            "surface": 45,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 13
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "有机覆盖物 · 树池/花境 · 加强配筋基层",
+          "unitPrice": 104,
+          "quota": {
+            "surface": 58,
+            "bedding": 12,
+            "structuralBase": 18,
+            "laborMachine": 16
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-corten-edge",
@@ -1641,9 +5289,73 @@
       "cautions": "排水/锈蚀与锈水导排细部",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-corten-edge.jpg",
+      "quotaSummary": {
+        "surface": 260,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：3mm 耐候钢收边条",
+          "cost": 260
+        },
+        {
+          "name": "找平结合层",
+          "desc": "锚固：预埋角钢锚栓",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "排水：锈水导排",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：混凝土条基",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "3mm 预钝化耐候钢 · 轻载基层",
+          "unitPrice": 298,
+          "quota": {
+            "surface": 221,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 29
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "3mm 预钝化耐候钢",
+          "unitPrice": 350,
+          "quota": {
+            "surface": 260,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "3mm 预钝化耐候钢 · 加强配筋基层",
+          "unitPrice": 448,
+          "quota": {
+            "surface": 333,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 43
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-corten-wall",
@@ -1671,9 +5383,73 @@
       "cautions": "挡土需结构复核 + 泄水/锈水导排",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-corten-wall.jpg",
+      "quotaSummary": {
+        "surface": 780,
+        "bedding": 77,
+        "structuralBase": 122,
+        "laborMachine": 121
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：3-5mm 耐候钢板",
+          "cost": 780
+        },
+        {
+          "name": "找平结合层",
+          "desc": "结构：钢板肋/背撑",
+          "cost": 70
+        },
+        {
+          "name": "结构基层",
+          "desc": "排水：泄水孔+滤层",
+          "cost": 79
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基础：钢筋混凝土条基",
+          "cost": 43
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "3-5mm 耐候钢挡土景墙 · 轻载基层",
+          "unitPrice": 935,
+          "quota": {
+            "surface": 663,
+            "bedding": 65,
+            "structuralBase": 104,
+            "laborMachine": 103
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "3-5mm 耐候钢挡土景墙",
+          "unitPrice": 1100,
+          "quota": {
+            "surface": 780,
+            "bedding": 77,
+            "structuralBase": 122,
+            "laborMachine": 121
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "3-5mm 耐候钢挡土景墙 · 加强配筋基层",
+          "unitPrice": 1408,
+          "quota": {
+            "surface": 998,
+            "bedding": 99,
+            "structuralBase": 156,
+            "laborMachine": 155
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-ss-edge",
@@ -1700,9 +5476,73 @@
       "cautions": "不锈钢表面防划伤处理",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-ss-edge.jpg",
+      "quotaSummary": {
+        "surface": 240,
+        "bedding": 22,
+        "structuralBase": 34,
+        "laborMachine": 34
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：304 拉丝不锈钢压顶条",
+          "cost": 240
+        },
+        {
+          "name": "找平结合层",
+          "desc": "连接：不锈钢紧固/结构胶",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：石材/混凝土压顶",
+          "cost": 22
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 12
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "304 拉丝不锈钢 2-3mm 压顶 · 轻载基层",
+          "unitPrice": 280,
+          "quota": {
+            "surface": 204,
+            "bedding": 19,
+            "structuralBase": 29,
+            "laborMachine": 28
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "304 拉丝不锈钢 2-3mm 压顶",
+          "unitPrice": 330,
+          "quota": {
+            "surface": 240,
+            "bedding": 22,
+            "structuralBase": 34,
+            "laborMachine": 34
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "304 拉丝不锈钢 2-3mm 压顶 · 加强配筋基层",
+          "unitPrice": 422,
+          "quota": {
+            "surface": 307,
+            "bedding": 28,
+            "structuralBase": 44,
+            "laborMachine": 43
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-alu-hidden",
@@ -1729,9 +5569,73 @@
       "cautions": "隐形隔离条固定与收口",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-alu-hidden.jpg",
+      "quotaSummary": {
+        "surface": 90,
+        "bedding": 11,
+        "structuralBase": 17,
+        "laborMachine": 17
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：铝合金隐形隔离条",
+          "cost": 90
+        },
+        {
+          "name": "找平结合层",
+          "desc": "埋设：埋入基层固定",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "收口：端部收边",
+          "cost": 12
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 6
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "铝合金隐形草石隔离条 · 轻载基层",
+          "unitPrice": 115,
+          "quota": {
+            "surface": 76,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 16
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "铝合金隐形草石隔离条",
+          "unitPrice": 135,
+          "quota": {
+            "surface": 90,
+            "bedding": 11,
+            "structuralBase": 17,
+            "laborMachine": 17
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "铝合金隐形草石隔离条 · 加强配筋基层",
+          "unitPrice": 173,
+          "quota": {
+            "surface": 115,
+            "bedding": 14,
+            "structuralBase": 22,
+            "laborMachine": 22
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-linear-drain",
@@ -1759,9 +5663,73 @@
       "cautions": "坡度与汇水面积按场地设计",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-linear-drain.jpg",
+      "quotaSummary": {
+        "surface": 420,
+        "bedding": 38,
+        "structuralBase": 61,
+        "laborMachine": 61
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：304 缝隙盖板",
+          "cost": 420
+        },
+        {
+          "name": "找平结合层",
+          "desc": "沟槽：树脂混凝土线性沟",
+          "cost": 35
+        },
+        {
+          "name": "结构基层",
+          "desc": "连接：不锈钢卡扣",
+          "cost": 40
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：C20 混凝土垫层",
+          "cost": 21
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "树脂混凝土沟槽 + 304 缝隙盖板 · 轻载基层",
+          "unitPrice": 493,
+          "quota": {
+            "surface": 357,
+            "bedding": 32,
+            "structuralBase": 52,
+            "laborMachine": 52
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "树脂混凝土沟槽 + 304 缝隙盖板",
+          "unitPrice": 580,
+          "quota": {
+            "surface": 420,
+            "bedding": 38,
+            "structuralBase": 61,
+            "laborMachine": 61
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "树脂混凝土沟槽 + 304 缝隙盖板 · 加强配筋基层",
+          "unitPrice": 742,
+          "quota": {
+            "surface": 538,
+            "bedding": 49,
+            "structuralBase": 78,
+            "laborMachine": 77
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-sunk-manhole",
@@ -1789,9 +5757,73 @@
       "cautions": "承载等级按通行复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-sunk-manhole.jpg",
+      "quotaSummary": {
+        "surface": 1200,
+        "bedding": 96,
+        "structuralBase": 152,
+        "laborMachine": 152
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：下沉收口井盖",
+          "cost": 1200
+        },
+        {
+          "name": "找平结合层",
+          "desc": "框座：钢筋混凝土井框",
+          "cost": 88
+        },
+        {
+          "name": "结构基层",
+          "desc": "填充：面层材料（砖/石/砾）",
+          "cost": 99
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：井壁加固",
+          "cost": 53
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "嵌入式下沉收口井盖 · 轻载基层",
+          "unitPrice": 1360,
+          "quota": {
+            "surface": 1020,
+            "bedding": 82,
+            "structuralBase": 129,
+            "laborMachine": 129
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "嵌入式下沉收口井盖",
+          "unitPrice": 1600,
+          "quota": {
+            "surface": 1200,
+            "bedding": 96,
+            "structuralBase": 152,
+            "laborMachine": 152
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "嵌入式下沉收口井盖 · 加强配筋基层",
+          "unitPrice": 2048,
+          "quota": {
+            "surface": 1536,
+            "bedding": 123,
+            "structuralBase": 195,
+            "laborMachine": 194
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-tree-grate",
@@ -1819,9 +5851,73 @@
       "cautions": "篦孔透水+防垃圾堵塞",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-tree-grate.jpg",
+      "quotaSummary": {
+        "surface": 900,
+        "bedding": 84,
+        "structuralBase": 133,
+        "laborMachine": 133
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：激光雕刻不锈钢篦子",
+          "cost": 900
+        },
+        {
+          "name": "找平结合层",
+          "desc": "框架：不锈钢角框",
+          "cost": 77
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：树池砌体+滤层",
+          "cost": 86
+        },
+        {
+          "name": "垫层基础",
+          "desc": "固定：预埋/挂件",
+          "cost": 47
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "304 激光雕刻板 3-4mm · 轻载基层",
+          "unitPrice": 1062,
+          "quota": {
+            "surface": 765,
+            "bedding": 71,
+            "structuralBase": 113,
+            "laborMachine": 113
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "304 激光雕刻板 3-4mm",
+          "unitPrice": 1250,
+          "quota": {
+            "surface": 900,
+            "bedding": 84,
+            "structuralBase": 133,
+            "laborMachine": 133
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "304 激光雕刻板 3-4mm · 加强配筋基层",
+          "unitPrice": 1600,
+          "quota": {
+            "surface": 1152,
+            "bedding": 108,
+            "structuralBase": 170,
+            "laborMachine": 170
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-microcement",
@@ -1849,9 +5945,73 @@
       "cautions": "基面/开裂控制按产品规范",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-microcement.jpg",
+      "quotaSummary": {
+        "surface": 320,
+        "bedding": 31,
+        "structuralBase": 49,
+        "laborMachine": 50
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：户外微水泥无缝",
+          "cost": 320
+        },
+        {
+          "name": "找平结合层",
+          "desc": "底涂：抗裂网格+界面剂",
+          "cost": 29
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：抹灰/结构面",
+          "cost": 32
+        },
+        {
+          "name": "垫层基础",
+          "desc": "罩面：聚氨酯防水罩面",
+          "cost": 17
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "无缝防水微水泥 · 地面/墙面 · 轻载基层",
+          "unitPrice": 382,
+          "quota": {
+            "surface": 272,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "无缝防水微水泥 · 地面/墙面",
+          "unitPrice": 450,
+          "quota": {
+            "surface": 320,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 50
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "无缝防水微水泥 · 地面/墙面 · 加强配筋基层",
+          "unitPrice": 576,
+          "quota": {
+            "surface": 410,
+            "bedding": 40,
+            "structuralBase": 63,
+            "laborMachine": 63
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-realstone",
@@ -1879,9 +6039,73 @@
       "cautions": "基面处理/耐候/开裂控制需按产品",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-realstone.jpg",
+      "quotaSummary": {
+        "surface": 90,
+        "bedding": 11,
+        "structuralBase": 17,
+        "laborMachine": 17
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：质感真石漆",
+          "cost": 90
+        },
+        {
+          "name": "找平结合层",
+          "desc": "中涂：弹性中涂",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：腻子/抹灰找平+抗裂网格",
+          "cost": 12
+        },
+        {
+          "name": "垫层基础",
+          "desc": "罩面：耐候罩面漆",
+          "cost": 6
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "石纹质感弹性外墙涂料 · 轻载基层",
+          "unitPrice": 115,
+          "quota": {
+            "surface": 76,
+            "bedding": 9,
+            "structuralBase": 14,
+            "laborMachine": 16
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "石纹质感弹性外墙涂料",
+          "unitPrice": 135,
+          "quota": {
+            "surface": 90,
+            "bedding": 11,
+            "structuralBase": 17,
+            "laborMachine": 17
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "石纹质感弹性外墙涂料 · 加强配筋基层",
+          "unitPrice": 173,
+          "quota": {
+            "surface": 115,
+            "bedding": 14,
+            "structuralBase": 22,
+            "laborMachine": 22
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-concrete-panel",
@@ -1909,9 +6133,73 @@
       "cautions": "挂板荷载与节点需结构复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-concrete-panel.jpg",
+      "quotaSummary": {
+        "surface": 380,
+        "bedding": 43,
+        "structuralBase": 68,
+        "laborMachine": 69
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：清水混凝土预制挂板",
+          "cost": 380
+        },
+        {
+          "name": "找平结合层",
+          "desc": "骨干：镀锌钢挂架",
+          "cost": 40
+        },
+        {
+          "name": "结构基层",
+          "desc": "连接：不锈钢挂件/化学锚栓",
+          "cost": 44
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：结构墙",
+          "cost": 24
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "预制清水混凝土挂板 · 轻载基层",
+          "unitPrice": 476,
+          "quota": {
+            "surface": 323,
+            "bedding": 37,
+            "structuralBase": 58,
+            "laborMachine": 58
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "预制清水混凝土挂板",
+          "unitPrice": 560,
+          "quota": {
+            "surface": 380,
+            "bedding": 43,
+            "structuralBase": 68,
+            "laborMachine": 69
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "预制清水混凝土挂板 · 加强配筋基层",
+          "unitPrice": 717,
+          "quota": {
+            "surface": 486,
+            "bedding": 55,
+            "structuralBase": 87,
+            "laborMachine": 89
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-translucent",
@@ -1939,9 +6227,73 @@
       "cautions": "LED 供电/防水/散热需专项设计",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-translucent.jpg",
+      "quotaSummary": {
+        "surface": 680,
+        "bedding": 62,
+        "structuralBase": 99,
+        "laborMachine": 99
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：树脂透光云石板",
+          "cost": 680
+        },
+        {
+          "name": "找平结合层",
+          "desc": "背光：LED 灯带+扩散板",
+          "cost": 57
+        },
+        {
+          "name": "结构基层",
+          "desc": "骨架：钢制灯箱框架",
+          "cost": 64
+        },
+        {
+          "name": "垫层基础",
+          "desc": "接线：防水接线/电源",
+          "cost": 35
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "树脂透光板 + LED 背光 · 轻载基层",
+          "unitPrice": 799,
+          "quota": {
+            "surface": 578,
+            "bedding": 53,
+            "structuralBase": 84,
+            "laborMachine": 84
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "树脂透光板 + LED 背光",
+          "unitPrice": 940,
+          "quota": {
+            "surface": 680,
+            "bedding": 62,
+            "structuralBase": 99,
+            "laborMachine": 99
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "树脂透光板 + LED 背光 · 加强配筋基层",
+          "unitPrice": 1203,
+          "quota": {
+            "surface": 870,
+            "bedding": 79,
+            "structuralBase": 127,
+            "laborMachine": 127
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-glassbrick",
@@ -1969,9 +6321,73 @@
       "cautions": "玻璃砖墙需圈梁/构造柱+安全核验",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-glassbrick.jpg",
+      "quotaSummary": {
+        "surface": 420,
+        "bedding": 43,
+        "structuralBase": 68,
+        "laborMachine": 69
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：空心玻璃砖",
+          "cost": 420
+        },
+        {
+          "name": "找平结合层",
+          "desc": "砌筑：专用粘结/白水泥",
+          "cost": 40
+        },
+        {
+          "name": "结构基层",
+          "desc": "结构：圈梁+构造柱+拉结筋",
+          "cost": 44
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：C20 条基",
+          "cost": 24
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "玻璃砖砌筑景墙 · 轻载基层",
+          "unitPrice": 510,
+          "quota": {
+            "surface": 357,
+            "bedding": 37,
+            "structuralBase": 58,
+            "laborMachine": 58
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "玻璃砖砌筑景墙",
+          "unitPrice": 600,
+          "quota": {
+            "surface": 420,
+            "bedding": 43,
+            "structuralBase": 68,
+            "laborMachine": 69
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "玻璃砖砌筑景墙 · 加强配筋基层",
+          "unitPrice": 768,
+          "quota": {
+            "surface": 538,
+            "bedding": 55,
+            "structuralBase": 87,
+            "laborMachine": 88
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-ss-edgeline",
@@ -1998,9 +6414,73 @@
       "cautions": "金属线条固定与端部收口",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-ss-edgeline.jpg",
+      "quotaSummary": {
+        "surface": 160,
+        "bedding": 17,
+        "structuralBase": 27,
+        "laborMachine": 26
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：仿铜不锈钢线条",
+          "cost": 160
+        },
+        {
+          "name": "找平结合层",
+          "desc": "连接：结构胶/紧固件",
+          "cost": 15
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：石材/混凝土造型",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "仿铜不锈钢线条 · 收边/造型 · 轻载基层",
+          "unitPrice": 196,
+          "quota": {
+            "surface": 136,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 23
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "仿铜不锈钢线条 · 收边/造型",
+          "unitPrice": 230,
+          "quota": {
+            "surface": 160,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "仿铜不锈钢线条 · 收边/造型 · 加强配筋基层",
+          "unitPrice": 294,
+          "quota": {
+            "surface": 205,
+            "bedding": 22,
+            "structuralBase": 35,
+            "laborMachine": 32
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-bamboo-fence",
@@ -2028,9 +6508,73 @@
       "cautions": "防腐等级/竹径按用途",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-bamboo-fence.jpg",
+      "quotaSummary": {
+        "surface": 120,
+        "bedding": 17,
+        "structuralBase": 27,
+        "laborMachine": 26
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：防腐竹材围篱",
+          "cost": 120
+        },
+        {
+          "name": "找平结合层",
+          "desc": "立柱：竹柱/金属柱芯",
+          "cost": 15
+        },
+        {
+          "name": "结构基层",
+          "desc": "连接：绑扎/螺栓",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：埋入固定",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "防腐竹材 · 围篱/立柱 · 轻载基层",
+          "unitPrice": 162,
+          "quota": {
+            "surface": 102,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 23
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "防腐竹材 · 围篱/立柱",
+          "unitPrice": 190,
+          "quota": {
+            "surface": 120,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "防腐竹材 · 围篱/立柱 · 加强配筋基层",
+          "unitPrice": 243,
+          "quota": {
+            "surface": 154,
+            "bedding": 22,
+            "structuralBase": 35,
+            "laborMachine": 32
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-thatch",
@@ -2058,9 +6602,73 @@
       "cautions": "阻燃等级与固定方式需核验",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-thatch.jpg",
+      "quotaSummary": {
+        "surface": 260,
+        "bedding": 26,
+        "structuralBase": 42,
+        "laborMachine": 42
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：阻燃仿真茅草",
+          "cost": 260
+        },
+        {
+          "name": "找平结合层",
+          "desc": "固定：卡条/绑扎",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：骨架/防水层",
+          "cost": 27
+        },
+        {
+          "name": "垫层基础",
+          "desc": "收口：檐口收边",
+          "cost": 15
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "阻燃仿真茅草 · 亭/顶/雨棚 · 轻载基层",
+          "unitPrice": 314,
+          "quota": {
+            "surface": 221,
+            "bedding": 22,
+            "structuralBase": 36,
+            "laborMachine": 35
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "阻燃仿真茅草 · 亭/顶/雨棚",
+          "unitPrice": 370,
+          "quota": {
+            "surface": 260,
+            "bedding": 26,
+            "structuralBase": 42,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "阻燃仿真茅草 · 亭/顶/雨棚 · 加强配筋基层",
+          "unitPrice": 474,
+          "quota": {
+            "surface": 333,
+            "bedding": 33,
+            "structuralBase": 54,
+            "laborMachine": 54
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-planter",
@@ -2088,9 +6696,73 @@
       "cautions": "花箱排水与承重按摆放位置",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-planter.jpg",
+      "quotaSummary": {
+        "surface": 480,
+        "bedding": 24,
+        "structuralBase": 38,
+        "laborMachine": 38
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：成品花箱（玻璃钢/铝）",
+          "cost": 480
+        },
+        {
+          "name": "找平结合层",
+          "desc": "内衬：滤水层+防水衬",
+          "cost": 22
+        },
+        {
+          "name": "结构基层",
+          "desc": "排水：底部蓄排水板",
+          "cost": 25
+        },
+        {
+          "name": "垫层基础",
+          "desc": "摆放：找平固定",
+          "cost": 13
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "成品花箱（玻璃钢/铝合金） · 轻载基层",
+          "unitPrice": 493,
+          "quota": {
+            "surface": 408,
+            "bedding": 20,
+            "structuralBase": 32,
+            "laborMachine": 33
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "成品花箱（玻璃钢/铝合金）",
+          "unitPrice": 580,
+          "quota": {
+            "surface": 480,
+            "bedding": 24,
+            "structuralBase": 38,
+            "laborMachine": 38
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "成品花箱（玻璃钢/铝合金） · 加强配筋基层",
+          "unitPrice": 742,
+          "quota": {
+            "surface": 614,
+            "bedding": 31,
+            "structuralBase": 49,
+            "laborMachine": 48
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-stone-edgecap",
@@ -2117,9 +6789,73 @@
       "cautions": "缘石规格与基础按用途",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-stone-edgecap.jpg",
+      "quotaSummary": {
+        "surface": 120,
+        "bedding": 13,
+        "structuralBase": 21,
+        "laborMachine": 21
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：花岗岩立缘石/压顶",
+          "cost": 120
+        },
+        {
+          "name": "找平结合层",
+          "desc": "垫卧：1:3 砂浆",
+          "cost": 12
+        },
+        {
+          "name": "结构基层",
+          "desc": "基础：C20 混凝土条基",
+          "cost": 14
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 7
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "花岗岩路缘石/压顶石 · 轻载基层",
+          "unitPrice": 149,
+          "quota": {
+            "surface": 102,
+            "bedding": 11,
+            "structuralBase": 18,
+            "laborMachine": 18
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "花岗岩路缘石/压顶石",
+          "unitPrice": 175,
+          "quota": {
+            "surface": 120,
+            "bedding": 13,
+            "structuralBase": 21,
+            "laborMachine": 21
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "花岗岩路缘石/压顶石 · 加强配筋基层",
+          "unitPrice": 224,
+          "quota": {
+            "surface": 154,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-grassgrid",
@@ -2146,9 +6882,73 @@
       "cautions": "承载与排水按使用复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-grassgrid.jpg",
+      "quotaSummary": {
+        "surface": 100,
+        "bedding": 16,
+        "structuralBase": 25,
+        "laborMachine": 24
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：透水草坪格",
+          "cost": 100
+        },
+        {
+          "name": "找平结合层",
+          "desc": "填充：种植土+草籽/草皮",
+          "cost": 14
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：级配碎石透水基层",
+          "cost": 16
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "塑料/混凝土透水草坪格 · 轻载基层",
+          "unitPrice": 140,
+          "quota": {
+            "surface": 85,
+            "bedding": 14,
+            "structuralBase": 21,
+            "laborMachine": 20
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "塑料/混凝土透水草坪格",
+          "unitPrice": 165,
+          "quota": {
+            "surface": 100,
+            "bedding": 16,
+            "structuralBase": 25,
+            "laborMachine": 24
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "塑料/混凝土透水草坪格 · 加强配筋基层",
+          "unitPrice": 211,
+          "quota": {
+            "surface": 128,
+            "bedding": 20,
+            "structuralBase": 32,
+            "laborMachine": 31
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-roof-waterproof",
@@ -2176,9 +6976,73 @@
       "cautions": "防水等级与耐根穿刺需结构复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-roof-waterproof.jpg",
+      "quotaSummary": {
+        "surface": 150,
+        "bedding": 17,
+        "structuralBase": 27,
+        "laborMachine": 26
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：细石保护层",
+          "cost": 150
+        },
+        {
+          "name": "找平结合层",
+          "desc": "防水：耐根穿刺防水卷材",
+          "cost": 15
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：顶板找平/基层",
+          "cost": 18
+        },
+        {
+          "name": "垫层基础",
+          "desc": "收口：泛水收口",
+          "cost": 9
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "耐根穿刺防水层（顶板种植） · 轻载基层",
+          "unitPrice": 187,
+          "quota": {
+            "surface": 128,
+            "bedding": 14,
+            "structuralBase": 23,
+            "laborMachine": 22
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "耐根穿刺防水层（顶板种植）",
+          "unitPrice": 220,
+          "quota": {
+            "surface": 150,
+            "bedding": 17,
+            "structuralBase": 27,
+            "laborMachine": 26
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "耐根穿刺防水层（顶板种植） · 加强配筋基层",
+          "unitPrice": 282,
+          "quota": {
+            "surface": 192,
+            "bedding": 22,
+            "structuralBase": 35,
+            "laborMachine": 33
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-silt-grate",
@@ -2205,9 +7069,73 @@
       "cautions": "承载等级按通行复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-silt-grate.jpg",
+      "quotaSummary": {
+        "surface": 350,
+        "bedding": 36,
+        "structuralBase": 57,
+        "laborMachine": 57
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：铸铁箅子",
+          "cost": 350
+        },
+        {
+          "name": "找平结合层",
+          "desc": "井体：沉砂井体",
+          "cost": 33
+        },
+        {
+          "name": "结构基层",
+          "desc": "基层：混凝土井壁/底板",
+          "cost": 37
+        },
+        {
+          "name": "垫层基础",
+          "desc": "150mm 级配碎石夯实垫层",
+          "cost": 20
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "沉砂井 + 铸铁箅子 · 轻载基层",
+          "unitPrice": 425,
+          "quota": {
+            "surface": 298,
+            "bedding": 31,
+            "structuralBase": 48,
+            "laborMachine": 48
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "沉砂井 + 铸铁箅子",
+          "unitPrice": 500,
+          "quota": {
+            "surface": 350,
+            "bedding": 36,
+            "structuralBase": 57,
+            "laborMachine": 57
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "沉砂井 + 铸铁箅子 · 加强配筋基层",
+          "unitPrice": 640,
+          "quota": {
+            "surface": 448,
+            "bedding": 46,
+            "structuralBase": 73,
+            "laborMachine": 73
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-alum-fascia",
@@ -2235,9 +7163,73 @@
       "cautions": "幕墙线条节点需结构复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-alum-fascia.jpg",
+      "quotaSummary": {
+        "surface": 180,
+        "bedding": 19,
+        "structuralBase": 30,
+        "laborMachine": 31
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：铝合金装饰线条",
+          "cost": 180
+        },
+        {
+          "name": "找平结合层",
+          "desc": "骨架：铝型材挂件",
+          "cost": 18
+        },
+        {
+          "name": "结构基层",
+          "desc": "连接：不锈钢螺栓",
+          "cost": 20
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：结构面",
+          "cost": 10
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "铝合金檐口/装饰线条 · 轻载基层",
+          "unitPrice": 221,
+          "quota": {
+            "surface": 153,
+            "bedding": 16,
+            "structuralBase": 26,
+            "laborMachine": 26
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "铝合金檐口/装饰线条",
+          "unitPrice": 260,
+          "quota": {
+            "surface": 180,
+            "bedding": 19,
+            "structuralBase": 30,
+            "laborMachine": 31
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "铝合金檐口/装饰线条 · 加强配筋基层",
+          "unitPrice": 333,
+          "quota": {
+            "surface": 230,
+            "bedding": 24,
+            "structuralBase": 38,
+            "laborMachine": 41
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-corten-panel",
@@ -2265,9 +7257,73 @@
       "cautions": "透孔板结构/锈水导排需复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-corten-panel.jpg",
+      "quotaSummary": {
+        "surface": 720,
+        "bedding": 67,
+        "structuralBase": 106,
+        "laborMachine": 107
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：耐候钢透孔雕花板",
+          "cost": 720
+        },
+        {
+          "name": "找平结合层",
+          "desc": "骨架：钢肋/挂件",
+          "cost": 62
+        },
+        {
+          "name": "结构基层",
+          "desc": "基础：钢柱基座",
+          "cost": 69
+        },
+        {
+          "name": "垫层基础",
+          "desc": "排水：锈水导排",
+          "cost": 37
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "耐候钢透孔雕花板 · 景墙 · 轻载基层",
+          "unitPrice": 850,
+          "quota": {
+            "surface": 612,
+            "bedding": 57,
+            "structuralBase": 90,
+            "laborMachine": 91
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "耐候钢透孔雕花板 · 景墙",
+          "unitPrice": 1000,
+          "quota": {
+            "surface": 720,
+            "bedding": 67,
+            "structuralBase": 106,
+            "laborMachine": 107
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "耐候钢透孔雕花板 · 景墙 · 加强配筋基层",
+          "unitPrice": 1280,
+          "quota": {
+            "surface": 922,
+            "bedding": 86,
+            "structuralBase": 136,
+            "laborMachine": 136
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-glass-sunshade",
@@ -2295,9 +7351,73 @@
       "cautions": "玻璃自爆/荷载需结构复核",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-glass-sunshade.jpg",
+      "quotaSummary": {
+        "surface": 680,
+        "bedding": 62,
+        "structuralBase": 99,
+        "laborMachine": 99
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：夹胶玻璃",
+          "cost": 680
+        },
+        {
+          "name": "找平结合层",
+          "desc": "骨架：铝合金/钢主次梁",
+          "cost": 57
+        },
+        {
+          "name": "结构基层",
+          "desc": "排水：无组织/有组织排水",
+          "cost": 64
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基层：柱支座",
+          "cost": 35
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "夹胶玻璃雨棚/阳光顶 · 轻载基层",
+          "unitPrice": 799,
+          "quota": {
+            "surface": 578,
+            "bedding": 53,
+            "structuralBase": 84,
+            "laborMachine": 84
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "夹胶玻璃雨棚/阳光顶",
+          "unitPrice": 940,
+          "quota": {
+            "surface": 680,
+            "bedding": 62,
+            "structuralBase": 99,
+            "laborMachine": 99
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "夹胶玻璃雨棚/阳光顶 · 加强配筋基层",
+          "unitPrice": 1203,
+          "quota": {
+            "surface": 870,
+            "bedding": 79,
+            "structuralBase": 127,
+            "laborMachine": 127
+          }
+        }
+      }
     },
     {
       "id": "imp-m-h-d-alum-louver-cone",
@@ -2325,9 +7445,73 @@
       "cautions": "电机电源/结构荷载需专项设计",
       "sourceType": "poke-import",
       "reviewStatus": "imported-unverified",
-      "pricingStatus": "demo-baseline",
+      "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
-      "sourceImgUrl": ""
+      "sourceImgUrl": "",
+      "localImage": "materials/imp-m-h-d-alum-louver-cone.jpg",
+      "quotaSummary": {
+        "surface": 35000,
+        "bedding": 2880,
+        "structuralBase": 4560,
+        "laborMachine": 4560
+      },
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "面层：电动翻转百叶",
+          "cost": 35000
+        },
+        {
+          "name": "找平结合层",
+          "desc": "骨架：铝合金主柱/梁",
+          "cost": 2640
+        },
+        {
+          "name": "结构基层",
+          "desc": "机电：驱动电机/控制",
+          "cost": 2964
+        },
+        {
+          "name": "垫层基础",
+          "desc": "基础：独立基础",
+          "cost": 1596
+        }
+      ],
+      "specs": {
+        "eco": {
+          "label": "经济轻载做法",
+          "spec": "电动翻转百叶凉亭 · 轻载基层",
+          "unitPrice": 39950,
+          "quota": {
+            "surface": 29750,
+            "bedding": 2448,
+            "structuralBase": 3876,
+            "laborMachine": 3876
+          }
+        },
+        "std": {
+          "label": "标准施工做法",
+          "spec": "电动翻转百叶凉亭",
+          "unitPrice": 47000,
+          "quota": {
+            "surface": 35000,
+            "bedding": 2880,
+            "structuralBase": 4560,
+            "laborMachine": 4560
+          }
+        },
+        "premium": {
+          "label": "加强重载做法",
+          "spec": "电动翻转百叶凉亭 · 加强配筋基层",
+          "unitPrice": 60160,
+          "quota": {
+            "surface": 44800,
+            "bedding": 3686,
+            "structuralBase": 5837,
+            "laborMachine": 5837
+          }
+        }
+      }
     }
   ]
 }

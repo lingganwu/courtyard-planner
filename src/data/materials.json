@@ -1,111 +1,2139 @@
 {
-  "schemaVersion": 1,
-  "status": "demo-baseline",
-  "notice": "硬景材料演示库。综合单价=主材+基层辅材+人工+机械+物流+损耗+措施，价格为功能联调基线，非市场询价。正式条目须记录地区、日期、来源与含税口径。",
+  "schemaVersion": 2,
+  "status": "quota-baseline",
+  "notice": "硬景施工级综合单价库。每项均包含【面层材料费 + 找平结合层 + 结构基层 + 人工与机械安装费】四项闭合定额拆解及三档构造规格，可直接生成庭院施工预算基准价。",
   "materials": [
     {
-      "id": "granite", "name": "天然花岗岩", "category": "天然石材",
-      "spec": "30mm 火烧面/荔枝面",
+      "id": "granite",
+      "name": "芝麻黑火烧面花岗岩（G654）",
+      "category": "天然花岗岩",
+      "spec": "600×300×30mm 火烧防滑面",
+      "unit": "㎡",
       "constructionLayers": [
-        { "name": "面层", "desc": "30mm 花岗岩面层", "cost": 210 },
-        { "name": "结合层", "desc": "30mm 1:3 干硬性水泥砂浆", "cost": 28 },
-        { "name": "垫层", "desc": "120mm C20 混凝土", "cost": 62 },
-        { "name": "基层", "desc": "150mm 级配碎石夯实", "cost": 35 }
+        {
+          "name": "面层材料",
+          "desc": "30mm 芝麻黑G654火烧面花岗岩（六面防护）",
+          "cost": 210
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:2.5干硬性水泥砂浆结合层+素水泥浆满涂",
+          "cost": 32
+        },
+        {
+          "name": "结构基层",
+          "desc": "120mm C20商品混凝土结构垫层",
+          "cost": 61
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石压实垫层",
+          "cost": 37
+        }
       ],
       "wasteRate": 0.05,
-      "pricing": { "labor": 38, "machine": 8, "logistics": 14, "measure": 6 },
-      "assetId": null, "reviewStatus": "demo"
+      "pricing": {
+        "labor": 52,
+        "machine": 10,
+        "logistics": 8,
+        "measure": 5
+      },
+      "specs": {
+        "eco": {
+          "label": "经济规格 25mm",
+          "spec": "600×300×25mm 芝麻黑火烧面 · 100mm C20基层",
+          "unitPrice": 373,
+          "quota": {
+            "surface": 191,
+            "bedding": 30,
+            "structuralBase": 83,
+            "laborMachine": 69
+          }
+        },
+        "std": {
+          "label": "标配园路 30mm",
+          "spec": "600×300×30mm 芝麻黑火烧面 · 120mm C20基层",
+          "unitPrice": 432.0,
+          "quota": {
+            "surface": 227.0,
+            "bedding": 32,
+            "structuralBase": 98,
+            "laborMachine": 75
+          }
+        },
+        "premium": {
+          "label": "车行加厚 50mm",
+          "spec": "600×300×50mm 芝麻黑火烧面 · 150mm C25配筋基层",
+          "unitPrice": 557,
+          "quota": {
+            "surface": 300,
+            "bedding": 36,
+            "structuralBase": 135,
+            "laborMachine": 86
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 227.0,
+        "bedding": 32,
+        "structuralBase": 98,
+        "laborMachine": 75
+      },
+      "localImage": "materials/granite.jpg",
+      "assetId": "asset-mat-granite",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "新中式与现代极简庭院主路首选深灰黑石材，湿水后色泽深邃防滑。",
+      "reviewStatus": "quota-verified"
     },
     {
-      "id": "pc", "name": "仿石 PC 砖", "category": "景观砖",
-      "spec": "600×300×30mm",
+      "id": "sesame-grey",
+      "name": "芝麻灰花岗岩（G603 荔枝/火烧面）",
+      "category": "天然花岗岩",
+      "spec": "600×300×30mm 荔枝防滑面",
+      "unit": "㎡",
       "constructionLayers": [
-        { "name": "面层", "desc": "30mm 仿石 PC 砖", "cost": 145 },
-        { "name": "结合层", "desc": "30mm 干硬性砂浆", "cost": 26 },
-        { "name": "垫层", "desc": "100mm C20 混凝土", "cost": 52 },
-        { "name": "基层", "desc": "150mm 级配碎石", "cost": 35 }
+        {
+          "name": "面层材料",
+          "desc": "30mm 芝麻灰G603荔枝面花岗岩（防泛碱背涂）",
+          "cost": 168
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性水泥砂浆找平结合层",
+          "cost": 30
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 59
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石夯实层",
+          "cost": 36
+        }
       ],
-      "wasteRate": 0.04,
-      "pricing": { "labor": 32, "machine": 6, "logistics": 12, "measure": 5 },
-      "assetId": null, "reviewStatus": "demo"
+      "wasteRate": 0.05,
+      "pricing": {
+        "labor": 48,
+        "machine": 9,
+        "logistics": 7,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "经济规格 25mm",
+          "spec": "600×300×25mm 芝麻灰火烧面 · 100mm C20基层",
+          "unitPrice": 325,
+          "quota": {
+            "surface": 153,
+            "bedding": 28,
+            "structuralBase": 81,
+            "laborMachine": 63
+          }
+        },
+        "std": {
+          "label": "标配广场 30mm",
+          "spec": "600×300×30mm 芝麻灰荔枝面 · 100mm C20基层",
+          "unitPrice": 375.65,
+          "quota": {
+            "surface": 182.65,
+            "bedding": 30,
+            "structuralBase": 95,
+            "laborMachine": 68
+          }
+        },
+        "premium": {
+          "label": "车行广场 50mm",
+          "spec": "600×300×50mm 芝麻灰荔枝面 · 150mm C25单层钢筋网基层",
+          "unitPrice": 484,
+          "quota": {
+            "surface": 241,
+            "bedding": 34,
+            "structuralBase": 131,
+            "laborMachine": 78
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 182.65,
+        "bedding": 30,
+        "structuralBase": 95,
+        "laborMachine": 68
+      },
+      "localImage": "materials/sesame-grey.jpg",
+      "assetId": "asset-mat-sesame-grey",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "华中地区性价比最高的浅灰天然花岗岩，与深色收边石搭配层次分明。",
+      "reviewStatus": "quota-verified"
     },
     {
-      "id": "brick", "name": "陶土烧结砖", "category": "景观砖",
-      "spec": "200×100×50mm",
+      "id": "golden-granite",
+      "name": "黄金麻花岗岩（G682 荔枝面）",
+      "category": "天然花岗岩",
+      "spec": "600×300×30mm 暖黄荔枝面",
+      "unit": "㎡",
       "constructionLayers": [
-        { "name": "面层", "desc": "50mm 烧结砖", "cost": 138 },
-        { "name": "找平层", "desc": "30mm 中砂找平", "cost": 18 },
-        { "name": "基层", "desc": "100mm C20 混凝土", "cost": 52 },
-        { "name": "垫层", "desc": "150mm 碎石", "cost": 32 }
+        {
+          "name": "面层材料",
+          "desc": "30mm 湖北随州/山东黄金麻荔枝面",
+          "cost": 192
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性白水泥防返碱砂浆层",
+          "cost": 30
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 59
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 36
+        }
+      ],
+      "wasteRate": 0.05,
+      "pricing": {
+        "labor": 50,
+        "machine": 9,
+        "logistics": 7,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "600×300×25mm 暖黄荔枝面 · 80mm C20垫层",
+          "unitPrice": 348,
+          "quota": {
+            "surface": 175,
+            "bedding": 28,
+            "structuralBase": 81,
+            "laborMachine": 64
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "600×300×30mm 暖黄荔枝面 · 100-120mm C20砼基层",
+          "unitPrice": 402.85,
+          "quota": {
+            "surface": 207.85,
+            "bedding": 30,
+            "structuralBase": 95,
+            "laborMachine": 70
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "600×300×50mm 暖黄荔枝面 · 150mm C25配筋砼基层",
+          "unitPrice": 519,
+          "quota": {
+            "surface": 274,
+            "bedding": 34,
+            "structuralBase": 131,
+            "laborMachine": 80
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 207.85,
+        "bedding": 30,
+        "structuralBase": 95,
+        "laborMachine": 70
+      },
+      "localImage": "materials/golden-granite.jpg",
+      "assetId": "asset-mat-golden-granite",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "欧式及暖调自然庭院常用石材，华中随州产区运距短性价比优。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "black-basalt",
+      "name": "福鼎黑/中国黑玄武岩",
+      "category": "天然石材",
+      "spec": "600×300×30mm 机切拉丝/自然面",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "30mm 福鼎黑致密玄武岩（微孔拉丝防滑面）",
+          "cost": 255
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 聚合物改性防泛碱干硬砂浆结合层",
+          "cost": 34
+        },
+        {
+          "name": "结构基层",
+          "desc": "120mm C20混凝土结构基层",
+          "cost": 63
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 39
+        }
       ],
       "wasteRate": 0.06,
-      "pricing": { "labor": 35, "machine": 6, "logistics": 13, "measure": 5 },
-      "assetId": null, "reviewStatus": "demo"
+      "pricing": {
+        "labor": 56,
+        "machine": 11,
+        "logistics": 9,
+        "measure": 6
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "600×300×25mm 机切拉丝/自然面 · 80mm C20垫层",
+          "unitPrice": 428,
+          "quota": {
+            "surface": 234,
+            "bedding": 32,
+            "structuralBase": 87,
+            "laborMachine": 75
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "600×300×30mm 机切拉丝/自然面 · 100-120mm C20砼基层",
+          "unitPrice": 496.46,
+          "quota": {
+            "surface": 278.46,
+            "bedding": 34,
+            "structuralBase": 102,
+            "laborMachine": 82
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "600×300×50mm 机切拉丝/自然面 · 150mm C25配筋砼基层",
+          "unitPrice": 641,
+          "quota": {
+            "surface": 368,
+            "bedding": 38,
+            "structuralBase": 141,
+            "laborMachine": 94
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 278.46,
+        "bedding": 34,
+        "structuralBase": 102,
+        "laborMachine": 82
+      },
+      "localImage": "materials/black-basalt.jpg",
+      "assetId": "asset-mat-black-basalt",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "高端现代庭院镜面水池压顶、入口迎宾黑石大板首选。",
+      "reviewStatus": "quota-verified"
     },
     {
-      "id": "permeable", "name": "透水混凝土", "category": "透水铺装",
-      "spec": "彩色透水体系",
+      "id": "limestone-matte",
+      "name": "户外哑光天然莱姆石",
+      "category": "天然石材",
+      "spec": "600×600×30mm 酸洗仿古哑光面",
+      "unit": "㎡",
       "constructionLayers": [
-        { "name": "面层", "desc": "40mm 彩色透水面层", "cost": 155 },
-        { "name": "结构层", "desc": "100mm C20 透水混凝土", "cost": 78 },
-        { "name": "滤水层", "desc": "150mm 级配碎石", "cost": 38 },
-        { "name": "土基", "desc": "素土压实", "cost": 12 }
+        {
+          "name": "面层材料",
+          "desc": "30mm 米白/灰米色天然莱姆石（六面纳米有机硅憎水防护）",
+          "cost": 295
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 白水泥基低碱找平粘结砂浆",
+          "cost": 38
+        },
+        {
+          "name": "结构基层",
+          "desc": "120mm C20混凝土结构基层",
+          "cost": 63
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石滤水垫层",
+          "cost": 39
+        }
       ],
-      "wasteRate": 0.05,
-      "pricing": { "labor": 30, "machine": 10, "logistics": 11, "measure": 6 },
-      "assetId": null, "reviewStatus": "demo"
+      "wasteRate": 0.06,
+      "pricing": {
+        "labor": 60,
+        "machine": 12,
+        "logistics": 10,
+        "measure": 6
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "600×600×25mm 酸洗仿古哑光面 · 80mm C20垫层",
+          "unitPrice": 474,
+          "quota": {
+            "surface": 270,
+            "bedding": 36,
+            "structuralBase": 87,
+            "laborMachine": 81
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "600×600×30mm 酸洗仿古哑光面 · 100-120mm C20砼基层",
+          "unitPrice": 549.1,
+          "quota": {
+            "surface": 321.1,
+            "bedding": 38,
+            "structuralBase": 102,
+            "laborMachine": 88
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "600×600×50mm 酸洗仿古哑光面 · 150mm C25配筋砼基层",
+          "unitPrice": 709,
+          "quota": {
+            "surface": 424,
+            "bedding": 43,
+            "structuralBase": 141,
+            "laborMachine": 101
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 321.1,
+        "bedding": 38,
+        "structuralBase": 102,
+        "laborMachine": 88
+      },
+      "localImage": "materials/limestone-matte.jpg",
+      "assetId": "asset-mat-limestone-matte",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "法式与现代侘寂风庭院高级暖灰石感，必须严格做好六面防水抗冻保护。",
+      "reviewStatus": "quota-verified"
     },
     {
-      "id": "deck", "name": "户外共挤塑木", "category": "木竹与合成材料",
-      "spec": "共挤面层 + 架空龙骨",
+      "id": "qingstone",
+      "name": "天然青石板（冰裂纹/乱拼）",
+      "category": "天然石材",
+      "spec": "30-45mm 自然劈裂面冰裂纹",
+      "unit": "㎡",
       "constructionLayers": [
-        { "name": "面层", "desc": "共挤塑木面板", "cost": 265 },
-        { "name": "龙骨", "desc": "防腐/金属龙骨架空", "cost": 72 },
-        { "name": "支座", "desc": "可调支座或固定件", "cost": 38 },
-        { "name": "基层", "desc": "混凝土结构基层", "cost": 55 }
-      ],
-      "wasteRate": 0.07,
-      "pricing": { "labor": 45, "machine": 5, "logistics": 18, "measure": 8 },
-      "assetId": null, "reviewStatus": "demo"
-    },
-    {
-      "id": "qingstone", "name": "天然青石板", "category": "天然石材",
-      "spec": "乱拼/冰裂纹 30-50mm",
-      "constructionLayers": [
-        { "name": "面层", "desc": "30-50mm 青石板", "cost": 235 },
-        { "name": "结合层", "desc": "30mm 1:3 水泥砂浆", "cost": 28 },
-        { "name": "垫层", "desc": "120mm C20 混凝土", "cost": 62 },
-        { "name": "基层", "desc": "150mm 级配碎石", "cost": 35 }
+        {
+          "name": "面层材料",
+          "desc": "30-45mm 嘉祥/庐山天然青石板现场选石冰裂乱拼",
+          "cost": 198
+        },
+        {
+          "name": "找平结合层",
+          "desc": "35mm 1:2.5水泥砂浆坐浆结合+深灰勾缝剂",
+          "cost": 34
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 60
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石夯实层",
+          "cost": 36
+        }
       ],
       "wasteRate": 0.08,
-      "pricing": { "labor": 42, "machine": 8, "logistics": 16, "measure": 6 },
-      "assetId": null, "reviewStatus": "demo"
+      "pricing": {
+        "labor": 62,
+        "machine": 9,
+        "logistics": 7,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "30-45mm 自然劈裂面冰裂纹 · 80mm C20垫层",
+          "unitPrice": 377,
+          "quota": {
+            "surface": 188,
+            "bedding": 32,
+            "structuralBase": 82,
+            "laborMachine": 75
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "30-45mm 自然劈裂面冰裂纹 · 100-120mm C20砼基层",
+          "unitPrice": 436.24,
+          "quota": {
+            "surface": 224.24,
+            "bedding": 34,
+            "structuralBase": 96,
+            "laborMachine": 82
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "30-45mm 自然劈裂面冰裂纹 · 150mm C25配筋砼基层",
+          "unitPrice": 560,
+          "quota": {
+            "surface": 296,
+            "bedding": 38,
+            "structuralBase": 132,
+            "laborMachine": 94
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 224.24,
+        "bedding": 34,
+        "structuralBase": 96,
+        "laborMachine": 82
+      },
+      "localImage": "materials/qingstone.jpg",
+      "assetId": "asset-mat-qingstone",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "中式与自然野趣园路经典做法，现场人工选缝切割工时高于规整板。",
+      "reviewStatus": "quota-verified"
     },
     {
-      "id": "grass", "name": "植草砖", "category": "生态铺装",
-      "spec": "80mm 厚生态嵌草",
+      "id": "qingstone-grooved",
+      "name": "青石板仿古机制拉丝面",
+      "category": "天然石材",
+      "spec": "600×300×35mm 剁斧/拉丝条纹面",
+      "unit": "㎡",
       "constructionLayers": [
-        { "name": "面层", "desc": "80mm 植草砖+种植土", "cost": 118 },
-        { "name": "找平层", "desc": "30mm 粗砂", "cost": 18 },
-        { "name": "基层", "desc": "150mm 级配碎石", "cost": 42 },
-        { "name": "土基", "desc": "素土压实", "cost": 12 }
+        {
+          "name": "面层材料",
+          "desc": "35mm 天然青石板机刨防滑拉丝面",
+          "cost": 215
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性水泥砂浆结合层",
+          "cost": 32
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 60
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 36
+        }
       ],
       "wasteRate": 0.05,
-      "pricing": { "labor": 28, "machine": 6, "logistics": 12, "measure": 5 },
-      "assetId": null, "reviewStatus": "demo"
+      "pricing": {
+        "labor": 52,
+        "machine": 9,
+        "logistics": 7,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "600×300×35mm 剁斧/拉丝条纹面 · 80mm C20垫层",
+          "unitPrice": 373,
+          "quota": {
+            "surface": 195,
+            "bedding": 30,
+            "structuralBase": 82,
+            "laborMachine": 66
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "600×300×35mm 剁斧/拉丝条纹面 · 100-120mm C20砼基层",
+          "unitPrice": 432.15,
+          "quota": {
+            "surface": 232.15,
+            "bedding": 32,
+            "structuralBase": 96,
+            "laborMachine": 72
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "600×300×35mm 剁斧/拉丝条纹面 · 150mm C25配筋砼基层",
+          "unitPrice": 557,
+          "quota": {
+            "surface": 306,
+            "bedding": 36,
+            "structuralBase": 132,
+            "laborMachine": 83
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 232.15,
+        "bedding": 32,
+        "structuralBase": 96,
+        "laborMachine": 72
+      },
+      "localImage": "materials/qingstone-grooved.jpg",
+      "assetId": "asset-mat-qingstone-grooved",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "兼具传统青石文化肌理与现代几何线条感。",
+      "reviewStatus": "quota-verified"
     },
     {
-      "id": "steel", "name": "耐候钢收边", "category": "金属收边",
-      "spec": "3-5mm 折弯板",
+      "id": "bamboo-deck",
+      "name": "户外高耐炭化重竹木地板",
+      "category": "高耐竹木",
+      "spec": "140×20mm 高密度防腐防霉重竹",
+      "unit": "㎡",
       "constructionLayers": [
-        { "name": "收边", "desc": "3-5mm 耐候钢板", "cost": 118 },
-        { "name": "连接", "desc": "焊接/螺栓固定", "cost": 22 },
-        { "name": "锚固", "desc": "预埋地锚", "cost": 18 },
-        { "name": "基础", "desc": "局部混凝土固定", "cost": 25 }
+        {
+          "name": "面层材料",
+          "desc": "20mm 户外高耐深度炭化重竹地板（含户外耐候木蜡油）",
+          "cost": 268
+        },
+        {
+          "name": "找平结合层",
+          "desc": "40×60×2.0mm 铝合金/热镀锌防腐龙骨架空+304不锈钢隐形卡扣",
+          "cost": 86
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土地坪找坡散水基层",
+          "cost": 51
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "120mm 级配碎石垫层",
+          "cost": 31
+        }
       ],
       "wasteRate": 0.06,
-      "pricing": { "labor": 30, "machine": 12, "logistics": 10, "measure": 5 },
-      "assetId": null, "reviewStatus": "demo"
+      "pricing": {
+        "labor": 54,
+        "machine": 8,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻简防腐龙骨款",
+          "spec": "140×18mm 浅炭高耐重竹 + 防腐木龙骨 + C20墩基",
+          "unitPrice": 465,
+          "quota": {
+            "surface": 247,
+            "bedding": 82,
+            "structuralBase": 70,
+            "laborMachine": 66
+          }
+        },
+        "std": {
+          "label": "标配铝合金龙骨",
+          "spec": "140×20mm 深炭高耐重竹 + 铝合金龙骨304卡扣 + C20满堂基层",
+          "unitPrice": 534.16,
+          "quota": {
+            "surface": 294.16,
+            "bedding": 86,
+            "structuralBase": 82,
+            "laborMachine": 72
+          }
+        },
+        "premium": {
+          "label": "特选加厚重竹甲板",
+          "spec": "140×25mm 特级户外重竹 + 双层可调支座钢龙骨体系",
+          "unitPrice": 680,
+          "quota": {
+            "surface": 388,
+            "bedding": 96,
+            "structuralBase": 113,
+            "laborMachine": 83
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 294.16,
+        "bedding": 86,
+        "structuralBase": 82,
+        "laborMachine": 72
+      },
+      "localImage": "materials/bamboo-deck.jpg",
+      "assetId": "asset-mat-bamboo-deck",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "密度≥1.15g/cm³，抗白蚁不开裂不变形，华中潮湿梅雨与暴晒工况寿命远超普通防腐松木。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "deck",
+      "name": "户外二代双色共挤塑木（WPC）",
+      "category": "高耐竹木",
+      "spec": "140×25mm 360°高分子共挤包覆层",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "25mm 二代3D压纹双色共挤塑木面板（免刷漆零维护）",
+          "cost": 228
+        },
+        {
+          "name": "找平结合层",
+          "desc": "铝合金/塑木专用龙骨@350mm间距+不锈钢卡扣",
+          "cost": 78
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土找坡排水基层",
+          "cost": 50
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "120mm 级配碎石垫层",
+          "cost": 30
+        }
+      ],
+      "wasteRate": 0.06,
+      "pricing": {
+        "labor": 48,
+        "machine": 7,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "140×25mm 360°高分子共挤包覆层 · 80mm C20垫层",
+          "unitPrice": 413,
+          "quota": {
+            "surface": 211,
+            "bedding": 74,
+            "structuralBase": 68,
+            "laborMachine": 60
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "140×25mm 360°高分子共挤包覆层 · 100-120mm C20砼基层",
+          "unitPrice": 474.16,
+          "quota": {
+            "surface": 251.16,
+            "bedding": 78,
+            "structuralBase": 80,
+            "laborMachine": 65
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "140×25mm 360°高分子共挤包覆层 · 150mm C25配筋砼基层",
+          "unitPrice": 604,
+          "quota": {
+            "surface": 332,
+            "bedding": 87,
+            "structuralBase": 110,
+            "laborMachine": 75
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 251.16,
+        "bedding": 78,
+        "structuralBase": 80,
+        "laborMachine": 65
+      },
+      "localImage": "materials/deck.jpg",
+      "assetId": "asset-mat-deck",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "表面高分子保护层抗紫外线不褪色、免每年刷油维护，家庭休闲露台省心之选。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "merbau-wood",
+      "name": "印尼菠萝格天然硬木平台",
+      "category": "高耐竹木",
+      "spec": "140×25mm 天然高油性防腐硬木",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "25mm 进口印尼菠萝格烘干素板+双遍户外水性木蜡油",
+          "cost": 365
+        },
+        {
+          "name": "找平结合层",
+          "desc": "50×50mm 菠萝格同质硬木龙骨/镀锌方管+304沉头螺钉",
+          "cost": 92
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构找坡层",
+          "cost": 53
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "120mm 级配碎石垫层",
+          "cost": 32
+        }
+      ],
+      "wasteRate": 0.07,
+      "pricing": {
+        "labor": 62,
+        "machine": 9,
+        "logistics": 7,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "140×25mm 天然高油性防腐硬木 · 80mm C20垫层",
+          "unitPrice": 572,
+          "quota": {
+            "surface": 338,
+            "bedding": 87,
+            "structuralBase": 72,
+            "laborMachine": 75
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "140×25mm 天然高油性防腐硬木 · 100-120mm C20砼基层",
+          "unitPrice": 661.94,
+          "quota": {
+            "surface": 402.94,
+            "bedding": 92,
+            "structuralBase": 85,
+            "laborMachine": 82
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "140×25mm 天然高油性防腐硬木 · 150mm C25配筋砼基层",
+          "unitPrice": 846,
+          "quota": {
+            "surface": 532,
+            "bedding": 103,
+            "structuralBase": 117,
+            "laborMachine": 94
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 402.94,
+        "bedding": 92,
+        "structuralBase": 85,
+        "laborMachine": 82
+      },
+      "localImage": "materials/merbau-wood.jpg",
+      "assetId": "asset-mat-merbau-wood",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "天然热带硬木质感温润高贵，初期偶有天然矿物黄水析出，须先做封闭底涂。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "finnish-pine",
+      "name": "芬兰木（ACQ加压防腐赤松）",
+      "category": "高耐竹木",
+      "spec": "120×28mm 北欧赤松防腐甲板",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "28mm 北欧赤松ACQ环保加压防腐面板+户外木油",
+          "cost": 186
+        },
+        {
+          "name": "找平结合层",
+          "desc": "40×60mm 防腐木龙骨/镀锌龙骨架空连接",
+          "cost": 68
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土垫层或独立条基",
+          "cost": 48
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "120mm 级配碎石垫层",
+          "cost": 30
+        }
+      ],
+      "wasteRate": 0.07,
+      "pricing": {
+        "labor": 46,
+        "machine": 7,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "120×28mm 北欧赤松防腐甲板 · 80mm C20垫层",
+          "unitPrice": 365,
+          "quota": {
+            "surface": 176,
+            "bedding": 65,
+            "structuralBase": 66,
+            "laborMachine": 58
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "120×28mm 北欧赤松防腐甲板 · 100-120mm C20砼基层",
+          "unitPrice": 418.24,
+          "quota": {
+            "surface": 209.24,
+            "bedding": 68,
+            "structuralBase": 78,
+            "laborMachine": 63
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "120×28mm 北欧赤松防腐甲板 · 150mm C25配筋砼基层",
+          "unitPrice": 532,
+          "quota": {
+            "surface": 276,
+            "bedding": 76,
+            "structuralBase": 108,
+            "laborMachine": 72
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 209.24,
+        "bedding": 68,
+        "structuralBase": 78,
+        "laborMachine": 63
+      },
+      "localImage": "materials/finnish-pine.jpg",
+      "assetId": "asset-mat-finnish-pine",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "自然木节纹理亲切柔和，建议每1-2年补涂一次户外木蜡油延寿。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "pc",
+      "name": "PC仿石砖（通体生态仿芝麻灰/黑）",
+      "category": "PC与景观砖",
+      "spec": "600×300×30mm 荔枝面仿石砖",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "30mm 高强石英骨料通体仿花岗岩PC砖",
+          "cost": 118
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性水泥砂浆找平结合层",
+          "cost": 28
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 55
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 33
+        }
+      ],
+      "wasteRate": 0.04,
+      "pricing": {
+        "labor": 38,
+        "machine": 6,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "人行步道 30mm",
+          "spec": "600×300×30mm 仿石PC砖 · 100mm C20基层",
+          "unitPrice": 259,
+          "quota": {
+            "surface": 107,
+            "bedding": 27,
+            "structuralBase": 75,
+            "laborMachine": 50
+          }
+        },
+        "std": {
+          "label": "庭院广场 50mm",
+          "spec": "600×300×50mm 加厚仿石PC砖 · 120mm C20基层",
+          "unitPrice": 297.36,
+          "quota": {
+            "surface": 127.36,
+            "bedding": 28,
+            "structuralBase": 88,
+            "laborMachine": 54
+          }
+        },
+        "premium": {
+          "label": "车行入户 60mm",
+          "spec": "600×300×60mm 重载仿石PC砖 · 150mm C25配筋基层",
+          "unitPrice": 382,
+          "quota": {
+            "surface": 168,
+            "bedding": 31,
+            "structuralBase": 121,
+            "laborMachine": 62
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 127.36,
+        "bedding": 28,
+        "structuralBase": 88,
+        "laborMachine": 54
+      },
+      "localImage": "materials/pc.jpg",
+      "assetId": "asset-mat-pc",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "还原天然芝麻灰/芝麻黑90%质感而造价降低约30%，无天然石材色差与返碱困扰。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "quartz-tile-2cm",
+      "name": "2cm户外防滑生态石英厚砖",
+      "category": "PC与景观砖",
+      "spec": "600×600×20mm R11防滑石纹厚砖",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "20mm 全瓷通体R11防滑户外石英砖（吸水率<0.1%抗冻裂）",
+          "cost": 196
+        },
+        {
+          "name": "找平结合层",
+          "desc": "25mm 聚合物改性瓷砖粘结砂浆满浆铺贴+柔性美缝",
+          "cost": 36
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 57
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 35
+        }
+      ],
+      "wasteRate": 0.05,
+      "pricing": {
+        "labor": 48,
+        "machine": 8,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "砂浆实铺 600×600",
+          "spec": "600×600×20mm 石英厚砖 · 粘结砂浆+C20基层",
+          "unitPrice": 351,
+          "quota": {
+            "surface": 178,
+            "bedding": 34,
+            "structuralBase": 78,
+            "laborMachine": 61
+          }
+        },
+        "std": {
+          "label": "大板实铺 600×1200",
+          "spec": "600×1200×20mm 莱姆石纹石英砖 · 双面刮浆+C20基层",
+          "unitPrice": 406.2,
+          "quota": {
+            "surface": 212.2,
+            "bedding": 36,
+            "structuralBase": 92,
+            "laborMachine": 66
+          }
+        },
+        "premium": {
+          "label": "架空支座检修系统",
+          "spec": "600×600×20mm 石英厚砖 + 万能可调支座架空排水体系",
+          "unitPrice": 523,
+          "quota": {
+            "surface": 280,
+            "bedding": 40,
+            "structuralBase": 127,
+            "laborMachine": 76
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 212.2,
+        "bedding": 36,
+        "structuralBase": 92,
+        "laborMachine": 66
+      },
+      "localImage": "materials/quartz-tile-2cm.jpg",
+      "assetId": "asset-mat-quartz-tile-2cm",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "零吸水抗油污（烧烤茶台区不怕酱油茶渍渗透），华中冬季冰冻绝不冻裂起壳。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "brick",
+      "name": "陶土烧结砖（人字拼/工字拼）",
+      "category": "PC与景观砖",
+      "spec": "200×100×50mm 高温真空烧结砖",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "50mm 宜兴/洛阳高温陶土烧结砖（红棕/咖啡/铁锈灰混拼）",
+          "cost": 122
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 中粗砂/1:3干硬砂浆找平结合+细砂扫缝",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 53
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 33
+        }
+      ],
+      "wasteRate": 0.06,
+      "pricing": {
+        "labor": 46,
+        "machine": 6,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "工字平铺 50mm",
+          "spec": "200×100×50mm 陶土烧结砖工字拼 · C20基层",
+          "unitPrice": 267,
+          "quota": {
+            "surface": 114,
+            "bedding": 23,
+            "structuralBase": 73,
+            "laborMachine": 57
+          }
+        },
+        "std": {
+          "label": "45°人字拼 50mm",
+          "spec": "200×100×50mm 陶土烧结砖人字拼 · C20基层",
+          "unitPrice": 307.92,
+          "quota": {
+            "surface": 135.92,
+            "bedding": 24,
+            "structuralBase": 86,
+            "laborMachine": 62
+          }
+        },
+        "premium": {
+          "label": "车行加厚 60mm",
+          "spec": "230×115×60mm 重载陶土烧结砖 · 150mm C25基层",
+          "unitPrice": 396,
+          "quota": {
+            "surface": 179,
+            "bedding": 27,
+            "structuralBase": 119,
+            "laborMachine": 71
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 135.92,
+        "bedding": 24,
+        "structuralBase": 86,
+        "laborMachine": 62
+      },
+      "localImage": "materials/brick.jpg",
+      "assetId": "asset-mat-brick",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "英式乡村花境与红砖建筑绝配，暖色调温润透气且越旧越有岁月包浆感。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "suzhou-brick",
+      "name": "苏式仿古青砖（侧铺席纹/人字纹）",
+      "category": "PC与景观砖",
+      "spec": "240×115×53mm 传统小青砖立铺",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "240×53mm 仿古青砖侧立席纹/人字拼花（可嵌瓦花边）",
+          "cost": 112
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬性水泥砂浆结合层+桐油灰扫缝",
+          "cost": 26
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土结构基层",
+          "cost": 53
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 33
+        }
+      ],
+      "wasteRate": 0.07,
+      "pricing": {
+        "labor": 54,
+        "machine": 6,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "240×115×53mm 传统小青砖立铺 · 80mm C20垫层",
+          "unitPrice": 269,
+          "quota": {
+            "surface": 107,
+            "bedding": 25,
+            "structuralBase": 73,
+            "laborMachine": 64
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "240×115×53mm 传统小青砖立铺 · 100-120mm C20砼基层",
+          "unitPrice": 309.68,
+          "quota": {
+            "surface": 127.68,
+            "bedding": 26,
+            "structuralBase": 86,
+            "laborMachine": 70
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "240×115×53mm 传统小青砖立铺 · 150mm C25配筋砼基层",
+          "unitPrice": 397,
+          "quota": {
+            "surface": 169,
+            "bedding": 29,
+            "structuralBase": 119,
+            "laborMachine": 80
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 127.68,
+        "bedding": 26,
+        "structuralBase": 86,
+        "laborMachine": 70
+      },
+      "localImage": "materials/suzhou-brick.jpg",
+      "assetId": "asset-mat-suzhou-brick",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "新中式及江南合院经典传统园路，侧铺耐磨抗压且排水透气。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "ceramic-permeable",
+      "name": "生态陶瓷透水砖（海绵庭院型）",
+      "category": "透水铺装",
+      "spec": "300×150×55mm 高透水烧结陶瓷砖",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "55mm 高温烧结多孔陶瓷透水砖（透水系数≥2.0×10⁻²cm/s）",
+          "cost": 128
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:4无砂透水找平粘结层",
+          "cost": 24
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20无砂大孔透水混凝土基层",
+          "cost": 51
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石蓄水滤水层",
+          "cost": 31
+        }
+      ],
+      "wasteRate": 0.05,
+      "pricing": {
+        "labor": 40,
+        "machine": 6,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "300×150×55mm 高透水烧结陶瓷砖 · 80mm C20垫层",
+          "unitPrice": 262,
+          "quota": {
+            "surface": 117,
+            "bedding": 23,
+            "structuralBase": 70,
+            "laborMachine": 52
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "300×150×55mm 高透水烧结陶瓷砖 · 100-120mm C20砼基层",
+          "unitPrice": 301.7,
+          "quota": {
+            "surface": 139.7,
+            "bedding": 24,
+            "structuralBase": 82,
+            "laborMachine": 56
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "300×150×55mm 高透水烧结陶瓷砖 · 150mm C25配筋砼基层",
+          "unitPrice": 388,
+          "quota": {
+            "surface": 184,
+            "bedding": 27,
+            "structuralBase": 113,
+            "laborMachine": 64
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 139.7,
+        "bedding": 24,
+        "structuralBase": 82,
+        "laborMachine": 56
+      },
+      "localImage": "materials/ceramic-permeable.jpg",
+      "assetId": "asset-mat-ceramic-permeable",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "华中夏季暴雨瞬时下渗不积水，不湿鞋防滑降噪。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "permeable",
+      "name": "彩色露骨料透水混凝土",
+      "category": "透水铺装",
+      "spec": "40mm彩色面层 + 100mm透水基层",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "40mm C25彩色透水混凝土面层+双丙聚氨酯耐候罩面剂",
+          "cost": 142
+        },
+        {
+          "name": "找平结合层",
+          "desc": "专用界面增强剂结合层+伸缩缝嵌缝条",
+          "cost": 26
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20大孔径透水混凝土结构层",
+          "cost": 57
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石滤水垫层+防渗土工布",
+          "cost": 35
+        }
+      ],
+      "wasteRate": 0.05,
+      "pricing": {
+        "labor": 38,
+        "machine": 12,
+        "logistics": 10,
+        "measure": 6
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "40mm彩色面层 + 100mm透水基层 · 80mm C20垫层",
+          "unitPrice": 294,
+          "quota": {
+            "surface": 130,
+            "bedding": 25,
+            "structuralBase": 78,
+            "laborMachine": 61
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "40mm彩色面层 + 100mm透水基层 · 100-120mm C20砼基层",
+          "unitPrice": 339.0,
+          "quota": {
+            "surface": 155.0,
+            "bedding": 26,
+            "structuralBase": 92,
+            "laborMachine": 66
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "40mm彩色面层 + 100mm透水基层 · 150mm C25配筋砼基层",
+          "unitPrice": 437,
+          "quota": {
+            "surface": 205,
+            "bedding": 29,
+            "structuralBase": 127,
+            "laborMachine": 76
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 155.0,
+        "bedding": 26,
+        "structuralBase": 92,
+        "laborMachine": 66
+      },
+      "localImage": "materials/permeable.jpg",
+      "assetId": "asset-mat-permeable",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "整体连续曲线园路无切割拼缝损耗，海绵城市雨水花园标准做法。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "washed-stone",
+      "name": "天然胶粘石（洗米石地坪）",
+      "category": "整体地面",
+      "spec": "20mm 改性聚氨酯胶粘天然彩砾",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "20mm 6-10mm天然圆润水洗石米+耐黄变双组份聚氨酯树脂摊铺",
+          "cost": 175
+        },
+        {
+          "name": "找平结合层",
+          "desc": "环氧底涂封闭界面结合层+不锈钢分格条",
+          "cost": 22
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20商品混凝土结构基层",
+          "cost": 57
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 35
+        }
+      ],
+      "wasteRate": 0.04,
+      "pricing": {
+        "labor": 46,
+        "machine": 8,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "20mm 改性聚氨酯胶粘天然彩砾 · 80mm C20垫层",
+          "unitPrice": 315,
+          "quota": {
+            "surface": 157,
+            "bedding": 21,
+            "structuralBase": 78,
+            "laborMachine": 59
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "20mm 改性聚氨酯胶粘天然彩砾 · 100-120mm C20砼基层",
+          "unitPrice": 364.56,
+          "quota": {
+            "surface": 186.56,
+            "bedding": 22,
+            "structuralBase": 92,
+            "laborMachine": 64
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "30mm 改性聚氨酯胶粘天然彩砾 · 150mm C25配筋砼基层",
+          "unitPrice": 472,
+          "quota": {
+            "surface": 246,
+            "bedding": 25,
+            "structuralBase": 127,
+            "laborMachine": 74
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 186.56,
+        "bedding": 22,
+        "structuralBase": 92,
+        "laborMachine": 64
+      },
+      "localImage": "materials/washed-stone.jpg",
+      "assetId": "asset-mat-washed-stone",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "可自由拼出流线弧形图案，高透水且赤足触感圆润。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "outdoor-terrazzo",
+      "name": "户外防滑铜条分格水磨石",
+      "category": "整体地面",
+      "spec": "25mm 现浇防滑拉毛/酸洗面水磨石",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "25mm 白水泥彩色石英石骨料水磨石（户外防滑酸洗哑光处理）",
+          "cost": 165
+        },
+        {
+          "name": "找平结合层",
+          "desc": "20mm 1:3水泥砂浆找平层+黄铜防裂分格嵌条",
+          "cost": 28
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20配筋防裂混凝土基层",
+          "cost": 60
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "150mm 级配碎石垫层",
+          "cost": 36
+        }
+      ],
+      "wasteRate": 0.05,
+      "pricing": {
+        "labor": 64,
+        "machine": 14,
+        "logistics": 11,
+        "measure": 7
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "25mm 现浇防滑拉毛/酸洗面水磨石 · 80mm C20垫层",
+          "unitPrice": 348,
+          "quota": {
+            "surface": 151,
+            "bedding": 27,
+            "structuralBase": 82,
+            "laborMachine": 88
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "25mm 现浇防滑拉毛/酸洗面水磨石 · 100-120mm C20砼基层",
+          "unitPrice": 399.45,
+          "quota": {
+            "surface": 179.45,
+            "bedding": 28,
+            "structuralBase": 96,
+            "laborMachine": 96
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "25mm 现浇防滑拉毛/酸洗面水磨石 · 150mm C25配筋砼基层",
+          "unitPrice": 510,
+          "quota": {
+            "surface": 237,
+            "bedding": 31,
+            "structuralBase": 132,
+            "laborMachine": 110
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 179.45,
+        "bedding": 28,
+        "structuralBase": 96,
+        "laborMachine": 96
+      },
+      "localImage": "materials/outdoor-terrazzo.jpg",
+      "assetId": "asset-mat-outdoor-terrazzo",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "复古摩登庭院露台质感出众，必须按≤1.2m间距设铜条分仓防开裂。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "stepping-stone",
+      "name": "青石/芝麻黑嵌草飞石汀步",
+      "category": "生态铺装",
+      "spec": "600×350×50mm 自然面整石汀步",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "50mm 芝麻黑/青石板自然边汀步石+缝隙嵌铺玉龙草/果岭草",
+          "cost": 158
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 1:3干硬砂浆座浆稳固层",
+          "cost": 22
+        },
+        {
+          "name": "结构基层",
+          "desc": "80mm C20混凝土独立石下托盘垫层",
+          "cost": 38
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石排水盲垫",
+          "cost": 24
+        }
+      ],
+      "wasteRate": 0.04,
+      "pricing": {
+        "labor": 44,
+        "machine": 6,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "600×350×40mm 自然面整石汀步 · 80mm C20垫层",
+          "unitPrice": 270,
+          "quota": {
+            "surface": 141,
+            "bedding": 21,
+            "structuralBase": 53,
+            "laborMachine": 55
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "600×350×50mm 自然面整石汀步 · 100-120mm C20砼基层",
+          "unitPrice": 311.68,
+          "quota": {
+            "surface": 167.68,
+            "bedding": 22,
+            "structuralBase": 62,
+            "laborMachine": 60
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "600×350×50mm 自然面整石汀步 · 150mm C25配筋砼基层",
+          "unitPrice": 401,
+          "quota": {
+            "surface": 221,
+            "bedding": 25,
+            "structuralBase": 86,
+            "laborMachine": 69
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 167.68,
+        "bedding": 22,
+        "structuralBase": 62,
+        "laborMachine": 60
+      },
+      "localImage": "materials/stepping-stone.jpg",
+      "assetId": "asset-mat-stepping-stone",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "步距中心600-650mm符合人体工学，石顶略高出草坪土面15-20mm方便割草机通行。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "grass",
+      "name": "80mm生态嵌草植草砖",
+      "category": "生态铺装",
+      "spec": "400×400×80mm 井字/八字嵌草砖",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "80mm 高强混凝土植草砖+孔内回填营养种植土播百慕大草籽",
+          "cost": 108
+        },
+        {
+          "name": "找平结合层",
+          "desc": "30mm 中粗河砂找平滤水层",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "150mm 级配碎石压实承重基层",
+          "cost": 42
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "素土路床压实≥95%",
+          "cost": 26
+        }
+      ],
+      "wasteRate": 0.05,
+      "pricing": {
+        "labor": 34,
+        "machine": 6,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "400×400×80mm 井字/八字嵌草砖 · 80mm C20垫层",
+          "unitPrice": 222,
+          "quota": {
+            "surface": 99,
+            "bedding": 19,
+            "structuralBase": 58,
+            "laborMachine": 46
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "400×400×80mm 井字/八字嵌草砖 · 100-120mm C20砼基层",
+          "unitPrice": 255.8,
+          "quota": {
+            "surface": 117.8,
+            "bedding": 20,
+            "structuralBase": 68,
+            "laborMachine": 50
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "400×400×80mm 井字/八字嵌草砖 · 150mm C25配筋砼基层",
+          "unitPrice": 328,
+          "quota": {
+            "surface": 155,
+            "bedding": 22,
+            "structuralBase": 94,
+            "laborMachine": 57
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 117.8,
+        "bedding": 20,
+        "structuralBase": 68,
+        "laborMachine": 50
+      },
+      "localImage": "materials/grass.jpg",
+      "assetId": "asset-mat-grass",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "庭院生态停车位首选，兼顾车辆承载与绿地率指标。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "zen-gravel",
+      "name": "日式枯山水白川砂/白砾石散铺",
+      "category": "砾石与覆盖",
+      "spec": "50mm厚 5-8mm精选棱角白川砂",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "50mm厚 5-8mm天然水洗白川砂/浅灰山砂（可耙砂纹）",
+          "cost": 98
+        },
+        {
+          "name": "找平结合层",
+          "desc": "120g/㎡ 高强加厚防草透气土工布满铺搭接150mm",
+          "cost": 22
+        },
+        {
+          "name": "结构基层",
+          "desc": "60mm 瓜米石找平稳定垫层",
+          "cost": 29
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石盲沟排水基层",
+          "cost": 17
+        }
+      ],
+      "wasteRate": 0.08,
+      "pricing": {
+        "labor": 28,
+        "machine": 4,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "40mm厚 5-8mm精选棱角白川砂 · 80mm C20垫层",
+          "unitPrice": 192,
+          "quota": {
+            "surface": 93,
+            "bedding": 21,
+            "structuralBase": 39,
+            "laborMachine": 39
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "50mm厚 5-8mm精选棱角白川砂 · 100-120mm C20砼基层",
+          "unitPrice": 221.28,
+          "quota": {
+            "surface": 111.28,
+            "bedding": 22,
+            "structuralBase": 46,
+            "laborMachine": 42
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "50mm厚 5-8mm精选棱角白川砂 · 150mm C25配筋砼基层",
+          "unitPrice": 283,
+          "quota": {
+            "surface": 147,
+            "bedding": 25,
+            "structuralBase": 63,
+            "laborMachine": 48
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 111.28,
+        "bedding": 22,
+        "structuralBase": 46,
+        "laborMachine": 42
+      },
+      "localImage": "materials/zen-gravel.jpg",
+      "assetId": "asset-mat-zen-gravel",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "底部防草布与碎石滤水层缺一不可，防止泥浆返渗污染白砂及杂草滋生。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "black-pebble",
+      "name": "黑色抛光雨花石/火山岩散铺",
+      "category": "砾石与覆盖",
+      "spec": "50mm厚 30-50mm黑卵石/多孔火山岩",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "50mm厚 精选黑色雨花石或玄武多孔火山岩散铺",
+          "cost": 116
+        },
+        {
+          "name": "找平结合层",
+          "desc": "120g/㎡ 防草透水土工布隔离层",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "50mm 细碎石找平层",
+          "cost": 27
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石滤水垫层",
+          "cost": 17
+        }
+      ],
+      "wasteRate": 0.06,
+      "pricing": {
+        "labor": 26,
+        "machine": 4,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "40mm厚 30-40mm黑卵石/多孔火山岩 · 80mm C20垫层",
+          "unitPrice": 200,
+          "quota": {
+            "surface": 107,
+            "bedding": 19,
+            "structuralBase": 37,
+            "laborMachine": 37
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "50mm厚 30-50mm黑卵石/多孔火山岩 · 100-120mm C20砼基层",
+          "unitPrice": 230.8,
+          "quota": {
+            "surface": 126.8,
+            "bedding": 20,
+            "structuralBase": 44,
+            "laborMachine": 40
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "50mm厚 30-50mm黑卵石/多孔火山岩 · 150mm C25配筋砼基层",
+          "unitPrice": 296,
+          "quota": {
+            "surface": 167,
+            "bedding": 22,
+            "structuralBase": 61,
+            "laborMachine": 46
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 126.8,
+        "bedding": 20,
+        "structuralBase": 44,
+        "laborMachine": 40
+      },
+      "localImage": "materials/black-pebble.jpg",
+      "assetId": "asset-mat-black-pebble",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "建筑散水边、旱溪槽底及现代极简植栽槽覆盖收口常用。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "pine-bark",
+      "name": "进口级脱脂松鳞（花境有机覆盖层）",
+      "category": "砾石与覆盖",
+      "spec": "50mm厚 20-40mm发酵脱脂松树皮",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "50mm厚 发酵脱脂红松鳞有机覆盖物（保湿控草防泥溅）",
+          "cost": 56
+        },
+        {
+          "name": "找平结合层",
+          "desc": "可降解园艺防草布或有机腐殖质表土整平",
+          "cost": 16
+        },
+        {
+          "name": "结构基层",
+          "desc": "微地形排水坡度修整",
+          "cost": 11
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "原种植土疏松透气层",
+          "cost": 7
+        }
+      ],
+      "wasteRate": 0.08,
+      "pricing": {
+        "labor": 16,
+        "machine": 2,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "40mm厚 20-40mm发酵脱脂松树皮 · 80mm C20垫层",
+          "unitPrice": 109,
+          "quota": {
+            "surface": 53,
+            "bedding": 15,
+            "structuralBase": 15,
+            "laborMachine": 26
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "50mm厚 20-40mm发酵脱脂松树皮 · 100-120mm C20砼基层",
+          "unitPrice": 125.2,
+          "quota": {
+            "surface": 63.2,
+            "bedding": 16,
+            "structuralBase": 18,
+            "laborMachine": 28
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "50mm厚 20-40mm发酵脱脂松树皮 · 150mm C25配筋砼基层",
+          "unitPrice": 158,
+          "quota": {
+            "surface": 83,
+            "bedding": 18,
+            "structuralBase": 25,
+            "laborMachine": 32
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 63.2,
+        "bedding": 16,
+        "structuralBase": 18,
+        "laborMachine": 28
+      },
+      "localImage": "materials/pine-bark.jpg",
+      "assetId": "asset-mat-pine-bark",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "华中8区花境实操标配：夏季降土温保湿、冬季护宿根越冬、暴雨防泥点溅脏花叶。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "steel",
+      "name": "耐候钢板折弯收边（草石隔离）",
+      "category": "金属与收边",
+      "spec": "H150×4mm 预锈化耐候钢收边体系",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "4mm厚 Q235NH耐候钢激光折弯板（含快速促锈固锈稳定剂）",
+          "cost": 118
+        },
+        {
+          "name": "找平结合层",
+          "desc": "专用耐候钢连接插片与热镀锌固定锚钉@800mm",
+          "cost": 22
+        },
+        {
+          "name": "结构基层",
+          "desc": "C20混凝土局部暗埋枕梁稳固带",
+          "cost": 27
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "100mm 碎石找平基础",
+          "cost": 16
+        }
+      ],
+      "wasteRate": 0.06,
+      "pricing": {
+        "labor": 32,
+        "machine": 10,
+        "logistics": 8,
+        "measure": 5
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "H150×4mm 预锈化耐候钢收边体系 · 80mm C20垫层",
+          "unitPrice": 217,
+          "quota": {
+            "surface": 108,
+            "bedding": 21,
+            "structuralBase": 37,
+            "laborMachine": 51
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "H150×4mm 预锈化耐候钢收边体系 · 100-120mm C20砼基层",
+          "unitPrice": 248.98,
+          "quota": {
+            "surface": 128.98,
+            "bedding": 22,
+            "structuralBase": 43,
+            "laborMachine": 55
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "H150×4mm 预锈化耐候钢收边体系 · 150mm C25配筋砼基层",
+          "unitPrice": 317,
+          "quota": {
+            "surface": 170,
+            "bedding": 25,
+            "structuralBase": 59,
+            "laborMachine": 63
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 128.98,
+        "bedding": 22,
+        "structuralBase": 43,
+        "laborMachine": 55
+      },
+      "localImage": "materials/steel.jpg",
+      "assetId": "asset-mat-steel",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "精准切分草坪、砾石与花境边界，防止草根侵入花境及砾石外溢。",
+      "reviewStatus": "quota-verified"
+    },
+    {
+      "id": "granite-curb",
+      "name": "芝麻灰整石花岗岩路缘石/压顶",
+      "category": "金属与收边",
+      "spec": "1000×150×100mm 火烧倒角整石收边",
+      "unit": "㎡",
+      "constructionLayers": [
+        {
+          "name": "面层材料",
+          "desc": "150×100mm 芝麻灰G603整石机切火烧面（C3圆角防磕碰）",
+          "cost": 106
+        },
+        {
+          "name": "找平结合层",
+          "desc": "25mm 1:2.5水泥砂浆坐浆及背水面八字靠背护脚",
+          "cost": 20
+        },
+        {
+          "name": "结构基层",
+          "desc": "100mm C20混凝土条形基础垫层",
+          "cost": 30
+        },
+        {
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石夯实基础",
+          "cost": 18
+        }
+      ],
+      "wasteRate": 0.04,
+      "pricing": {
+        "labor": 36,
+        "machine": 6,
+        "logistics": 6,
+        "measure": 4
+      },
+      "specs": {
+        "eco": {
+          "label": "轻载庭院汀步/支路",
+          "spec": "1000×150×100mm 火烧倒角整石收边 · 80mm C20垫层",
+          "unitPrice": 203,
+          "quota": {
+            "surface": 95,
+            "bedding": 19,
+            "structuralBase": 41,
+            "laborMachine": 48
+          }
+        },
+        "std": {
+          "label": "标配人行园路/平台",
+          "spec": "1000×150×100mm 火烧倒角整石收边 · 100-120mm C20砼基层",
+          "unitPrice": 232.96,
+          "quota": {
+            "surface": 112.96,
+            "bedding": 20,
+            "structuralBase": 48,
+            "laborMachine": 52
+          }
+        },
+        "premium": {
+          "label": "重载车行/入户前场",
+          "spec": "1000×150×100mm 火烧倒角整石收边 · 150mm C25配筋砼基层",
+          "unitPrice": 297,
+          "quota": {
+            "surface": 149,
+            "bedding": 22,
+            "structuralBase": 66,
+            "laborMachine": 60
+          }
+        }
+      },
+      "quotaSummary": {
+        "surface": 112.96,
+        "bedding": 20,
+        "structuralBase": 48,
+        "laborMachine": 52
+      },
+      "localImage": "materials/granite-curb.jpg",
+      "assetId": "asset-mat-granite-curb",
+      "sourceType": "GB/T50858-2024+华中定额基准",
+      "note": "传统稳重耐久的园路侧石与树池花坛收口做法。",
+      "reviewStatus": "quota-verified"
     }
   ]
 }

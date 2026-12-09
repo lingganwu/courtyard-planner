@@ -3,37 +3,6943 @@
   "status": "verified-seed",
   "policy": "Only records with explicit botanical-source verification enter this formal catalog. Price and local image fields remain pending until separately sourced and licensed.",
   "plants": [
-    {"id":"ginkgo-biloba","name":"银杏","latinName":"Ginkgo biloba L.","family":"Ginkgoaceae","genus":"Ginkgo","growthForm":"乔木","categories":["落叶乔木","庭院观果树"],"ornamentalFeatures":["观叶","观果","观姿观干"],"phenology":{"flowerMonths":[3,4],"fruitMonths":[9,10],"colorMonths":[9,10,11]},"sourceDistribution":["安徽","福建","甘肃","贵州","河南","河北","湖北","江苏","江西","陕西","山东","山西","四川","云南"],"sourceNotes":"iPlant记载银杏为乔木，高可达40m，叶扇形，秋季亮黄色，花期3-4月，种子9-10月成熟；栽培区广。","sourceUrl":"https://<scrubbed-url-domain>/info/%E9%93%B6%E6%9D%8F?t=focn","sourceType":"iPlant/植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"syringa-oblata","name":"紫丁香","latinName":"Syringa oblata Lindl.","family":"Oleaceae","genus":"Syringa","growthForm":"灌木","categories":["灌木与球类"],"ornamentalFeatures":["观花","芳香"],"phenology":{"flowerMonths":[],"fruitMonths":[],"colorMonths":[]},"sourceDistribution":["吉林","辽宁","内蒙古","河北","天津","山西","山东","河南","陕西","宁夏","甘肃","青海","四川"],"sourceNotes":"iPlant确认中文名紫丁香、学名Syringa oblata Lindl.及分布记录。","sourceUrl":"https://<scrubbed-url-domain>/info/%E7%B4%AB%E4%B8%81%E9%A6%99?t=n","sourceType":"iPlant/物种信息","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"hylotelephium-erythrostictum","name":"八宝","aliases":["八宝三七","白花蝎子草"],"latinName":"Hylotelephium erythrostictum (Miq.) H. Ohba","family":"Crassulaceae","genus":"Hylotelephium","growthForm":"草本","categories":["花境·填充","地被草本"],"ornamentalFeatures":["观花"],"phenology":{"flowerMonths":[],"fruitMonths":[],"colorMonths":[]},"sourceDistribution":["吉林","辽宁","河北","山西","山东","河南","陕西","安徽","江苏","浙江","四川","贵州","云南"],"sourceNotes":"iPlant记录正式中文名为八宝，工程口语八宝景天不直接作为标准名。","sourceUrl":"https://<scrubbed-url-domain>/info/%E5%85%AB%E5%AE%9D?t=n","sourceType":"iPlant/物种信息","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"pinus-bungeana","name":"白皮松","latinName":"Pinus bungeana Zucc. ex Endl.","family":"Pinaceae","genus":"Pinus","growthForm":"常绿乔木","categories":["常绿乔木"],"ornamentalFeatures":["观叶","观姿观干"],"phenology":{"flowerMonths":[4,5],"fruitMonths":[10,11],"colorMonths":[]},"sourceDistribution":["山西","河南","陕西","甘肃","四川","湖北"],"sourceNotes":"iPlant记载白皮松为中国特有高大乔木，高可达30m；花期4-5月，球果翌年10-11月成熟。","sourceUrl":"https://<scrubbed-url-domain>/info/%E7%99%BD%E7%9A%AE%E6%9D%BE","sourceType":"iPlant/植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"malus-micromalus","name":"西府海棠","aliases":["子母海棠","小果海棠","海红"],"latinName":"Malus × micromalus Makino","family":"Rosaceae","genus":"Malus","growthForm":"小乔木","categories":["落叶乔木","庭院观果树"],"ornamentalFeatures":["观花","观果","观姿观干"],"phenology":{"flowerMonths":[4,5],"fruitMonths":[8,9],"colorMonths":[]},"sourceDistribution":["辽宁","河北","山西","山东","陕西","甘肃","云南"],"sourceNotes":"中国植物志条目记载西府海棠为小乔木，花期4-5月，果期8-9月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E8%A5%BF%E5%BA%9C%E6%B5%B7%E6%A3%A0?t=focn","sourceType":"iPlant/中国植物志修订版","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"punica-granatum","name":"石榴","aliases":["安石榴","丹若","若榴木"],"latinName":"Punica granatum L.","family":"Lythraceae","genus":"Punica","growthForm":"落叶灌木或小乔木","categories":["庭院观果树","花灌木"],"ornamentalFeatures":["观花","观果"],"phenology":{"flowerMonths":[3,4,5,6,7],"fruitMonths":[],"colorMonths":[]},"sourceDistribution":["中国广泛栽培"],"sourceNotes":"Flora of China条目记载石榴为灌木或小乔木，花期3-7月，在中国广泛栽培。","sourceUrl":"https://<scrubbed-url-domain>/info/%E7%9F%B3%E6%A6%B4?t=focn","sourceType":"iPlant/Flora of China","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"nandina-domestica","name":"南天竹","aliases":["蓝田竹","红天竺"],"latinName":"Nandina domestica Thunb.","family":"Berberidaceae","genus":"Nandina","growthForm":"常绿小灌木","categories":["灌木与球类"],"ornamentalFeatures":["观叶","观花","观果","芳香"],"phenology":{"flowerMonths":[3,4,5,6],"fruitMonths":[5,6,7,8,9,10,11],"colorMonths":[]},"sourceDistribution":["山西","山东","河南","陕西","安徽","江苏","浙江","江西","湖南","湖北","四川","贵州","云南","福建","广东","广西"],"sourceNotes":"中国植物志记载南天竹为常绿小灌木；冬季叶变红；花期3-6月、果期5-11月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E5%8D%97%E5%A4%A9%E7%AB%B9?t=z","sourceType":"iPlant/中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"miscanthus-sinensis","name":"芒","aliases":["芒草"],"latinName":"Miscanthus sinensis Andersson","family":"Poaceae","genus":"Miscanthus","growthForm":"多年生草本","categories":["观赏草"],"ornamentalFeatures":["观姿观干"],"phenology":{"flowerMonths":[7,8,9,10,11,12],"fruitMonths":[7,8,9,10,11,12],"colorMonths":[]},"sourceDistribution":["吉林","河北","山东","陕西","安徽","江苏","浙江","江西","湖北","四川","贵州","云南","福建","台湾","广东","广西","海南"],"sourceNotes":"iPlant正式物种名为芒；细叶芒是Miscanthus sinensis 'Gracillimus'栽培品种。","sourceUrl":"https://<scrubbed-url-domain>/info/Miscanthus%20sinensis?t=n","sourceType":"iPlant/物种信息+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"hosta-plantaginea","name":"玉簪","latinName":"Hosta plantaginea (Lam.) Asch.","family":"Asparagaceae","genus":"Hosta","growthForm":"多年生草本","categories":["阴生宿根","花境·填充"],"ornamentalFeatures":["观叶","观花","芳香"],"phenology":{"flowerMonths":[8,9,10],"fruitMonths":[8,9,10],"colorMonths":[]},"sourceDistribution":["辽宁","河北","陕西","安徽","江苏","浙江","湖南","湖北","四川","云南","福建","广东","广西"],"sourceNotes":"iPlant确认玉簪学名、科属及花果期8-10月。","sourceUrl":"https://<scrubbed-url-domain>/info/Hosta%20plantaginea?t=hpc","sourceType":"iPlant/中国高等植物","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"osmanthus-fragrans","name":"木犀","aliases":["桂花","木樨","桂"],"latinName":"Osmanthus fragrans (Thunb.) Lour.","family":"Oleaceae","genus":"Osmanthus","growthForm":"常绿乔木或灌木","categories":["常绿乔木","花灌木"],"ornamentalFeatures":["观花","芳香","观果"],"phenology":{"flowerMonths":[9,10],"fruitMonths":[3,4,5],"colorMonths":[]},"sourceDistribution":["中国南部","各地广泛栽培"],"sourceNotes":"iPlant以木犀为正式中文名，并列桂花等俗名；花期9-10月，果期翌年3-5月。","sourceUrl":"https://<scrubbed-url-domain>/info/Osmanthus%20fragrans?t=hpc","sourceType":"iPlant/中国高等植物","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"lagerstroemia-indica","name":"紫薇","aliases":["百日红","痒痒树"],"latinName":"Lagerstroemia indica L.","family":"Lythraceae","genus":"Lagerstroemia","growthForm":"落叶灌木或小乔木","categories":["落叶乔木","花灌木"],"ornamentalFeatures":["观花","观姿观干"],"phenology":{"flowerMonths":[6,7,8,9],"fruitMonths":[9,10,11,12],"colorMonths":[]},"sourceDistribution":["吉林","河北","山东","河南","陕西","安徽","浙江","江西","湖南","湖北","四川","贵州","云南","福建","台湾","广东","广西","海南"],"sourceNotes":"中国植物志记载紫薇花期6-9月、果期9-12月。","sourceUrl":"https://<scrubbed-url-domain>/info/Lagerstroemia%20indica?t=z","sourceType":"iPlant/中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"acer-palmatum-atropurpureum","name":"红枫","aliases":["红鸡爪槭","紫红鸡爪槭"],"latinName":"Acer palmatum 'Atropurpureum'","family":"Sapindaceae","genus":"Acer","growthForm":"栽培木本","categories":["彩叶树","栽培品种"],"ornamentalFeatures":["观叶","观姿观干"],"phenology":{"flowerMonths":[],"fruitMonths":[],"colorMonths":[]},"sourceDistribution":[],"sourceNotes":"iPlant明确将红枫列为鸡爪槭Acer palmatum下的栽培品种。","sourceUrl":"https://<scrubbed-url-domain>/info/%E7%BA%A2%E6%9E%AB","sourceType":"iPlant/栽培品种信息","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"chimonanthus-praecox","name":"蜡梅","aliases":["腊梅","黄梅花","蜡木"],"latinName":"Chimonanthus praecox (L.) Link","family":"Calycanthaceae","genus":"Chimonanthus","growthForm":"落叶灌木或小乔木","categories":["花灌木"],"ornamentalFeatures":["观花","芳香"],"phenology":{"flowerMonths":[10,11,12,1,2,3],"fruitMonths":[4,5,6,7,8,9,10,11],"colorMonths":[]},"sourceDistribution":["江苏","浙江","安徽","福建","江西","山东","河南","湖北","湖南","四川","贵州","云南","陕西"],"sourceNotes":"iPlant确认正式中文名为蜡梅，腊梅为别名；FOC记载花期10月至翌年3月、果期4-11月。","sourceUrl":"https://<scrubbed-url-domain>/info/Chimonanthus%20praecox?t=focn","sourceType":"iPlant/FOC+Sp2000","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"acer-palmatum","name":"鸡爪槭","aliases":["七角枫"],"latinName":"Acer palmatum Thunb.","family":"Sapindaceae","genus":"Acer","growthForm":"落叶小乔木","categories":["落叶乔木","彩叶树"],"ornamentalFeatures":["观叶","观姿观干"],"phenology":{"flowerMonths":[4,5],"fruitMonths":[9],"colorMonths":[]},"sourceDistribution":["山东","河南","江苏","浙江","安徽","江西","湖北","湖南","贵州"],"sourceNotes":"FOC记载花期4-5月、果期9月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E9%B8%A1%E7%88%AA%E6%A7%AD?t=focn","sourceType":"iPlant/FOC+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"cotinus-coggygria-cinereus","name":"黄栌","aliases":["灰毛黄栌","红叶"],"latinName":"Cotinus coggygria var. cinereus","family":"Anacardiaceae","genus":"Cotinus","growthForm":"落叶灌木","categories":["彩叶树","灌木与球类"],"ornamentalFeatures":["观叶","观姿观干"],"phenology":{"flowerMonths":[],"fruitMonths":[],"colorMonths":[]},"sourceDistribution":["河北","山东","河南","湖北","四川"],"sourceNotes":"iPlant显示接受名为Cotinus coggygria var. cinereus；中国植物志旧处理记载叶秋季变红。","sourceUrl":"https://<scrubbed-url-domain>/info/Cotinus%20coggygria%20var.%20cinereus?t=z","sourceType":"iPlant/中国植物志修订接受名","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"paeonia-suffruticosa","name":"牡丹","aliases":["木芍药","洛阳花","富贵花"],"latinName":"Paeonia × suffruticosa Andrews","family":"Paeoniaceae","genus":"Paeonia","growthForm":"落叶灌木","categories":["花灌木","花境·主调"],"ornamentalFeatures":["观花","观姿观干"],"phenology":{"flowerMonths":[5],"fruitMonths":[6],"colorMonths":[]},"sourceDistribution":["全国广泛栽培"],"sourceNotes":"iPlant接受名为Paeonia × suffruticosa Andrews；中国植物志旧处理记载花期5月、果期6月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E7%89%A1%E4%B8%B9?t=n","sourceType":"iPlant/Sp2000+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"rosa-chinensis","name":"月季花","aliases":["月季","月月红","月月花"],"latinName":"Rosa chinensis Jacq.","family":"Rosaceae","genus":"Rosa","growthForm":"直立灌木","categories":["花灌木","花境·主调"],"ornamentalFeatures":["观花","观果"],"phenology":{"flowerMonths":[4,5,6,7,8,9],"fruitMonths":[6,7,8,9,10,11],"colorMonths":[]},"sourceDistribution":["中国各地普遍栽培"],"sourceNotes":"中国植物志记载花期4-9月、果期6-11月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E6%9C%88%E5%AD%A3%E8%8A%B1?t=z","sourceType":"iPlant/中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"ophiopogon-japonicus","name":"麦冬","aliases":["麦门冬","沿阶草"],"latinName":"Ophiopogon japonicus (L. f.) Ker Gawl.","family":"Asparagaceae","genus":"Ophiopogon","growthForm":"多年生草本","categories":["地被草本","阴生宿根"],"ornamentalFeatures":["观叶","观花"],"phenology":{"flowerMonths":[5,6,7,8],"fruitMonths":[8,9],"colorMonths":[]},"sourceDistribution":["北京","河北","山东","河南","陕西","安徽","江苏","浙江","江西","湖南","湖北","四川","贵州","云南","福建","台湾","广东","广西"],"sourceNotes":"中国植物志记载花期5-8月、果期8-9月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E9%BA%A6%E5%86%AC?t=n","sourceType":"iPlant/Sp2000+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"styphnolobium-japonicum","name":"槐","aliases":["国槐","槐树","槐花树"],"latinName":"Styphnolobium japonicum (L.) Schott","family":"Fabaceae","genus":"Styphnolobium","growthForm":"落叶乔木","categories":["落叶乔木","庭荫树"],"ornamentalFeatures":["观花","观姿观干"],"phenology":{"flowerMonths":[7,8],"fruitMonths":[8,9,10],"colorMonths":[]},"sourceDistribution":["中国各地广泛栽培"],"sourceNotes":"Sp2000接受名为Styphnolobium japonicum (L.) Schott，正式中文名槐，国槐为俗名；FOC和中国高等植物资料记载花期7-8月、果期8-10月。","sourceUrl":"https://<scrubbed-url-domain>/info/Styphnolobium%20japonicum?t=n&id=ADB41932797D80B9","sourceType":"iPlant/Sp2000+FOC+中国高等植物","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"yulania-denudata","name":"玉兰","aliases":["白玉兰","玉堂春","木兰"],"latinName":"Yulania denudata (Desr.) D. L. Fu","family":"Magnoliaceae","genus":"Yulania","growthForm":"落叶乔木","categories":["落叶乔木","观花乔木"],"ornamentalFeatures":["观花","芳香","观姿观干"],"phenology":{"flowerMonths":[2,3],"fruitMonths":[8,9],"colorMonths":[]},"sourceDistribution":["陕西","安徽","浙江","江西","湖南","湖北","重庆","贵州","云南","广东"],"sourceNotes":"Sp2000接受名为Yulania denudata (Desr.) D. L. Fu，Magnolia denudata列为异名；中国植物志记载花先叶开放、芳香，花期2-3月、果期8-9月。","sourceUrl":"https://<scrubbed-url-domain>/info/Yulania%20denudata?t=n&id=8CFF62CBB6B087A1","sourceType":"iPlant/Sp2000+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"jasminum-nudiflorum","name":"迎春花","aliases":["迎春"],"latinName":"Jasminum nudiflorum Lindl.","family":"Oleaceae","genus":"Jasminum","growthForm":"落叶灌木","categories":["花灌木","坡地覆盖"],"ornamentalFeatures":["观花","观枝"],"phenology":{"flowerMonths":[6],"fruitMonths":[],"colorMonths":[]},"sourceDistribution":["甘肃","陕西","四川","云南","西藏"],"sourceNotes":"中国植物志原变种资料记载迎春花为落叶灌木，花冠黄色，花期6月；并称我国及世界各地普遍栽培。当前来源与常见园艺物候印象存在差异，正式库按来源原文记录，不擅自改写。","sourceUrl":"https://<scrubbed-url-domain>/info/Jasminum%20nudiflorum?t=z","sourceType":"iPlant/中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"paeonia-lactiflora","name":"芍药","aliases":["白芍药","芍药花","将离"],"latinName":"Paeonia lactiflora Pall.","family":"Paeoniaceae","genus":"Paeonia","growthForm":"多年生草本","categories":["花境·主调","宿根花卉"],"ornamentalFeatures":["观花"],"phenology":{"flowerMonths":[5,6],"fruitMonths":[8],"colorMonths":[]},"sourceDistribution":["黑龙江","吉林","辽宁","内蒙古","河北","山东","河南","山西","陕西","宁夏","甘肃","四川","湖北","江西"],"sourceNotes":"中国高等植物和中国植物志记载芍药为多年生草本；中国高等植物记载花期5-6月、果期8月。","sourceUrl":"https://<scrubbed-url-domain>/info/Paeonia%20lactiflora?t=hpc","sourceType":"iPlant/中国高等植物+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"forsythia-suspensa","name":"连翘","aliases":["垂枝连翘","黄花杆","黄寿丹"],"latinName":"Forsythia suspensa (Thunb.) Vahl","family":"Oleaceae","genus":"Forsythia","growthForm":"落叶灌木","categories":["花灌木","坡地覆盖"],"ornamentalFeatures":["观花","观枝","观果"],"phenology":{"flowerMonths":[3,4],"fruitMonths":[7,8,9],"colorMonths":[]},"sourceDistribution":["河北","山西","陕西","山东","安徽","河南","湖北","四川"],"sourceNotes":"中国植物志和FOC记载连翘为落叶灌木，花先叶开放，花冠黄色，花期3-4月、果期7-9月。","sourceUrl":"https://<scrubbed-url-domain>/info/Forsythia%20suspensa?t=z","sourceType":"iPlant/中国植物志+FOC","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"cornus-officinalis","name":"山茱萸","aliases":["枣皮"],"latinName":"Cornus officinalis Sieb. et Zucc.","family":"Cornaceae","genus":"Cornus","growthForm":"落叶乔木或灌木","categories":["观花乔木","庭院观果树"],"ornamentalFeatures":["观花","观果"],"phenology":{"flowerMonths":[3,4],"fruitMonths":[9,10],"colorMonths":[]},"sourceDistribution":["山西","陕西","甘肃","山东","江苏","浙江","安徽","江西","河南","湖南"],"sourceNotes":"中国植物志记载山茱萸为落叶乔木或灌木，高4-10m；花先叶开放，花瓣黄色；花期3-4月，果期9-10月。","sourceUrl":"https://<scrubbed-url-domain>/info/Cornus%20officinalis?t=z","sourceType":"iPlant/中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"hemerocallis-fulva","name":"萱草","latinName":"Hemerocallis fulva (L.) L.","family":"Asphodelaceae","genus":"Hemerocallis","growthForm":"多年生草本","categories":["宿根花卉","花境·填充"],"ornamentalFeatures":["观花","观叶"],"phenology":{"flowerMonths":[6,7,8,9,10,11],"fruitMonths":[],"colorMonths":[]},"sourceDistribution":["河北","山西","山东","河南","陕西","安徽","江苏","浙江","江西","湖南","湖北","四川","贵州","云南","西藏","福建","台湾","广东","广西"],"sourceNotes":"Sp2000确认萱草接受学名及阿福花科萱草属；FOC记载花期6-11月。","sourceUrl":"https://<scrubbed-url-domain>/info/Hemerocallis%20fulva?t=focn","sourceType":"iPlant/Sp2000+FOC","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"euonymus-japonicus","name":"冬青卫矛","aliases":["大叶黄杨","正木"],"latinName":"Euonymus japonicus Thunb.","family":"Celastraceae","genus":"Euonymus","growthForm":"常绿灌木","categories":["灌木与球类","绿篱"],"ornamentalFeatures":["观叶","观果"],"phenology":{"flowerMonths":[6,7],"fruitMonths":[9,10],"colorMonths":[]},"sourceDistribution":["中国南北各省区均有栽培"],"sourceNotes":"中国植物志正式中文名为冬青卫矛，并明确列大叶黄杨为别名；花期6-7月、果熟期9-10月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E5%86%AC%E9%9D%92%E5%8D%AB%E7%9F%9B?t=z","sourceType":"iPlant/中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"buxus-megistophylla","name":"大叶黄杨（黄杨属）","latinName":"Buxus megistophylla Levl.","family":"Buxaceae","genus":"Buxus","growthForm":"灌木或小乔木","categories":["灌木与球类"],"ornamentalFeatures":["观叶"],"phenology":{"flowerMonths":[3,4],"fruitMonths":[6,7],"colorMonths":[]},"sourceDistribution":["贵州","广西","广东","湖南","江西"],"sourceNotes":"中国植物志另有黄杨科黄杨属的正式物种大叶黄杨Buxus megistophylla Levl.，花期3-4月、果期6-7月。","sourceUrl":"https://<scrubbed-url-domain>/info/%E5%A4%A7%E5%8F%B6%E9%BB%84%E6%9D%A8?t=z","sourceType":"iPlant/中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"ligustrum-lucidum","name":"女贞","latinName":"Ligustrum lucidum Aiton","family":"Oleaceae","genus":"Ligustrum","growthForm":"常绿灌木或小乔木","categories":["常绿乔木","灌木与球类"],"ornamentalFeatures":["观花","观果","观叶"],"phenology":{"flowerMonths":[5,6,7],"fruitMonths":[7,8,9,10,11,12,1,2,3,4,5],"colorMonths":[]},"sourceDistribution":["河南","安徽","江苏","浙江","江西","福建","广东","海南","广西","湖南","湖北","贵州","云南","四川","陕西","甘肃","西藏"],"sourceNotes":"深圳植物志记载女贞为常绿灌木或小乔木，高4-8m；花期5-7月，果期7月至翌年5月。","sourceUrl":"https://<scrubbed-url-domain>/fsz/info/Ligustrum%20lucidum","sourceType":"iPlant/深圳植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"cercis-chinensis","name":"紫荆","aliases":["裸枝树","紫珠"],"latinName":"Cercis chinensis Bunge","family":"Fabaceae","genus":"Cercis","growthForm":"落叶灌木","categories":["花灌木"],"ornamentalFeatures":["观花","观果"],"phenology":{"flowerMonths":[3,4],"fruitMonths":[8,9,10],"colorMonths":[]},"sourceDistribution":["河北","山东","河南","陕西","安徽","江苏","浙江","湖北","四川","贵州","云南","广东","广西"],"sourceNotes":"中国植物志和FOC记载紫荆为灌木，花紫红或粉红并多簇生于老枝和主干，通常先叶开放；花期3-4月、果期8-10月。","sourceUrl":"https://<scrubbed-url-domain>/info/Cercis%20chinensis?t=z","sourceType":"iPlant/中国植物志+FOC","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"iris-tectorum","name":"鸢尾","aliases":["屋顶鸢尾","蓝蝴蝶","紫蝴蝶","扁竹花"],"latinName":"Iris tectorum Maxim.","family":"Iridaceae","genus":"Iris","growthForm":"多年生草本","categories":["宿根花卉","花境·填充"],"ornamentalFeatures":["观花","观叶"],"phenology":{"flowerMonths":[4,5],"fruitMonths":[6,7,8],"colorMonths":[]},"sourceDistribution":["山西","安徽","江苏","浙江","福建","湖北","湖南","江西","广西","陕西","甘肃","四川","贵州","云南","西藏"],"sourceNotes":"中国植物志记载鸢尾为多年生草本，花蓝紫色，花期4-5月、果期6-8月；FOC指出该物种在中国广泛栽培并已归化。","sourceUrl":"https://<scrubbed-url-domain>/info/Iris%20tectorum?t=focn","sourceType":"iPlant/中国植物志+FOC","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"koelreuteria-paniculata","name":"栾","aliases":["栾树","木栾","栾华","灯笼树"],"latinName":"Koelreuteria paniculata Laxm.","family":"Sapindaceae","genus":"Koelreuteria","growthForm":"落叶乔木或灌木","categories":["落叶乔木","庭荫树"],"ornamentalFeatures":["观花","观果","观姿观干"],"phenology":{"flowerMonths":[6,7,8],"fruitMonths":[9,10],"colorMonths":[]},"sourceDistribution":["安徽","甘肃","河北","河南","辽宁","陕西","山东","四川","云南"],"sourceNotes":"iPlant页面主名显示为栾，并列栾树等俗名；FOC记载落叶乔木或灌木，花淡黄色且微香，花期6-8月、果期9-10月。","sourceUrl":"https://<scrubbed-url-domain>/info/Koelreuteria%20paniculata?t=focn","sourceType":"iPlant/FOC+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"},
-    {"id":"prunus-serrulata","name":"山樱花","aliases":["樱花","野生福岛樱"],"latinName":"Prunus serrulata Lindl.","family":"Rosaceae","genus":"Prunus","growthForm":"落叶乔木","categories":["落叶乔木","观花乔木"],"ornamentalFeatures":["观花","观果"],"phenology":{"flowerMonths":[4,5],"fruitMonths":[6,7],"colorMonths":[]},"sourceDistribution":["黑龙江","河北","山东","江苏","浙江","安徽","江西","湖南","贵州"],"sourceNotes":"iPlant明确提示旧组合Cerasus serrulata的正名已修订为Prunus serrulata；中国植物志原变种记载乔木高3-8m，花白色稀粉红色，花期4-5月、果期6-7月。","sourceUrl":"https://<scrubbed-url-domain>/info/Cerasus%20serrulata?t=z","sourceType":"iPlant/名称修订+中国植物志","reviewStatus":"botanical-verified","pricingStatus":"pending","assetStatus":"pending-local-license"}
+    {
+      "id": "ginkgo-biloba",
+      "name": "银杏",
+      "latinName": "Ginkgo biloba L.",
+      "family": "Ginkgoaceae",
+      "genus": "Ginkgo",
+      "growthForm": "乔木",
+      "categories": [
+        "落叶乔木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [
+          9,
+          10,
+          11
+        ]
+      },
+      "sourceDistribution": [
+        "安徽",
+        "福建",
+        "甘肃",
+        "贵州",
+        "河南",
+        "河北",
+        "湖北",
+        "江苏",
+        "江西",
+        "陕西",
+        "山东",
+        "山西",
+        "四川",
+        "云南"
+      ],
+      "sourceNotes": "iPlant记载银杏为乔木，高可达40m，叶扇形，秋季亮黄色，花期3-4月，种子9-10月成熟；栽培区广。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E9%93%B6%E6%9D%8F?t=focn",
+      "sourceType": "iPlant/植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/ginkgo-biloba.jpg"
+    },
+    {
+      "id": "syringa-oblata",
+      "name": "紫丁香",
+      "latinName": "Syringa oblata Lindl.",
+      "family": "Oleaceae",
+      "genus": "Syringa",
+      "growthForm": "灌木",
+      "categories": [
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香"
+      ],
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "吉林",
+        "辽宁",
+        "内蒙古",
+        "河北",
+        "天津",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "宁夏",
+        "甘肃",
+        "青海",
+        "四川"
+      ],
+      "sourceNotes": "iPlant确认中文名紫丁香、学名Syringa oblata Lindl.及分布记录。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E7%B4%AB%E4%B8%81%E9%A6%99?t=n",
+      "sourceType": "iPlant/物种信息",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/syringa-oblata.jpg"
+    },
+    {
+      "id": "hylotelephium-erythrostictum",
+      "name": "八宝",
+      "aliases": [
+        "八宝三七",
+        "白花蝎子草"
+      ],
+      "latinName": "Hylotelephium erythrostictum (Miq.) H. Ohba",
+      "family": "Crassulaceae",
+      "genus": "Hylotelephium",
+      "growthForm": "草本",
+      "categories": [
+        "花境·填充",
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "吉林",
+        "辽宁",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "四川",
+        "贵州",
+        "云南"
+      ],
+      "sourceNotes": "iPlant记录正式中文名为八宝，工程口语八宝景天不直接作为标准名。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E5%85%AB%E5%AE%9D?t=n",
+      "sourceType": "iPlant/物种信息",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/hylotelephium-erythrostictum.jpg"
+    },
+    {
+      "id": "pinus-bungeana",
+      "name": "白皮松",
+      "latinName": "Pinus bungeana Zucc. ex Endl.",
+      "family": "Pinaceae",
+      "genus": "Pinus",
+      "growthForm": "常绿乔木",
+      "categories": [
+        "常绿乔木"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          10,
+          11
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "山西",
+        "河南",
+        "陕西",
+        "甘肃",
+        "四川",
+        "湖北"
+      ],
+      "sourceNotes": "iPlant记载白皮松为中国特有高大乔木，高可达30m；花期4-5月，球果翌年10-11月成熟。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E7%99%BD%E7%9A%AE%E6%9D%BE",
+      "sourceType": "iPlant/植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/pinus-bungeana.jpg"
+    },
+    {
+      "id": "malus-micromalus",
+      "name": "西府海棠",
+      "aliases": [
+        "子母海棠",
+        "小果海棠",
+        "海红"
+      ],
+      "latinName": "Malus × micromalus Makino",
+      "family": "Rosaceae",
+      "genus": "Malus",
+      "growthForm": "小乔木",
+      "categories": [
+        "落叶乔木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          8,
+          9
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "辽宁",
+        "河北",
+        "山西",
+        "山东",
+        "陕西",
+        "甘肃",
+        "云南"
+      ],
+      "sourceNotes": "中国植物志条目记载西府海棠为小乔木，花期4-5月，果期8-9月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E8%A5%BF%E5%BA%9C%E6%B5%B7%E6%A3%A0?t=focn",
+      "sourceType": "iPlant/中国植物志修订版",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/malus-micromalus.jpg"
+    },
+    {
+      "id": "punica-granatum",
+      "name": "石榴",
+      "aliases": [
+        "安石榴",
+        "丹若",
+        "若榴木"
+      ],
+      "latinName": "Punica granatum L.",
+      "family": "Lythraceae",
+      "genus": "Punica",
+      "growthForm": "落叶灌木或小乔木",
+      "categories": [
+        "庭院观果树",
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "fruitMonths": [],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "四川"
+      ],
+      "sourceNotes": "Flora of China条目记载石榴为灌木或小乔木，花期3-7月，在中国广泛栽培。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E7%9F%B3%E6%A6%B4?t=focn",
+      "sourceType": "iPlant/Flora of China",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "华中8区全域强健适生，按常规改良种植土与排水坡度施工即可。",
+      "imagePath": "./public/assets/plants/punica-granatum.jpg"
+    },
+    {
+      "id": "nandina-domestica",
+      "name": "南天竹",
+      "aliases": [
+        "蓝田竹",
+        "红天竺"
+      ],
+      "latinName": "Nandina domestica Thunb.",
+      "family": "Berberidaceae",
+      "genus": "Nandina",
+      "growthForm": "常绿小灌木",
+      "categories": [
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花",
+        "观果",
+        "芳香"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fruitMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "江西",
+        "湖南",
+        "湖北",
+        "四川",
+        "贵州",
+        "云南",
+        "福建",
+        "广东",
+        "广西"
+      ],
+      "sourceNotes": "中国植物志记载南天竹为常绿小灌木；冬季叶变红；花期3-6月、果期5-11月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E5%8D%97%E5%A4%A9%E7%AB%B9?t=z",
+      "sourceType": "iPlant/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/nandina-domestica.jpg"
+    },
+    {
+      "id": "miscanthus-sinensis",
+      "name": "芒",
+      "aliases": [
+        "芒草"
+      ],
+      "latinName": "Miscanthus sinensis Andersson",
+      "family": "Poaceae",
+      "genus": "Miscanthus",
+      "growthForm": "多年生草本",
+      "categories": [
+        "观赏草"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "fruitMonths": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "吉林",
+        "河北",
+        "山东",
+        "陕西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "江西",
+        "湖北",
+        "四川",
+        "贵州",
+        "云南",
+        "福建",
+        "台湾",
+        "广东",
+        "广西",
+        "海南"
+      ],
+      "sourceNotes": "iPlant正式物种名为芒；细叶芒是Miscanthus sinensis 'Gracillimus'栽培品种。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Miscanthus%20sinensis?t=n",
+      "sourceType": "iPlant/物种信息+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/miscanthus-sinensis.jpg"
+    },
+    {
+      "id": "hosta-plantaginea",
+      "name": "玉簪",
+      "latinName": "Hosta plantaginea (Lam.) Asch.",
+      "family": "Asparagaceae",
+      "genus": "Hosta",
+      "growthForm": "多年生草本",
+      "categories": [
+        "阴生宿根",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花",
+        "芳香"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [
+          8,
+          9,
+          10
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "辽宁",
+        "河北",
+        "陕西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "湖南",
+        "湖北",
+        "四川",
+        "云南",
+        "福建",
+        "广东",
+        "广西"
+      ],
+      "sourceNotes": "iPlant确认玉簪学名、科属及花果期8-10月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Hosta%20plantaginea?t=hpc",
+      "sourceType": "iPlant/中国高等植物",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/hosta-plantaginea.jpg"
+    },
+    {
+      "id": "osmanthus-fragrans",
+      "name": "木犀",
+      "aliases": [
+        "桂花",
+        "木樨",
+        "桂"
+      ],
+      "latinName": "Osmanthus fragrans (Thunb.) Lour.",
+      "family": "Oleaceae",
+      "genus": "Osmanthus",
+      "growthForm": "常绿乔木或灌木",
+      "categories": [
+        "常绿乔木",
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          9,
+          10
+        ],
+        "fruitMonths": [
+          3,
+          4,
+          5
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "河南",
+        "陕西",
+        "江苏",
+        "安徽",
+        "浙江",
+        "湖北",
+        "湖南",
+        "江西",
+        "福建",
+        "四川",
+        "贵州",
+        "广东",
+        "广西"
+      ],
+      "sourceNotes": "iPlant以木犀为正式中文名，并列桂花等俗名；花期9-10月，果期翌年3-5月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Osmanthus%20fragrans?t=hpc",
+      "sourceType": "iPlant/中国高等植物",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "华中过渡带秋季灵魂香氛树种，喜阳忌涝，豫北8a区迎风口幼树首冬略做防风即可稳健生长。",
+      "imagePath": "./public/assets/plants/osmanthus-fragrans.jpg"
+    },
+    {
+      "id": "lagerstroemia-indica",
+      "name": "紫薇",
+      "aliases": [
+        "百日红",
+        "痒痒树"
+      ],
+      "latinName": "Lagerstroemia indica L.",
+      "family": "Lythraceae",
+      "genus": "Lagerstroemia",
+      "growthForm": "落叶灌木或小乔木",
+      "categories": [
+        "落叶乔木",
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "吉林",
+        "河北",
+        "山东",
+        "河南",
+        "陕西",
+        "安徽",
+        "浙江",
+        "江西",
+        "湖南",
+        "湖北",
+        "四川",
+        "贵州",
+        "云南",
+        "福建",
+        "台湾",
+        "广东",
+        "广西",
+        "海南"
+      ],
+      "sourceNotes": "中国植物志记载紫薇花期6-9月、果期9-12月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Lagerstroemia%20indica?t=z",
+      "sourceType": "iPlant/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/lagerstroemia-indica.jpg"
+    },
+    {
+      "id": "acer-palmatum-atropurpureum",
+      "name": "红枫",
+      "aliases": [
+        "红鸡爪槭",
+        "紫红鸡爪槭"
+      ],
+      "latinName": "Acer palmatum 'Atropurpureum'",
+      "family": "Sapindaceae",
+      "genus": "Acer",
+      "growthForm": "栽培木本",
+      "categories": [
+        "彩叶树",
+        "栽培品种"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "江苏",
+        "安徽",
+        "浙江",
+        "湖北",
+        "湖南",
+        "江西",
+        "福建",
+        "四川"
+      ],
+      "sourceNotes": "iPlant明确将红枫列为鸡爪槭Acer palmatum下的栽培品种。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E7%BA%A2%E6%9E%AB",
+      "sourceType": "iPlant/栽培品种信息",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "华中8区庭院经典春红秋红小乔木，宜植于东院或林缘半阴湿润微酸壤土，避免盛夏西晒焦叶。",
+      "imagePath": "./public/assets/plants/acer-palmatum-atropurpureum.jpg"
+    },
+    {
+      "id": "chimonanthus-praecox",
+      "name": "蜡梅",
+      "aliases": [
+        "腊梅",
+        "黄梅花",
+        "蜡木"
+      ],
+      "latinName": "Chimonanthus praecox (L.) Link",
+      "family": "Calycanthaceae",
+      "genus": "Chimonanthus",
+      "growthForm": "落叶灌木或小乔木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "fruitMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "江苏",
+        "浙江",
+        "安徽",
+        "福建",
+        "江西",
+        "山东",
+        "河南",
+        "湖北",
+        "湖南",
+        "四川",
+        "贵州",
+        "云南",
+        "陕西"
+      ],
+      "sourceNotes": "iPlant确认正式中文名为蜡梅，腊梅为别名；FOC记载花期10月至翌年3月、果期4-11月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Chimonanthus%20praecox?t=focn",
+      "sourceType": "iPlant/FOC+Sp2000",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/chimonanthus-praecox.jpg"
+    },
+    {
+      "id": "acer-palmatum",
+      "name": "鸡爪槭",
+      "aliases": [
+        "七角枫"
+      ],
+      "latinName": "Acer palmatum Thunb.",
+      "family": "Sapindaceae",
+      "genus": "Acer",
+      "growthForm": "落叶小乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "山东",
+        "河南",
+        "江苏",
+        "浙江",
+        "安徽",
+        "江西",
+        "湖北",
+        "湖南",
+        "贵州"
+      ],
+      "sourceNotes": "FOC记载花期4-5月、果期9月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E9%B8%A1%E7%88%AA%E6%A7%AD?t=focn",
+      "sourceType": "iPlant/FOC+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/acer-palmatum.jpg"
+    },
+    {
+      "id": "cotinus-coggygria-cinereus",
+      "name": "黄栌",
+      "aliases": [
+        "灰毛黄栌",
+        "红叶"
+      ],
+      "latinName": "Cotinus coggygria var. cinereus",
+      "family": "Anacardiaceae",
+      "genus": "Cotinus",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "彩叶树",
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "河北",
+        "山东",
+        "河南",
+        "湖北",
+        "四川"
+      ],
+      "sourceNotes": "iPlant显示接受名为Cotinus coggygria var. cinereus；中国植物志旧处理记载叶秋季变红。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Cotinus%20coggygria%20var.%20cinereus?t=z",
+      "sourceType": "iPlant/中国植物志修订接受名",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/cotinus-coggygria-cinereus.jpg"
+    },
+    {
+      "id": "paeonia-suffruticosa",
+      "name": "牡丹",
+      "aliases": [
+        "木芍药",
+        "洛阳花",
+        "富贵花"
+      ],
+      "latinName": "Paeonia × suffruticosa Andrews",
+      "family": "Paeoniaceae",
+      "genus": "Paeonia",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          5
+        ],
+        "fruitMonths": [
+          6
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "四川"
+      ],
+      "sourceNotes": "iPlant接受名为Paeonia × suffruticosa Andrews；中国植物志旧处理记载花期5月、果期6月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E7%89%A1%E4%B8%B9?t=n",
+      "sourceType": "iPlant/Sp2000+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "华中8区全域强健适生，按常规改良种植土与排水坡度施工即可。",
+      "imagePath": "./public/assets/plants/paeonia-suffruticosa.jpg"
+    },
+    {
+      "id": "rosa-chinensis",
+      "name": "月季花",
+      "aliases": [
+        "月季",
+        "月月红",
+        "月月花"
+      ],
+      "latinName": "Rosa chinensis Jacq.",
+      "family": "Rosaceae",
+      "genus": "Rosa",
+      "growthForm": "直立灌木",
+      "categories": [
+        "花灌木",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "四川"
+      ],
+      "sourceNotes": "中国植物志记载花期4-9月、果期6-11月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E6%9C%88%E5%AD%A3%E8%8A%B1?t=z",
+      "sourceType": "iPlant/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "华中8区全域强健适生，按常规改良种植土与排水坡度施工即可。",
+      "imagePath": "./public/assets/plants/rosa-chinensis.jpg"
+    },
+    {
+      "id": "ophiopogon-japonicus",
+      "name": "麦冬",
+      "aliases": [
+        "麦门冬",
+        "沿阶草"
+      ],
+      "latinName": "Ophiopogon japonicus (L. f.) Ker Gawl.",
+      "family": "Asparagaceae",
+      "genus": "Ophiopogon",
+      "growthForm": "多年生草本",
+      "categories": [
+        "地被草本",
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fruitMonths": [
+          8,
+          9
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山东",
+        "河南",
+        "陕西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "江西",
+        "湖南",
+        "湖北",
+        "四川",
+        "贵州",
+        "云南",
+        "福建",
+        "台湾",
+        "广东",
+        "广西"
+      ],
+      "sourceNotes": "中国植物志记载花期5-8月、果期8-9月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E9%BA%A6%E5%86%AC?t=n",
+      "sourceType": "iPlant/Sp2000+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/ophiopogon-japonicus.jpg"
+    },
+    {
+      "id": "styphnolobium-japonicum",
+      "name": "槐",
+      "aliases": [
+        "国槐",
+        "槐树",
+        "槐花树"
+      ],
+      "latinName": "Styphnolobium japonicum (L.) Schott",
+      "family": "Fabaceae",
+      "genus": "Styphnolobium",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "庭荫树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          7,
+          8
+        ],
+        "fruitMonths": [
+          8,
+          9,
+          10
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "四川"
+      ],
+      "sourceNotes": "Sp2000接受名为Styphnolobium japonicum (L.) Schott，正式中文名槐，国槐为俗名；FOC和中国高等植物资料记载花期7-8月、果期8-10月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Styphnolobium%20japonicum?t=n&id=ADB41932797D80B9",
+      "sourceType": "iPlant/Sp2000+FOC+中国高等植物",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "华中8区全域强健适生，按常规改良种植土与排水坡度施工即可。",
+      "imagePath": "./public/assets/plants/styphnolobium-japonicum.jpg"
+    },
+    {
+      "id": "yulania-denudata",
+      "name": "玉兰",
+      "aliases": [
+        "白玉兰",
+        "玉堂春",
+        "木兰"
+      ],
+      "latinName": "Yulania denudata (Desr.) D. L. Fu",
+      "family": "Magnoliaceae",
+      "genus": "Yulania",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "观花乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          2,
+          3
+        ],
+        "fruitMonths": [
+          8,
+          9
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "陕西",
+        "安徽",
+        "浙江",
+        "江西",
+        "湖南",
+        "湖北",
+        "重庆",
+        "贵州",
+        "云南",
+        "广东"
+      ],
+      "sourceNotes": "Sp2000接受名为Yulania denudata (Desr.) D. L. Fu，Magnolia denudata列为异名；中国植物志记载花先叶开放、芳香，花期2-3月、果期8-9月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Yulania%20denudata?t=n&id=8CFF62CBB6B087A1",
+      "sourceType": "iPlant/Sp2000+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/yulania-denudata.jpg"
+    },
+    {
+      "id": "jasminum-nudiflorum",
+      "name": "迎春花",
+      "aliases": [
+        "迎春"
+      ],
+      "latinName": "Jasminum nudiflorum Lindl.",
+      "family": "Oleaceae",
+      "genus": "Jasminum",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "坡地覆盖"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观枝"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "甘肃",
+        "陕西",
+        "四川",
+        "云南",
+        "西藏"
+      ],
+      "sourceNotes": "中国植物志原变种资料记载迎春花为落叶灌木，花冠黄色，花期6月；并称我国及世界各地普遍栽培。当前来源与常见园艺物候印象存在差异，正式库按来源原文记录，不擅自改写。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Jasminum%20nudiflorum?t=z",
+      "sourceType": "iPlant/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/jasminum-nudiflorum.jpg"
+    },
+    {
+      "id": "paeonia-lactiflora",
+      "name": "芍药",
+      "aliases": [
+        "白芍药",
+        "芍药花",
+        "将离"
+      ],
+      "latinName": "Paeonia lactiflora Pall.",
+      "family": "Paeoniaceae",
+      "genus": "Paeonia",
+      "growthForm": "多年生草本",
+      "categories": [
+        "花境·主调",
+        "宿根花卉"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          8
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "黑龙江",
+        "吉林",
+        "辽宁",
+        "内蒙古",
+        "河北",
+        "山东",
+        "河南",
+        "山西",
+        "陕西",
+        "宁夏",
+        "甘肃",
+        "四川",
+        "湖北",
+        "江西"
+      ],
+      "sourceNotes": "中国高等植物和中国植物志记载芍药为多年生草本；中国高等植物记载花期5-6月、果期8月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Paeonia%20lactiflora?t=hpc",
+      "sourceType": "iPlant/中国高等植物+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/paeonia-lactiflora.jpg"
+    },
+    {
+      "id": "forsythia-suspensa",
+      "name": "连翘",
+      "aliases": [
+        "垂枝连翘",
+        "黄花杆",
+        "黄寿丹"
+      ],
+      "latinName": "Forsythia suspensa (Thunb.) Vahl",
+      "family": "Oleaceae",
+      "genus": "Forsythia",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "坡地覆盖"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观枝",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          7,
+          8,
+          9
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "河北",
+        "山西",
+        "陕西",
+        "山东",
+        "安徽",
+        "河南",
+        "湖北",
+        "四川"
+      ],
+      "sourceNotes": "中国植物志和FOC记载连翘为落叶灌木，花先叶开放，花冠黄色，花期3-4月、果期7-9月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Forsythia%20suspensa?t=z",
+      "sourceType": "iPlant/中国植物志+FOC",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/forsythia-suspensa.jpg"
+    },
+    {
+      "id": "cornus-officinalis",
+      "name": "山茱萸",
+      "aliases": [
+        "枣皮"
+      ],
+      "latinName": "Cornus officinalis Sieb. et Zucc.",
+      "family": "Cornaceae",
+      "genus": "Cornus",
+      "growthForm": "落叶乔木或灌木",
+      "categories": [
+        "观花乔木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "山西",
+        "陕西",
+        "甘肃",
+        "山东",
+        "江苏",
+        "浙江",
+        "安徽",
+        "江西",
+        "河南",
+        "湖南"
+      ],
+      "sourceNotes": "中国植物志记载山茱萸为落叶乔木或灌木，高4-10m；花先叶开放，花瓣黄色；花期3-4月，果期9-10月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Cornus%20officinalis?t=z",
+      "sourceType": "iPlant/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/cornus-officinalis.jpg"
+    },
+    {
+      "id": "hemerocallis-fulva",
+      "name": "萱草",
+      "latinName": "Hemerocallis fulva (L.) L.",
+      "family": "Asphodelaceae",
+      "genus": "Hemerocallis",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "fruitMonths": [],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "江西",
+        "湖南",
+        "湖北",
+        "四川",
+        "贵州",
+        "云南",
+        "西藏",
+        "福建",
+        "台湾",
+        "广东",
+        "广西"
+      ],
+      "sourceNotes": "Sp2000确认萱草接受学名及阿福花科萱草属；FOC记载花期6-11月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Hemerocallis%20fulva?t=focn",
+      "sourceType": "iPlant/Sp2000+FOC",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/hemerocallis-fulva.jpg"
+    },
+    {
+      "id": "euonymus-japonicus",
+      "name": "冬青卫矛",
+      "aliases": [
+        "大叶黄杨",
+        "正木"
+      ],
+      "latinName": "Euonymus japonicus Thunb.",
+      "family": "Celastraceae",
+      "genus": "Euonymus",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "绿篱"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "四川"
+      ],
+      "sourceNotes": "中国植物志正式中文名为冬青卫矛，并明确列大叶黄杨为别名；花期6-7月、果熟期9-10月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E5%86%AC%E9%9D%92%E5%8D%AB%E7%9F%9B?t=z",
+      "sourceType": "iPlant/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "华中8区全域强健适生，按常规改良种植土与排水坡度施工即可。",
+      "imagePath": "./public/assets/plants/euonymus-japonicus.jpg"
+    },
+    {
+      "id": "buxus-megistophylla",
+      "name": "大叶黄杨（黄杨属）",
+      "latinName": "Buxus megistophylla Levl.",
+      "family": "Buxaceae",
+      "genus": "Buxus",
+      "growthForm": "灌木或小乔木",
+      "categories": [
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          6,
+          7
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "贵州",
+        "广西",
+        "广东",
+        "湖南",
+        "江西"
+      ],
+      "sourceNotes": "中国植物志另有黄杨科黄杨属的正式物种大叶黄杨Buxus megistophylla Levl.，花期3-4月、果期6-7月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/%E5%A4%A7%E5%8F%B6%E9%BB%84%E6%9D%A8?t=z",
+      "sourceType": "iPlant/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/buxus-megistophylla.jpg"
+    },
+    {
+      "id": "ligustrum-lucidum",
+      "name": "女贞",
+      "latinName": "Ligustrum lucidum Aiton",
+      "family": "Oleaceae",
+      "genus": "Ligustrum",
+      "growthForm": "常绿灌木或小乔木",
+      "categories": [
+        "常绿乔木",
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果",
+        "观叶"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7
+        ],
+        "fruitMonths": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "河南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "江西",
+        "福建",
+        "广东",
+        "海南",
+        "广西",
+        "湖南",
+        "湖北",
+        "贵州",
+        "云南",
+        "四川",
+        "陕西",
+        "甘肃",
+        "西藏"
+      ],
+      "sourceNotes": "深圳植物志记载女贞为常绿灌木或小乔木，高4-8m；花期5-7月，果期7月至翌年5月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/fsz/info/Ligustrum%20lucidum",
+      "sourceType": "iPlant/深圳植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/ligustrum-lucidum.jpg"
+    },
+    {
+      "id": "cercis-chinensis",
+      "name": "紫荆",
+      "aliases": [
+        "裸枝树",
+        "紫珠"
+      ],
+      "latinName": "Cercis chinensis Bunge",
+      "family": "Fabaceae",
+      "genus": "Cercis",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          8,
+          9,
+          10
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "河北",
+        "山东",
+        "河南",
+        "陕西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "湖北",
+        "四川",
+        "贵州",
+        "云南",
+        "广东",
+        "广西"
+      ],
+      "sourceNotes": "中国植物志和FOC记载紫荆为灌木，花紫红或粉红并多簇生于老枝和主干，通常先叶开放；花期3-4月、果期8-10月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Cercis%20chinensis?t=z",
+      "sourceType": "iPlant/中国植物志+FOC",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/cercis-chinensis.jpg"
+    },
+    {
+      "id": "iris-tectorum",
+      "name": "鸢尾",
+      "aliases": [
+        "屋顶鸢尾",
+        "蓝蝴蝶",
+        "紫蝴蝶",
+        "扁竹花"
+      ],
+      "latinName": "Iris tectorum Maxim.",
+      "family": "Iridaceae",
+      "genus": "Iris",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          6,
+          7,
+          8
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "山西",
+        "安徽",
+        "江苏",
+        "浙江",
+        "福建",
+        "湖北",
+        "湖南",
+        "江西",
+        "广西",
+        "陕西",
+        "甘肃",
+        "四川",
+        "贵州",
+        "云南",
+        "西藏"
+      ],
+      "sourceNotes": "中国植物志记载鸢尾为多年生草本，花蓝紫色，花期4-5月、果期6-8月；FOC指出该物种在中国广泛栽培并已归化。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Iris%20tectorum?t=focn",
+      "sourceType": "iPlant/中国植物志+FOC",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/iris-tectorum.jpg"
+    },
+    {
+      "id": "koelreuteria-paniculata",
+      "name": "栾",
+      "aliases": [
+        "栾树",
+        "木栾",
+        "栾华",
+        "灯笼树"
+      ],
+      "latinName": "Koelreuteria paniculata Laxm.",
+      "family": "Sapindaceae",
+      "genus": "Koelreuteria",
+      "growthForm": "落叶乔木或灌木",
+      "categories": [
+        "落叶乔木",
+        "庭荫树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果",
+        "观姿观干"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "安徽",
+        "甘肃",
+        "河北",
+        "河南",
+        "辽宁",
+        "陕西",
+        "山东",
+        "四川",
+        "云南"
+      ],
+      "sourceNotes": "iPlant页面主名显示为栾，并列栾树等俗名；FOC记载落叶乔木或灌木，花淡黄色且微香，花期6-8月、果期9-10月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Koelreuteria%20paniculata?t=focn",
+      "sourceType": "iPlant/FOC+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/koelreuteria-paniculata.jpg"
+    },
+    {
+      "id": "prunus-serrulata",
+      "name": "山樱花",
+      "aliases": [
+        "樱花",
+        "野生福岛樱"
+      ],
+      "latinName": "Prunus serrulata Lindl.",
+      "family": "Rosaceae",
+      "genus": "Prunus",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "观花乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果"
+      ],
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          6,
+          7
+        ],
+        "colorMonths": []
+      },
+      "sourceDistribution": [
+        "黑龙江",
+        "河北",
+        "山东",
+        "江苏",
+        "浙江",
+        "安徽",
+        "江西",
+        "湖南",
+        "贵州"
+      ],
+      "sourceNotes": "iPlant明确提示旧组合Cerasus serrulata的正名已修订为Prunus serrulata；中国植物志原变种记载乔木高3-8m，花白色稀粉红色，花期4-5月、果期6-7月。",
+      "sourceUrl": "https://<scrubbed-url-domain>/info/Cerasus%20serrulata?t=z",
+      "sourceType": "iPlant/名称修订+中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "zone8Note": "依据《600种景观园林植物图鉴》及华中8区工程实操核验适生，栽植穴底部宜设排水层防梅雨积水。",
+      "imagePath": "./public/assets/plants/prunus-serrulata.jpg"
+    },
+    {
+      "id": "podocarpus-macrophyllus-styled",
+      "name": "特选造型罗汉松",
+      "latinName": "Podocarpus macrophyllus 'Maki'",
+      "family": "Podocarpaceae",
+      "genus": "Podocarpus",
+      "growthForm": "常绿乔木",
+      "categories": [
+        "常绿乔木",
+        "特选造型树"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "华中8区庭院主景树首选，宜植于建筑南侧背风向阳处，极端寒潮低于-8℃时新移栽苗做防风裹干，忌积水。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中8区庭院主景树首选，宜植于建筑南侧背风向阳处，极端寒潮低于-8℃时新移栽苗做防风裹干，忌积水。",
+      "sourceUrl": "https://www.iplant.cn/info/podocarpus-macrophyllus-styled",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/podocarpus-macrophyllus-styled.jpg"
+    },
+    {
+      "id": "acer-palmatum-dissectum",
+      "name": "羽毛枫",
+      "latinName": "Acer palmatum var. dissectum (Thunb.) Maxim.",
+      "family": "Sapindaceae",
+      "genus": "Acer",
+      "growthForm": "落叶小乔木",
+      "categories": [
+        "彩叶树",
+        "落叶乔木",
+        "特选造型树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9
+        ],
+        "colorMonths": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "羽状细裂叶伞形垂枝，华中8区夏季需避西晒强光（半阴或上午日照最佳），置石与水景旁点景极佳。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：羽状细裂叶伞形垂枝，华中8区夏季需避西晒强光（半阴或上午日照最佳），置石与水景旁点景极佳。",
+      "sourceUrl": "https://www.iplant.cn/info/acer-palmatum-dissectum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/acer-palmatum-dissectum.jpg"
+    },
+    {
+      "id": "triadica-sebifera",
+      "name": "乌桕",
+      "latinName": "Triadica sebifera (L.) Small",
+      "family": "Euphorbiaceae",
+      "genus": "Triadica",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          10,
+          11,
+          12
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "华中8区乡土顶级秋色叶骨架乔木，深秋红黄紫三色交织且冬宿白籽，耐湿耐瘠薄，独杆与丛生皆宜。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中8区乡土顶级秋色叶骨架乔木，深秋红黄紫三色交织且冬宿白籽，耐湿耐瘠薄，独杆与丛生皆宜。",
+      "sourceUrl": "https://www.iplant.cn/info/triadica-sebifera",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/triadica-sebifera.jpg"
+    },
+    {
+      "id": "celtis-sinensis",
+      "name": "朴树",
+      "latinName": "Celtis sinensis Pers.",
+      "family": "Cannabaceae",
+      "genus": "Celtis",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "庭荫树"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "华中过渡带核心乡土大乔木，树冠扁圆舒展、枝干苍劲，寿命长且抗逆性强，现代极简与新中式庭院骨干。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中过渡带核心乡土大乔木，树冠扁圆舒展、枝干苍劲，寿命长且抗逆性强，现代极简与新中式庭院骨干。",
+      "sourceUrl": "https://www.iplant.cn/info/celtis-sinensis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/celtis-sinensis.jpg"
+    },
+    {
+      "id": "zelkova-serrata",
+      "name": "榉树",
+      "latinName": "Zelkova serrata (Thunb.) Makino",
+      "family": "Ulmaceae",
+      "genus": "Zelkova",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树",
+        "庭荫树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4
+        ],
+        "fruitMonths": [
+          10
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "树冠花瓶状挺拔优美，秋叶褐红至橙红，寓意中举吉祥，华中8区排水良好壤土生长迅速。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：树冠花瓶状挺拔优美，秋叶褐红至橙红，寓意中举吉祥，华中8区排水良好壤土生长迅速。",
+      "sourceUrl": "https://www.iplant.cn/info/zelkova-serrata",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/zelkova-serrata.jpg"
+    },
+    {
+      "id": "ulmus-parvifolia",
+      "name": "榔榆",
+      "latinName": "Ulmus parvifolia Jacq.",
+      "family": "Ulmaceae",
+      "genus": "Ulmus",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "庭荫树",
+        "特选造型树"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          8,
+          9
+        ],
+        "fruitMonths": [
+          10,
+          11
+        ],
+        "colorMonths": [
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "树皮斑驳片状剥落极富古意，枝叶细密耐修剪，华中庭院可作自然庭荫树或云片桩景。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：树皮斑驳片状剥落极富古意，枝叶细密耐修剪，华中庭院可作自然庭荫树或云片桩景。",
+      "sourceUrl": "https://www.iplant.cn/info/ulmus-parvifolia",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/ulmus-parvifolia.jpg"
+    },
+    {
+      "id": "sapindus-mukorossi",
+      "name": "无患子",
+      "latinName": "Sapindus mukorossi Gaertn.",
+      "family": "Sapindaceae",
+      "genus": "Sapindus",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          10,
+          11
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "秋季满冠澄黄透亮，华中8区大中型庭院极佳秋色背景乔木，深根抗风。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：秋季满冠澄黄透亮，华中8区大中型庭院极佳秋色背景乔木，深根抗风。",
+      "sourceUrl": "https://www.iplant.cn/info/sapindus-mukorossi",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/sapindus-mukorossi.jpg"
+    },
+    {
+      "id": "quercus-texana",
+      "name": "娜塔栎",
+      "latinName": "Quercus texana Buckley",
+      "family": "Fagaceae",
+      "genus": "Quercus",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "华中8区表现极稳的秋冬鲜红彩叶乔木，塔状树形规整，耐水湿亦耐旱。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中8区表现极稳的秋冬鲜红彩叶乔木，塔状树形规整，耐水湿亦耐旱。",
+      "sourceUrl": "https://www.iplant.cn/info/quercus-texana",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/quercus-texana.jpg"
+    },
+    {
+      "id": "acer-truncatum",
+      "name": "元宝枫",
+      "latinName": "Acer truncatum Bunge",
+      "family": "Sapindaceae",
+      "genus": "Acer",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏"
+      ],
+      "zone8Note": "耐寒耐旱强于南方槭类，豫北至鄂北过渡带秋叶橙黄至艳红最稳品种。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：耐寒耐旱强于南方槭类，豫北至鄂北过渡带秋叶橙黄至艳红最稳品种。",
+      "sourceUrl": "https://www.iplant.cn/info/acer-truncatum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/acer-truncatum.jpg"
+    },
+    {
+      "id": "pinus-thunbergii-styled",
+      "name": "造型黑松",
+      "latinName": "Pinus thunbergii Parl.",
+      "family": "Pinaceae",
+      "genus": "Pinus",
+      "growthForm": "常绿乔木",
+      "categories": [
+        "常绿乔木",
+        "特选造型树"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "山东",
+        "河南",
+        "陕西",
+        "江苏",
+        "安徽",
+        "浙江",
+        "湖北",
+        "湖南"
+      ],
+      "zone8Note": "针叶浓绿刚劲、树皮灰黑鳞裂，耐寒优于罗汉松，华中8区日式枯山水与新中式置石主景松首选。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：针叶浓绿刚劲、树皮灰黑鳞裂，耐寒优于罗汉松，华中8区日式枯山水与新中式置石主景松首选。",
+      "sourceUrl": "https://www.iplant.cn/info/pinus-thunbergii-styled",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/pinus-thunbergii-styled.jpg"
+    },
+    {
+      "id": "cedrus-deodara",
+      "name": "雪松",
+      "latinName": "Cedrus deodara (Roxb.) G. Don",
+      "family": "Pinaceae",
+      "genus": "Cedrus",
+      "growthForm": "常绿乔木",
+      "categories": [
+        "常绿乔木"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          10,
+          11
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "大型开阔庭院障景与主景常绿针叶树，华中梅雨季须抬高地形严防根部积水。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：大型开阔庭院障景与主景常绿针叶树，华中梅雨季须抬高地形严防根部积水。",
+      "sourceUrl": "https://www.iplant.cn/info/cedrus-deodara",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/cedrus-deodara.jpg"
+    },
+    {
+      "id": "magnolia-grandiflora",
+      "name": "广玉兰",
+      "latinName": "Magnolia grandiflora L.",
+      "family": "Magnoliaceae",
+      "genus": "Magnolia",
+      "growthForm": "常绿乔木",
+      "categories": [
+        "常绿乔木",
+        "观花乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶",
+        "芳香"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "华中过渡带经典常绿阔叶大乔木，革质叶背锈色绒毛，初夏白花如荷清香。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中过渡带经典常绿阔叶大乔木，革质叶背锈色绒毛，初夏白花如荷清香。",
+      "sourceUrl": "https://www.iplant.cn/info/magnolia-grandiflora",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/magnolia-grandiflora.jpg"
+    },
+    {
+      "id": "camphora-officinarum",
+      "name": "香樟",
+      "latinName": "Camphora officinarum Nees",
+      "family": "Lauraceae",
+      "genus": "Camphora",
+      "growthForm": "常绿乔木",
+      "categories": [
+        "常绿乔木",
+        "庭荫树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "芳香",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          10,
+          11
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "华中8b区（鄂湘皖苏）主力常绿庭荫乔木；豫中北8a北缘冬季易受冻害，宜选朴树/女贞替代。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中8b区（鄂湘皖苏）主力常绿庭荫乔木；豫中北8a北缘冬季易受冻害，宜选朴树/女贞替代。",
+      "sourceUrl": "https://www.iplant.cn/info/camphora-officinarum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/camphora-officinarum.jpg"
+    },
+    {
+      "id": "yulania-soulangeana",
+      "name": "二乔玉兰",
+      "latinName": "Yulania × soulangeana (Soul.-Bod.) D. L. Fu",
+      "family": "Magnoliaceae",
+      "genus": "Yulania",
+      "growthForm": "落叶小乔木",
+      "categories": [
+        "落叶乔木",
+        "观花乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          9
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "早春先叶开花，花瓣外紫粉内纯白，肉质根忌水涝，华中庭院宜微地形浅栽。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：早春先叶开花，花瓣外紫粉内纯白，肉质根忌水涝，华中庭院宜微地形浅栽。",
+      "sourceUrl": "https://www.iplant.cn/info/yulania-soulangeana",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/yulania-soulangeana.jpg"
+    },
+    {
+      "id": "prunus-mume",
+      "name": "梅（宫粉梅）",
+      "latinName": "Prunus mume Siebold & Zucc.",
+      "family": "Rosaceae",
+      "genus": "Prunus",
+      "growthForm": "落叶小乔木",
+      "categories": [
+        "观花乔木",
+        "落叶乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          2,
+          3
+        ],
+        "fruitMonths": [
+          5,
+          6
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "华中冬季至早春灵魂观花香氛树种，疏影横斜，与白墙黛瓦或竹石相映成趣。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中冬季至早春灵魂观花香氛树种，疏影横斜，与白墙黛瓦或竹石相映成趣。",
+      "sourceUrl": "https://www.iplant.cn/info/prunus-mume",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/prunus-mume.jpg"
+    },
+    {
+      "id": "malus-halliana",
+      "name": "垂丝海棠",
+      "latinName": "Malus halliana Koehne",
+      "family": "Rosaceae",
+      "genus": "Malus",
+      "growthForm": "落叶小乔木",
+      "categories": [
+        "观花乔木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "花梗细长紫红下垂、花色粉艳柔美，较西府海棠更适应华中湿润过渡气候。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：花梗细长紫红下垂、花色粉艳柔美，较西府海棠更适应华中湿润过渡气候。",
+      "sourceUrl": "https://www.iplant.cn/info/malus-halliana",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/malus-halliana.jpg"
+    },
+    {
+      "id": "prunus-yedoensis",
+      "name": "染井吉野樱",
+      "latinName": "Prunus × yedoensis Matsum.",
+      "family": "Rosaceae",
+      "genus": "Prunus",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "观花乔木",
+        "落叶乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "武汉东湖及华中地区最经典早樱，盛花期满冠粉白如云，需阳光充足与疏松排水。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：武汉东湖及华中地区最经典早樱，盛花期满冠粉白如云，需阳光充足与疏松排水。",
+      "sourceUrl": "https://www.iplant.cn/info/prunus-yedoensis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/prunus-yedoensis.jpg"
+    },
+    {
+      "id": "prunus-cerasifera-atropurpurea",
+      "name": "紫叶李",
+      "latinName": "Prunus cerasifera 'Atropurpurea'",
+      "family": "Rosaceae",
+      "genus": "Prunus",
+      "growthForm": "落叶小乔木",
+      "categories": [
+        "彩叶树",
+        "观花乔木"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          6,
+          7
+        ],
+        "colorMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "生长期全程紫红色叶、早春粉白繁花，华中庭院色彩对比骨干亚乔。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：生长期全程紫红色叶、早春粉白繁花，华中庭院色彩对比骨干亚乔。",
+      "sourceUrl": "https://www.iplant.cn/info/prunus-cerasifera-atropurpurea",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/prunus-cerasifera-atropurpurea.jpg"
+    },
+    {
+      "id": "albizia-julibrissin",
+      "name": "合欢",
+      "latinName": "Albizia julibrissin Durazz.",
+      "family": "Fabaceae",
+      "genus": "Albizia",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "观花乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "羽状复叶昼开夜合，仲夏粉红绒球花清香飘逸，树冠轻盈不遮压小院采光。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：羽状复叶昼开夜合，仲夏粉红绒球花清香飘逸，树冠轻盈不遮压小院采光。",
+      "sourceUrl": "https://www.iplant.cn/info/albizia-julibrissin",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/albizia-julibrissin.jpg"
+    },
+    {
+      "id": "pistacia-chinensis",
+      "name": "黄连木",
+      "latinName": "Pistacia chinensis Bunge",
+      "family": "Anacardiaceae",
+      "genus": "Pistacia",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "华中乡土长寿色叶大乔木，秋叶橙红绚丽，抗旱耐贫瘠。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中乡土长寿色叶大乔木，秋叶橙红绚丽，抗旱耐贫瘠。",
+      "sourceUrl": "https://www.iplant.cn/info/pistacia-chinensis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/pistacia-chinensis.jpg"
+    },
+    {
+      "id": "eriobotrya-japonica",
+      "name": "枇杷",
+      "latinName": "Eriobotrya japonica (Thunb.) Lindl.",
+      "family": "Rosaceae",
+      "genus": "Eriobotrya",
+      "growthForm": "常绿小乔木",
+      "categories": [
+        "常绿乔木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观果",
+        "观叶",
+        "芳香"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          10,
+          11,
+          12
+        ],
+        "fruitMonths": [
+          5,
+          6
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "冬开白花清香、初夏金果满枝，大叶厚革质极具质感，华中私家庭院最实用常绿果树。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：冬开白花清香、初夏金果满枝，大叶厚革质极具质感，华中私家庭院最实用常绿果树。",
+      "sourceUrl": "https://www.iplant.cn/info/eriobotrya-japonica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/eriobotrya-japonica.jpg"
+    },
+    {
+      "id": "diospyros-kaki",
+      "name": "柿",
+      "latinName": "Diospyros kaki Thunb.",
+      "family": "Ebenaceae",
+      "genus": "Diospyros",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "庭院观果树",
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观果",
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          9,
+          10,
+          11
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "事事如意文化寓意，秋叶橙红、落叶后红柿挂枝至初冬，华中8区乡土标配观果大树。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：事事如意文化寓意，秋叶橙红、落叶后红柿挂枝至初冬，华中8区乡土标配观果大树。",
+      "sourceUrl": "https://www.iplant.cn/info/diospyros-kaki",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/diospyros-kaki.jpg"
+    },
+    {
+      "id": "morella-rubra",
+      "name": "杨梅",
+      "latinName": "Morella rubra Lour.",
+      "family": "Myricaceae",
+      "genus": "Morella",
+      "growthForm": "常绿小乔木",
+      "categories": [
+        "常绿乔木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观果",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          6
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "江苏",
+        "安徽",
+        "浙江",
+        "江西",
+        "福建",
+        "湖北",
+        "湖南",
+        "四川"
+      ],
+      "zone8Note": "树冠天生浑圆饱满如大绿球，华中南缘微酸性土壤常绿观果与遮荫兼具。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：树冠天生浑圆饱满如大绿球，华中南缘微酸性土壤常绿观果与遮荫兼具。",
+      "sourceUrl": "https://www.iplant.cn/info/morella-rubra",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/morella-rubra.jpg"
+    },
+    {
+      "id": "citrus-medica",
+      "name": "香橼（庭院胡柚）",
+      "latinName": "Citrus medica L.",
+      "family": "Rutaceae",
+      "genus": "Citrus",
+      "growthForm": "常绿小乔木",
+      "categories": [
+        "庭院观果树",
+        "常绿乔木"
+      ],
+      "ornamentalFeatures": [
+        "观果",
+        "芳香",
+        "观花"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "江苏",
+        "安徽",
+        "浙江",
+        "江西",
+        "湖北",
+        "湖南",
+        "四川"
+      ],
+      "zone8Note": "春花浓香、秋冬金黄硕果挂树经久不落，华中8区须种于南院背风暖区。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：春花浓香、秋冬金黄硕果挂树经久不落，华中8区须种于南院背风暖区。",
+      "sourceUrl": "https://www.iplant.cn/info/citrus-medica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/citrus-medica.jpg"
+    },
+    {
+      "id": "liquidambar-formosana",
+      "name": "枫香树",
+      "latinName": "Liquidambar formosana Hance",
+      "family": "Altingiaceae",
+      "genus": "Liquidambar",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          10
+        ],
+        "colorMonths": [
+          10,
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "华中本土大型红叶乔木，深秋红叶似火，较鸡爪槭耐强光耐干旱。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中本土大型红叶乔木，深秋红叶似火，较鸡爪槭耐强光耐干旱。",
+      "sourceUrl": "https://www.iplant.cn/info/liquidambar-formosana",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/liquidambar-formosana.jpg"
+    },
+    {
+      "id": "chionanthus-retusus",
+      "name": "流苏树",
+      "latinName": "Chionanthus retusus Lindl. & Paxton",
+      "family": "Oleaceae",
+      "genus": "Chionanthus",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "观花乔木",
+        "落叶乔木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观姿观干"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "浙江"
+      ],
+      "zone8Note": "暮春四月白花如覆霜雪、清香淡雅，耐寒耐旱，华中庭院高雅点景树。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：暮春四月白花如覆霜雪、清香淡雅，耐寒耐旱，华中庭院高雅点景树。",
+      "sourceUrl": "https://www.iplant.cn/info/chionanthus-retusus",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/chionanthus-retusus.jpg"
+    },
+    {
+      "id": "koelreuteria-bipinnata",
+      "name": "复羽叶栾树",
+      "latinName": "Koelreuteria bipinnata Franch.",
+      "family": "Sapindaceae",
+      "genus": "Koelreuteria",
+      "growthForm": "落叶乔木",
+      "categories": [
+        "落叶乔木",
+        "庭荫树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果",
+        "观叶"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [
+          9,
+          10,
+          11
+        ],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "夏末黄花满树、初秋粉红灯笼蒴果极为壮观，华中过渡带适应力极强。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：夏末黄花满树、初秋粉红灯笼蒴果极为壮观，华中过渡带适应力极强。",
+      "sourceUrl": "https://www.iplant.cn/info/koelreuteria-bipinnata",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/koelreuteria-bipinnata.jpg"
+    },
+    {
+      "id": "cinnamomum-japonicum",
+      "name": "天竺桂",
+      "latinName": "Cinnamomum japonicum Siebold",
+      "family": "Lauraceae",
+      "genus": "Cinnamomum",
+      "growthForm": "常绿乔木",
+      "categories": [
+        "常绿乔木"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "芳香"
+      ],
+      "borderLayer": "L5-上木骨干层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          10,
+          11
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "耐寒性优于普通香樟，叶革质亮绿具三出脉，适合华中小庭院常绿背景屏障。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：耐寒性优于普通香樟，叶革质亮绿具三出脉，适合华中小庭院常绿背景屏障。",
+      "sourceUrl": "https://www.iplant.cn/info/cinnamomum-japonicum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/cinnamomum-japonicum.jpg"
+    },
+    {
+      "id": "pittosporum-tobira",
+      "name": "海桐球",
+      "latinName": "Pittosporum tobira (Thunb.) W. T. Aiton",
+      "family": "Pittosporaceae",
+      "genus": "Pittosporum",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花",
+        "芳香"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "华中8区最皮实耐阴耐寒常绿造型球，革质浓绿叶有光泽，初夏小白花幽香。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中8区最皮实耐阴耐寒常绿造型球，革质浓绿叶有光泽，初夏小白花幽香。",
+      "sourceUrl": "https://www.iplant.cn/info/pittosporum-tobira",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/pittosporum-tobira.jpg"
+    },
+    {
+      "id": "photinia-fraseri",
+      "name": "红叶石楠球",
+      "latinName": "Photinia × fraseri Dress",
+      "family": "Rosaceae",
+      "genus": "Photinia",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "彩叶树",
+        "绿篱"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "春秋新梢亮红夺目，萌芽力极强耐重剪，华中8区围墙基础绿篱与组景大球主力。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：春秋新梢亮红夺目，萌芽力极强耐重剪，华中8区围墙基础绿篱与组景大球主力。",
+      "sourceUrl": "https://www.iplant.cn/info/photinia-fraseri",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/photinia-fraseri.jpg"
+    },
+    {
+      "id": "ligustrum-japonicum-howardii",
+      "name": "金森女贞球",
+      "latinName": "Ligustrum japonicum 'Howardii'",
+      "family": "Oleaceae",
+      "genus": "Ligustrum",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "彩叶树",
+        "绿篱"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          10
+        ],
+        "colorMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "春秋季新叶明黄灿烂，耐热抗寒，常与海桐球、红叶石楠球组成深浅色阶球组。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：春秋季新叶明黄灿烂，耐热抗寒，常与海桐球、红叶石楠球组成深浅色阶球组。",
+      "sourceUrl": "https://www.iplant.cn/info/ligustrum-japonicum-howardii",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/ligustrum-japonicum-howardii.jpg"
+    },
+    {
+      "id": "ilex-cornuta-fortunei",
+      "name": "无刺构骨球",
+      "latinName": "Ilex cornuta 'Fortunei'",
+      "family": "Aquifoliaceae",
+      "genus": "Ilex",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          10,
+          11,
+          12,
+          1
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "叶厚革质墨绿无刺（避免儿童刮伤），秋冬红果累累，新中式与现代极简高档球类首选。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：叶厚革质墨绿无刺（避免儿童刮伤），秋冬红果累累，新中式与现代极简高档球类首选。",
+      "sourceUrl": "https://www.iplant.cn/info/ilex-cornuta-fortunei",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/ilex-cornuta-fortunei.jpg"
+    },
+    {
+      "id": "ilex-crenata-convexa",
+      "name": "龟甲冬青球",
+      "latinName": "Ilex crenata 'Convexa'",
+      "family": "Aquifoliaceae",
+      "genus": "Ilex",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "山东"
+      ],
+      "zone8Note": "小叶微拱似龟甲、枝叶极密细腻，日式枯山水与新中式置石脚下点缀矮球。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：小叶微拱似龟甲、枝叶极密细腻，日式枯山水与新中式置石脚下点缀矮球。",
+      "sourceUrl": "https://www.iplant.cn/info/ilex-crenata-convexa",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/ilex-crenata-convexa.jpg"
+    },
+    {
+      "id": "buxus-sinica",
+      "name": "瓜子黄杨球",
+      "latinName": "Buxus sinica (Rehder & E. H. Wilson) M. Cheng",
+      "family": "Buxaceae",
+      "genus": "Buxus",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "绿篱"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          6,
+          7
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "寿命长、叶细密耐精细修剪，华中8区须重点做好春夏季黄杨绢野螟预防。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：寿命长、叶细密耐精细修剪，华中8区须重点做好春夏季黄杨绢野螟预防。",
+      "sourceUrl": "https://www.iplant.cn/info/buxus-sinica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/buxus-sinica.jpg"
+    },
+    {
+      "id": "loropetalum-chinense-rubrum",
+      "name": "红花檵木球",
+      "latinName": "Loropetalum chinense var. rubrum Yieh",
+      "family": "Hamamelidaceae",
+      "genus": "Loropetalum",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "花灌木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "紫红叶配玫红丝带花，华中8b区阳光充足微酸土表现极佳，8a北缘冬季需背风。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：紫红叶配玫红丝带花，华中8b区阳光充足微酸土表现极佳，8a北缘冬季需背风。",
+      "sourceUrl": "https://www.iplant.cn/info/loropetalum-chinense-rubrum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/loropetalum-chinense-rubrum.jpg"
+    },
+    {
+      "id": "ligustrum-sinense-ball",
+      "name": "小叶女贞造型球",
+      "latinName": "Ligustrum sinense Lour.",
+      "family": "Oleaceae",
+      "genus": "Ligustrum",
+      "growthForm": "半常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "特选造型树"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干",
+        "观叶"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "极耐修剪，可培育单球或三至五层云片造型树，性价比极高的中式庭院平替造型苗。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：极耐修剪，可培育单球或三至五层云片造型树，性价比极高的中式庭院平替造型苗。",
+      "sourceUrl": "https://www.iplant.cn/info/ligustrum-sinense-ball",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/ligustrum-sinense-ball.jpg"
+    },
+    {
+      "id": "camellia-sasanqua",
+      "name": "茶梅球",
+      "latinName": "Camellia sasanqua Thunb.",
+      "family": "Theaceae",
+      "genus": "Camellia",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "隆冬少花季节满球玫红繁花且花瓣散落成花毯，喜半阴微酸湿润土壤。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：隆冬少花季节满球玫红繁花且花瓣散落成花毯，喜半阴微酸湿润土壤。",
+      "sourceUrl": "https://www.iplant.cn/info/camellia-sasanqua",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/camellia-sasanqua.jpg"
+    },
+    {
+      "id": "nandina-domestica-firepower",
+      "name": "火焰南天竹",
+      "latinName": "Nandina domestica 'Fire Power'",
+      "family": "Berberidaceae",
+      "genus": "Nandina",
+      "growthForm": "常绿小灌木",
+      "categories": [
+        "灌木与球类",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "株型天然紧凑圆球免修剪，深秋至早春全株通红如火，华中冬季花境破沉闷神器。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：株型天然紧凑圆球免修剪，深秋至早春全株通红如火，华中冬季花境破沉闷神器。",
+      "sourceUrl": "https://www.iplant.cn/info/nandina-domestica-firepower",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/nandina-domestica-firepower.jpg"
+    },
+    {
+      "id": "viburnum-macrocephalum",
+      "name": "中华木绣球",
+      "latinName": "Viburnum macrocephalum Fortune",
+      "family": "Adoxaceae",
+      "genus": "Viburnum",
+      "growthForm": "落叶或半常绿灌木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观姿观干"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "四月斗大团簇绣球花由苹果绿渐变为纯白，华中8区网红庭院入口及景墙前主景花灌木。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：四月斗大团簇绣球花由苹果绿渐变为纯白，华中8区网红庭院入口及景墙前主景花灌木。",
+      "sourceUrl": "https://www.iplant.cn/info/viburnum-macrocephalum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/viburnum-macrocephalum.jpg"
+    },
+    {
+      "id": "hydrangea-macrophylla-endless",
+      "name": "无尽夏八仙花",
+      "latinName": "Hydrangea macrophylla 'Endless Summer'",
+      "family": "Hydrangeaceae",
+      "genus": "Hydrangea",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "新老枝均开花，调酸呈梦幻蓝、中性呈粉红，华中北院与东院林荫花境绝对主力。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：新老枝均开花，调酸呈梦幻蓝、中性呈粉红，华中北院与东院林荫花境绝对主力。",
+      "sourceUrl": "https://www.iplant.cn/info/hydrangea-macrophylla-endless",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/hydrangea-macrophylla-endless.jpg"
+    },
+    {
+      "id": "hydrangea-paniculata-limelight",
+      "name": "圆锥绣球（石灰灯）",
+      "latinName": "Hydrangea paniculata 'Limelight'",
+      "family": "Hydrangeaceae",
+      "genus": "Hydrangea",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "较无尽夏极耐烈日暴晒与严寒，硕大圆锥花序由青柠绿转奶白再转秋粉。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：较无尽夏极耐烈日暴晒与严寒，硕大圆锥花序由青柠绿转奶白再转秋粉。",
+      "sourceUrl": "https://www.iplant.cn/info/hydrangea-paniculata-limelight",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/hydrangea-paniculata-limelight.jpg"
+    },
+    {
+      "id": "camellia-japonica",
+      "name": "山茶",
+      "latinName": "Camellia japonica L.",
+      "family": "Theaceae",
+      "genus": "Camellia",
+      "growthForm": "常绿灌木或小乔木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "冬春重瓣红粉大花配亮绿革质叶，华中庭院宜植于半阴背风处并改良酸性腐殖土。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：冬春重瓣红粉大花配亮绿革质叶，华中庭院宜植于半阴背风处并改良酸性腐殖土。",
+      "sourceUrl": "https://www.iplant.cn/info/camellia-japonica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/camellia-japonica.jpg"
+    },
+    {
+      "id": "gardenia-jasminoides",
+      "name": "栀子",
+      "latinName": "Gardenia jasminoides J. Ellis",
+      "family": "Rubiaceae",
+      "genus": "Gardenia",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "花灌木",
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "初夏洁白花朵浓香袭人，华中8区乡土芳香常绿灌木，喜微酸肥沃湿润土。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：初夏洁白花朵浓香袭人，华中8区乡土芳香常绿灌木，喜微酸肥沃湿润土。",
+      "sourceUrl": "https://www.iplant.cn/info/gardenia-jasminoides",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/gardenia-jasminoides.jpg"
+    },
+    {
+      "id": "gardenia-jasminoides-radicans",
+      "name": "小叶栀子",
+      "latinName": "Gardenia jasminoides var. radicans Makino",
+      "family": "Rubiaceae",
+      "genus": "Gardenia",
+      "growthForm": "常绿矮灌木",
+      "categories": [
+        "花灌木",
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "株高仅20-40cm贴地致密生长，夏开小白花芬芳馥郁，极适合园路镶边与石缝栽植。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：株高仅20-40cm贴地致密生长，夏开小白花芬芳馥郁，极适合园路镶边与石缝栽植。",
+      "sourceUrl": "https://www.iplant.cn/info/gardenia-jasminoides-radicans",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/gardenia-jasminoides-radicans.jpg"
+    },
+    {
+      "id": "rhododendron-pulchrum",
+      "name": "锦绣杜鹃（毛鹃）",
+      "latinName": "Rhododendron × pulchrum Sweet",
+      "family": "Ericaceae",
+      "genus": "Rhododendron",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "花灌木",
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "暮春繁花似锦，华中地区栽植须混入松针泥炭保持pH 5.5-6.5并忌碱性回填土。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：暮春繁花似锦，华中地区栽植须混入松针泥炭保持pH 5.5-6.5并忌碱性回填土。",
+      "sourceUrl": "https://www.iplant.cn/info/rhododendron-pulchrum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/rhododendron-pulchrum.jpg"
+    },
+    {
+      "id": "aucuba-japonica-variegata",
+      "name": "洒金桃叶珊瑚",
+      "latinName": "Aucuba japonica 'Variegata'",
+      "family": "Garryaceae",
+      "genus": "Aucuba",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          11,
+          12,
+          1
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "浓绿革质大叶布满金黄星斑，极耐建筑北侧全阴环境，点亮幽暗天井角落。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：浓绿革质大叶布满金黄星斑，极耐建筑北侧全阴环境，点亮幽暗天井角落。",
+      "sourceUrl": "https://www.iplant.cn/info/aucuba-japonica-variegata",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/aucuba-japonica-variegata.jpg"
+    },
+    {
+      "id": "fatsia-japonica",
+      "name": "八角金盘",
+      "latinName": "Fatsia japonica (Thunb.) Decne. & Planch.",
+      "family": "Araliaceae",
+      "genus": "Fatsia",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类",
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花",
+        "观果"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          10,
+          11
+        ],
+        "fruitMonths": [
+          3,
+          4
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "掌状大裂叶极富热带与现代感，华中8区北向背阴廊下及竹石旁耐阴常绿首选。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：掌状大裂叶极富热带与现代感，华中8区北向背阴廊下及竹石旁耐阴常绿首选。",
+      "sourceUrl": "https://www.iplant.cn/info/fatsia-japonica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/fatsia-japonica.jpg"
+    },
+    {
+      "id": "mahonia-bealei",
+      "name": "阔叶十大功劳",
+      "latinName": "Mahonia bealei (Fortune) Carrière",
+      "family": "Berberidaceae",
+      "genus": "Mahonia",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花",
+        "观果"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          9,
+          10,
+          11
+        ],
+        "fruitMonths": [
+          3,
+          4,
+          5
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "硬革质奇数羽状复叶线条刚劲，秋开黄花春结蓝紫粉霜果，耐阴耐寒。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：硬革质奇数羽状复叶线条刚劲，秋开黄花春结蓝紫粉霜果，耐阴耐寒。",
+      "sourceUrl": "https://www.iplant.cn/info/mahonia-bealei",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/mahonia-bealei.jpg"
+    },
+    {
+      "id": "hypericum-monogynum",
+      "name": "金丝桃",
+      "latinName": "Hypericum monogynum L.",
+      "family": "Hypericaceae",
+      "genus": "Hypericum",
+      "growthForm": "半常绿小灌木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7
+        ],
+        "fruitMonths": [
+          8,
+          9
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "仲夏明黄五瓣花配纤长金丝雄蕊，耐半阴耐湿，水岸与林缘镶边佳品。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：仲夏明黄五瓣花配纤长金丝雄蕊，耐半阴耐湿，水岸与林缘镶边佳品。",
+      "sourceUrl": "https://www.iplant.cn/info/hypericum-monogynum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/hypericum-monogynum.jpg"
+    },
+    {
+      "id": "spiraea-thunbergii",
+      "name": "喷雪花（珍珠绣线菊）",
+      "latinName": "Spiraea thunbergii Siebold ex Blume",
+      "family": "Rosaceae",
+      "genus": "Spiraea",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "早春柔枝披拂满条纯白碎花如积雪，秋叶转为橘红，自然式花境骨架灌木。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：早春柔枝披拂满条纯白碎花如积雪，秋叶转为橘红，自然式花境骨架灌木。",
+      "sourceUrl": "https://www.iplant.cn/info/spiraea-thunbergii",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/spiraea-thunbergii.jpg"
+    },
+    {
+      "id": "spiraea-japonica-goldflame",
+      "name": "金焰绣线菊",
+      "latinName": "Spiraea japonica 'Goldflame'",
+      "family": "Rosaceae",
+      "genus": "Spiraea",
+      "growthForm": "落叶小灌木",
+      "categories": [
+        "花灌木",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "春叶橙红转金黄、夏开粉红伞房花序、秋叶铜红，极耐寒耐修剪。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：春叶橙红转金黄、夏开粉红伞房花序、秋叶铜红，极耐寒耐修剪。",
+      "sourceUrl": "https://www.iplant.cn/info/spiraea-japonica-goldflame",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/spiraea-japonica-goldflame.jpg"
+    },
+    {
+      "id": "weigela-florida",
+      "name": "锦带花",
+      "latinName": "Weigela florida (Bunge) A. DC.",
+      "family": "Caprifoliaceae",
+      "genus": "Weigela",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5,
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "暮春钟状粉红花朵密布枝条，皮实强健耐寒耐旱。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：暮春钟状粉红花朵密布枝条，皮实强健耐寒耐旱。",
+      "sourceUrl": "https://www.iplant.cn/info/weigela-florida",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/weigela-florida.jpg"
+    },
+    {
+      "id": "callicarpa-bodinieri",
+      "name": "紫珠",
+      "latinName": "Callicarpa bodinieri H. Lév.",
+      "family": "Lamiaceae",
+      "genus": "Callicarpa",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观果",
+        "观花"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7
+        ],
+        "fruitMonths": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "秋冬枝头结满亮紫色金属光泽浆果且经冬不落，华中乡土鸟嗜生态观果灌木。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：秋冬枝头结满亮紫色金属光泽浆果且经冬不落，华中乡土鸟嗜生态观果灌木。",
+      "sourceUrl": "https://www.iplant.cn/info/callicarpa-bodinieri",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/callicarpa-bodinieri.jpg"
+    },
+    {
+      "id": "chaenomeles-speciosa",
+      "name": "贴梗海棠",
+      "latinName": "Chaenomeles speciosa (Sweet) Nakai",
+      "family": "Rosaceae",
+      "genus": "Chaenomeles",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "庭院观果树"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观果"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "早春猩红或粉白花朵紧贴老枝绽放，秋结芳香木瓜果。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：早春猩红或粉白花朵紧贴老枝绽放，秋结芳香木瓜果。",
+      "sourceUrl": "https://www.iplant.cn/info/chaenomeles-speciosa",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/chaenomeles-speciosa.jpg"
+    },
+    {
+      "id": "hibiscus-mutabilis",
+      "name": "木芙蓉",
+      "latinName": "Hibiscus mutabilis L.",
+      "family": "Malvaceae",
+      "genus": "Hibiscus",
+      "growthForm": "落叶灌木或小乔木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          9,
+          10,
+          11
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "深秋百花凋零时盛开碗大粉白变色花朵，临水栽植形成芙蓉照水意境。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：深秋百花凋零时盛开碗大粉白变色花朵，临水栽植形成芙蓉照水意境。",
+      "sourceUrl": "https://www.iplant.cn/info/hibiscus-mutabilis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/hibiscus-mutabilis.jpg"
+    },
+    {
+      "id": "hibiscus-syriacus",
+      "name": "木槿",
+      "latinName": "Hibiscus syriacus L.",
+      "family": "Malvaceae",
+      "genus": "Hibiscus",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木",
+        "绿篱"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "夏秋连续百日朝开暮落，极耐修剪，可作生态开花绿篱。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：夏秋连续百日朝开暮落，极耐修剪，可作生态开花绿篱。",
+      "sourceUrl": "https://www.iplant.cn/info/hibiscus-syriacus",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/hibiscus-syriacus.jpg"
+    },
+    {
+      "id": "rosa-xanthina",
+      "name": "黄刺玫",
+      "latinName": "Rosa xanthina Lindl.",
+      "family": "Rosaceae",
+      "genus": "Rosa",
+      "growthForm": "落叶灌木",
+      "categories": [
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          7,
+          8
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏"
+      ],
+      "zone8Note": "春末满枝明黄重瓣花朵，极耐寒耐旱少病虫，豫中北至关中庭院省心灌木。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：春末满枝明黄重瓣花朵，极耐寒耐旱少病虫，豫中北至关中庭院省心灌木。",
+      "sourceUrl": "https://www.iplant.cn/info/rosa-xanthina",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/rosa-xanthina.jpg"
+    },
+    {
+      "id": "elaegnus-pungens",
+      "name": "胡颓子球",
+      "latinName": "Elaeagnus pungens Thunb.",
+      "family": "Elaeagnaceae",
+      "genus": "Elaeagnus",
+      "growthForm": "常绿灌木",
+      "categories": [
+        "灌木与球类"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果",
+        "芳香"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          10,
+          11
+        ],
+        "fruitMonths": [
+          4,
+          5
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "叶背银白褐鳞斑熠熠生辉，秋花浓香春结红果，极耐阴耐瘠薄。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：叶背银白褐鳞斑熠熠生辉，秋花浓香春结红果，极耐阴耐瘠薄。",
+      "sourceUrl": "https://www.iplant.cn/info/elaegnus-pungens",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/elaegnus-pungens.jpg"
+    },
+    {
+      "id": "viburnum-odoratissimum",
+      "name": "珊瑚树（法国冬青）",
+      "latinName": "Viburnum odoratissimum Ker Gawl.",
+      "family": "Adoxaceae",
+      "genus": "Viburnum",
+      "growthForm": "常绿灌木或小乔木",
+      "categories": [
+        "灌木与球类",
+        "绿篱"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观果"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [
+          8,
+          9
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "叶片宽厚油亮隔音防尘，华中庭院围墙高绿篱障景首选。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：叶片宽厚油亮隔音防尘，华中庭院围墙高绿篱障景首选。",
+      "sourceUrl": "https://www.iplant.cn/info/viburnum-odoratissimum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/viburnum-odoratissimum.jpg"
+    },
+    {
+      "id": "bambusa-multiplex",
+      "name": "孝顺竹（凤尾竹）",
+      "latinName": "Bambusa multiplex (Lour.) Raeusch. ex Schult.",
+      "family": "Poaceae",
+      "genus": "Bambusa",
+      "growthForm": "丛生竹",
+      "categories": [
+        "竹类"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "合轴丛生不乱窜根（免做深隔根板），枝叶细密潇洒，华中8区私家庭院最安全竹种。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：合轴丛生不乱窜根（免做深隔根板），枝叶细密潇洒，华中8区私家庭院最安全竹种。",
+      "sourceUrl": "https://www.iplant.cn/info/bambusa-multiplex",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/bambusa-multiplex.jpg"
+    },
+    {
+      "id": "phyllostachys-nigra",
+      "name": "紫竹",
+      "latinName": "Phyllostachys nigra (Lodd. ex Lindl.) Munro",
+      "family": "Poaceae",
+      "genus": "Phyllostachys",
+      "growthForm": "散生竹",
+      "categories": [
+        "竹类"
+      ],
+      "ornamentalFeatures": [
+        "观姿观干",
+        "观叶"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "二年生竹竿转为紫黑发亮，新中式白墙前写意背景，散生竹施工必设50cm深HDPE隔根板。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：二年生竹竿转为紫黑发亮，新中式白墙前写意背景，散生竹施工必设50cm深HDPE隔根板。",
+      "sourceUrl": "https://www.iplant.cn/info/phyllostachys-nigra",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/phyllostachys-nigra.jpg"
+    },
+    {
+      "id": "trachelospermum-jasminoides",
+      "name": "络石（风车茉莉）",
+      "latinName": "Trachelospermum jasminoides (Lindl.) Lem.",
+      "family": "Apocynaceae",
+      "genus": "Trachelospermum",
+      "growthForm": "常绿藤本",
+      "categories": [
+        "藤本",
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观叶"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5,
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "华中8区围墙网格攀援封神植物：四季常绿、初夏万千白色风车小花香气盈院，无蚊虫少落叶。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中8区围墙网格攀援封神植物：四季常绿、初夏万千白色风车小花香气盈院，无蚊虫少落叶。",
+      "sourceUrl": "https://www.iplant.cn/info/trachelospermum-jasminoides",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/trachelospermum-jasminoides.jpg"
+    },
+    {
+      "id": "wisteria-sinensis",
+      "name": "紫藤",
+      "latinName": "Wisteria sinensis (Sims) DC.",
+      "family": "Fabaceae",
+      "genus": "Wisteria",
+      "growthForm": "落叶木质藤本",
+      "categories": [
+        "藤本"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香",
+        "观姿观干"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "暮春紫色长穗花序如瀑布垂挂，缠绕力极强，廊架须采用钢构或加粗实木梁承重。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：暮春紫色长穗花序如瀑布垂挂，缠绕力极强，廊架须采用钢构或加粗实木梁承重。",
+      "sourceUrl": "https://www.iplant.cn/info/wisteria-sinensis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/wisteria-sinensis.jpg"
+    },
+    {
+      "id": "clematis-florida",
+      "name": "铁线莲",
+      "latinName": "Clematis florida Thunb.",
+      "family": "Ranunculaceae",
+      "genus": "Clematis",
+      "growthForm": "多年生藤本",
+      "categories": [
+        "藤本",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5,
+          6,
+          9
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "藤本皇后，华中栽植遵循‘头阳脚阴’原则（根颈部用矮宿根遮阴降温、上部攀架受光）。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：藤本皇后，华中栽植遵循‘头阳脚阴’原则（根颈部用矮宿根遮阴降温、上部攀架受光）。",
+      "sourceUrl": "https://www.iplant.cn/info/clematis-florida",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/clematis-florida.jpg"
+    },
+    {
+      "id": "rosa-banksiae",
+      "name": "木香花",
+      "latinName": "Rosa banksiae R. Br.",
+      "family": "Rosaceae",
+      "genus": "Rosa",
+      "growthForm": "常绿或半常绿攀援灌木",
+      "categories": [
+        "藤本",
+        "花灌木"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "枝条无刺柔顺，暮春黄白重瓣小花汇聚成花海瀑布且甜香浓郁，拱门与院墙覆绿绝配。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：枝条无刺柔顺，暮春黄白重瓣小花汇聚成花海瀑布且甜香浓郁，拱门与院墙覆绿绝配。",
+      "sourceUrl": "https://www.iplant.cn/info/rosa-banksiae",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/rosa-banksiae.jpg"
+    },
+    {
+      "id": "heuchera-micrantha",
+      "name": "矾根（彩叶系列）",
+      "latinName": "Heuchera micrantha Douglas ex Lindl.",
+      "family": "Saxifragaceae",
+      "genus": "Heuchera",
+      "growthForm": "多年生草本",
+      "categories": [
+        "阴生宿根",
+        "花境·填充",
+        "彩叶树"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "焦糖/巴黎/黑珍珠等丰富叶色四季不落，华中度夏严禁午后暴晒与积水，宜植于树荫东/北侧透水基质。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：焦糖/巴黎/黑珍珠等丰富叶色四季不落，华中度夏严禁午后暴晒与积水，宜植于树荫东/北侧透水基质。",
+      "sourceUrl": "https://www.iplant.cn/info/heuchera-micrantha",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/heuchera-micrantha.jpg"
+    },
+    {
+      "id": "hosta-sieboldiana",
+      "name": "花叶玉簪（蓝叶玉簪）",
+      "latinName": "Hosta sieboldiana (Hook.) Engl.",
+      "family": "Asparagaceae",
+      "genus": "Hosta",
+      "growthForm": "多年生草本",
+      "categories": [
+        "阴生宿根",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "宽阔心形叶带金边或粉蓝霜色，极耐寒耐阴，华中林下与建筑北向花境前景压边基石。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：宽阔心形叶带金边或粉蓝霜色，极耐寒耐阴，华中林下与建筑北向花境前景压边基石。",
+      "sourceUrl": "https://www.iplant.cn/info/hosta-sieboldiana",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/hosta-sieboldiana.jpg"
+    },
+    {
+      "id": "astilbe-chinensis",
+      "name": "落新妇",
+      "latinName": "Astilbe chinensis (Maxim.) Franch. & Sav.",
+      "family": "Saxifragaceae",
+      "genus": "Astilbe",
+      "growthForm": "多年生草本",
+      "categories": [
+        "阴生宿根",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "粉紫羽状绒毛圆锥花序极具雾感，耐阴喜湿，填补林荫花境夏季直立线条空白。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：粉紫羽状绒毛圆锥花序极具雾感，耐阴喜湿，填补林荫花境夏季直立线条空白。",
+      "sourceUrl": "https://www.iplant.cn/info/astilbe-chinensis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/astilbe-chinensis.jpg"
+    },
+    {
+      "id": "salvia-nemorosa",
+      "name": "林荫鼠尾草",
+      "latinName": "Salvia nemorosa L.",
+      "family": "Lamiaceae",
+      "genus": "Salvia",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "紧凑直立蓝紫花穗，花后及时剪除残穗可在华中秋凉二次盛放，耐寒耐旱。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：紧凑直立蓝紫花穗，花后及时剪除残穗可在华中秋凉二次盛放，耐寒耐旱。",
+      "sourceUrl": "https://www.iplant.cn/info/salvia-nemorosa",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/salvia-nemorosa.jpg"
+    },
+    {
+      "id": "salvia-leucantha",
+      "name": "墨西哥鼠尾草",
+      "latinName": "Salvia leucantha Cav.",
+      "family": "Lamiaceae",
+      "genus": "Salvia",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          9,
+          10,
+          11
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "秋季紫丝绒般长花序摇曳生姿，华中8b区露地宿根越冬，8a北缘冬季覆松鳞护根。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：秋季紫丝绒般长花序摇曳生姿，华中8b区露地宿根越冬，8a北缘冬季覆松鳞护根。",
+      "sourceUrl": "https://www.iplant.cn/info/salvia-leucantha",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/salvia-leucantha.jpg"
+    },
+    {
+      "id": "echinacea-purpurea",
+      "name": "松果菊",
+      "latinName": "Echinacea purpurea (L.) Moench",
+      "family": "Asteraceae",
+      "genus": "Echinacea",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "极耐华中酷暑高温与干旱的阳生花境主力，紫粉舌状瓣配凸起球状花心，冬宿果序亦有野趣。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：极耐华中酷暑高温与干旱的阳生花境主力，紫粉舌状瓣配凸起球状花心，冬宿果序亦有野趣。",
+      "sourceUrl": "https://www.iplant.cn/info/echinacea-purpurea",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/echinacea-purpurea.jpg"
+    },
+    {
+      "id": "leucanthemum-superbum",
+      "name": "大滨菊",
+      "latinName": "Leucanthemum × superbum (J. W. Ingram) D. H. Kent",
+      "family": "Asteraceae",
+      "genus": "Leucanthemum",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "纯净白瓣黄心雏菊大花，提亮整条花境明度，与蓝紫鼠尾草搭档最经典。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：纯净白瓣黄心雏菊大花，提亮整条花境明度，与蓝紫鼠尾草搭档最经典。",
+      "sourceUrl": "https://www.iplant.cn/info/leucanthemum-superbum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/leucanthemum-superbum.jpg"
+    },
+    {
+      "id": "coreopsis-grandiflora",
+      "name": "大花金鸡菊",
+      "latinName": "Coreopsis grandiflora Hogg ex Sweet",
+      "family": "Asteraceae",
+      "genus": "Coreopsis",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "超长花期金黄花海，耐贫瘠粗放管理。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：超长花期金黄花海，耐贫瘠粗放管理。",
+      "sourceUrl": "https://www.iplant.cn/info/coreopsis-grandiflora",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/coreopsis-grandiflora.jpg"
+    },
+    {
+      "id": "rudbeckia-hirta",
+      "name": "黑心菊",
+      "latinName": "Rudbeckia hirta L.",
+      "family": "Asteraceae",
+      "genus": "Rudbeckia",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "金黄花瓣簇拥深褐球心，盛夏至初秋抗晒主力。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：金黄花瓣簇拥深褐球心，盛夏至初秋抗晒主力。",
+      "sourceUrl": "https://www.iplant.cn/info/rudbeckia-hirta",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/rudbeckia-hirta.jpg"
+    },
+    {
+      "id": "phlox-subulata",
+      "name": "丛生福禄考（芝樱）",
+      "latinName": "Phlox subulata L.",
+      "family": "Polemoniaceae",
+      "genus": "Phlox",
+      "growthForm": "多年生常绿草本",
+      "categories": [
+        "地被草本",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          3,
+          4,
+          5
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "暮春开成密不透风的粉紫花毯，极适合岩石园挡墙垂挂与坡地镶边。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：暮春开成密不透风的粉紫花毯，极适合岩石园挡墙垂挂与坡地镶边。",
+      "sourceUrl": "https://www.iplant.cn/info/phlox-subulata",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/phlox-subulata.jpg"
+    },
+    {
+      "id": "agapanthus-africanus",
+      "name": "百子莲",
+      "latinName": "Agapanthus africanus (L.) Hoffmanns.",
+      "family": "Amaryllidaceae",
+      "genus": "Agapanthus",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "高挑花葶托起蓝紫色伞形花球极具现代雕塑感，华中8a区冬季需厚覆松鳞防冻。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：高挑花葶托起蓝紫色伞形花球极具现代雕塑感，华中8a区冬季需厚覆松鳞防冻。",
+      "sourceUrl": "https://www.iplant.cn/info/agapanthus-africanus",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/agapanthus-africanus.jpg"
+    },
+    {
+      "id": "hemerocallis-stella",
+      "name": "金娃娃萱草",
+      "latinName": "Hemerocallis 'Stella de Oro'",
+      "family": "Asphodelaceae",
+      "genus": "Hemerocallis",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "矮生连续复花品种，5-10月金黄喇叭花不断，极耐寒耐旱。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：矮生连续复花品种，5-10月金黄喇叭花不断，极耐寒耐旱。",
+      "sourceUrl": "https://www.iplant.cn/info/hemerocallis-stella",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/hemerocallis-stella.jpg"
+    },
+    {
+      "id": "iris-sibirica",
+      "name": "西伯利亚鸢尾",
+      "latinName": "Iris sibirica L.",
+      "family": "Iridaceae",
+      "genus": "Iris",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5,
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "叶丛挺拔似观赏草，初夏蓝紫蝶形花清丽脱俗，水岸与旱溪边缘俱佳。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：叶丛挺拔似观赏草，初夏蓝紫蝶形花清丽脱俗，水岸与旱溪边缘俱佳。",
+      "sourceUrl": "https://www.iplant.cn/info/iris-sibirica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/iris-sibirica.jpg"
+    },
+    {
+      "id": "iris-germanica",
+      "name": "德国鸢尾",
+      "latinName": "Iris × germanica L.",
+      "family": "Iridaceae",
+      "genus": "Iris",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "彩虹般大型丝绒花朵，肉质根状茎须浅栽于向阳排水处防梅雨腐烂。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：彩虹般大型丝绒花朵，肉质根状茎须浅栽于向阳排水处防梅雨腐烂。",
+      "sourceUrl": "https://www.iplant.cn/info/iris-germanica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/iris-germanica.jpg"
+    },
+    {
+      "id": "verbena-bonariensis",
+      "name": "柳叶马鞭草",
+      "latinName": "Verbena bonariensis L.",
+      "family": "Verbenaceae",
+      "genus": "Verbena",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "纤细硬挺花茎穿透中层植物，在1.2m高空形成梦幻紫色空气感花雾。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：纤细硬挺花茎穿透中层植物，在1.2m高空形成梦幻紫色空气感花雾。",
+      "sourceUrl": "https://www.iplant.cn/info/verbena-bonariensis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/verbena-bonariensis.jpg"
+    },
+    {
+      "id": "oenothera-lindheimeri",
+      "name": "山桃草（千鸟花）",
+      "latinName": "Oenothera lindheimeri (Engelm. & A. Gray) W. L. Wagner & Hoch",
+      "family": "Onagraceae",
+      "genus": "Oenothera",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "细长柔枝上粉白小花如群蝶飞舞，柔化硬质铺装边界极佳。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：细长柔枝上粉白小花如群蝶飞舞，柔化硬质铺装边界极佳。",
+      "sourceUrl": "https://www.iplant.cn/info/oenothera-lindheimeri",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/oenothera-lindheimeri.jpg"
+    },
+    {
+      "id": "nepeta-faassenii",
+      "name": "荆芥（猫薄荷）",
+      "latinName": "Nepeta × faassenii Bergmans ex Stearn",
+      "family": "Lamiaceae",
+      "genus": "Nepeta",
+      "growthForm": "多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "芳香"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "灰绿芳香叶配淡紫蓝花浪，自然外溢柔化园路石阶边缘，花期长达半年。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：灰绿芳香叶配淡紫蓝花浪，自然外溢柔化园路石阶边缘，花期长达半年。",
+      "sourceUrl": "https://www.iplant.cn/info/nepeta-faassenii",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/nepeta-faassenii.jpg"
+    },
+    {
+      "id": "digitalis-purpurea",
+      "name": "毛地黄",
+      "latinName": "Digitalis purpurea L.",
+      "family": "Plantaginaceae",
+      "genus": "Digitalis",
+      "growthForm": "二年生或多年生草本",
+      "categories": [
+        "宿根花卉",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5,
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "高大钟状斑点花序极具英式自然花园垂直戏剧感，耐半阴。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：高大钟状斑点花序极具英式自然花园垂直戏剧感，耐半阴。",
+      "sourceUrl": "https://www.iplant.cn/info/digitalis-purpurea",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/digitalis-purpurea.jpg"
+    },
+    {
+      "id": "farfugium-japonicum",
+      "name": "大吴风草",
+      "latinName": "Farfugium japonicum (L.) Kitam.",
+      "family": "Asteraceae",
+      "genus": "Farfugium",
+      "growthForm": "多年生常绿草本",
+      "categories": [
+        "阴生宿根",
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          10,
+          11,
+          12
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "莲座状墨绿亮革质圆肾形大叶，深秋幽暗林下抽出灿烂黄菊花，新中式阴院绝配。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：莲座状墨绿亮革质圆肾形大叶，深秋幽暗林下抽出灿烂黄菊花，新中式阴院绝配。",
+      "sourceUrl": "https://www.iplant.cn/info/farfugium-japonicum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/farfugium-japonicum.jpg"
+    },
+    {
+      "id": "acorus-gramineus",
+      "name": "金钱菖蒲（石菖蒲）",
+      "latinName": "Acorus gramineus Sol. ex Aiton",
+      "family": "Acoraceae",
+      "genus": "Acorus",
+      "growthForm": "多年生常绿草本",
+      "categories": [
+        "阴生宿根",
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "芳香"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "翠绿剑叶芳香隽永，置石缝隙、蹲踞水钵旁及阴湿溪涧点缀充满文人雅意。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：翠绿剑叶芳香隽永，置石缝隙、蹲踞水钵旁及阴湿溪涧点缀充满文人雅意。",
+      "sourceUrl": "https://www.iplant.cn/info/acorus-gramineus",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/acorus-gramineus.jpg"
+    },
+    {
+      "id": "cyrtomium-fortunei",
+      "name": "贯众蕨",
+      "latinName": "Cyrtomium fortunei J. Sm.",
+      "family": "Dryopteridaceae",
+      "genus": "Cyrtomium",
+      "growthForm": "多年生常绿蕨类",
+      "categories": [
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江",
+        "四川"
+      ],
+      "zone8Note": "华中8区露天越冬最稳的本土常绿羽状蕨类，天井北墙根与假山阴面必备。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中8区露天越冬最稳的本土常绿羽状蕨类，天井北墙根与假山阴面必备。",
+      "sourceUrl": "https://www.iplant.cn/info/cyrtomium-fortunei",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/cyrtomium-fortunei.jpg"
+    },
+    {
+      "id": "nephrolepis-cordifolia",
+      "name": "肾蕨",
+      "latinName": "Nephrolepis cordifolia (L.) C. Presl",
+      "family": "Nephrolepidaceae",
+      "genus": "Nephrolepis",
+      "growthForm": "多年生常绿蕨类",
+      "categories": [
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "江苏",
+        "安徽",
+        "浙江",
+        "江西",
+        "福建",
+        "湖北",
+        "湖南",
+        "四川"
+      ],
+      "zone8Note": "羽叶浓密翠绿直立披拂，华中8b区背风阴湿墙角地被成景快。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：羽叶浓密翠绿直立披拂，华中8b区背风阴湿墙角地被成景快。",
+      "sourceUrl": "https://www.iplant.cn/info/nephrolepis-cordifolia",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/nephrolepis-cordifolia.jpg"
+    },
+    {
+      "id": "sedum-lineare",
+      "name": "佛甲草",
+      "latinName": "Sedum lineare Thunb.",
+      "family": "Crassulaceae",
+      "genus": "Sedum",
+      "growthForm": "多年生肉质草本",
+      "categories": [
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观花"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "极耐薄土干旱，阳光房顶绿及砾石汀步缝隙生态覆绿优选。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：极耐薄土干旱，阳光房顶绿及砾石汀步缝隙生态覆绿优选。",
+      "sourceUrl": "https://www.iplant.cn/info/sedum-lineare",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/sedum-lineare.jpg"
+    },
+    {
+      "id": "liriope-muscari",
+      "name": "阔叶麦冬",
+      "latinName": "Liriope muscari (Decne.) L. H. Bailey",
+      "family": "Asparagaceae",
+      "genus": "Liriope",
+      "growthForm": "多年生常绿草本",
+      "categories": [
+        "地被草本",
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [
+          10,
+          11
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "夏秋抽出挺立紫蓝色风信子状花序，四季常绿免修剪林下地被。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：夏秋抽出挺立紫蓝色风信子状花序，四季常绿免修剪林下地被。",
+      "sourceUrl": "https://www.iplant.cn/info/liriope-muscari",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/liriope-muscari.jpg"
+    },
+    {
+      "id": "ophiopogon-japonicus-nanus",
+      "name": "矮麦冬（玉龙草）",
+      "latinName": "Ophiopogon japonicus 'Nanus'",
+      "family": "Asparagaceae",
+      "genus": "Ophiopogon",
+      "growthForm": "多年生常绿草本",
+      "categories": [
+        "地被草本",
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "株高仅5-8cm极矮极密墨绿不倒伏，免割草且耐阴耐踏，汀步嵌草与枯山水绿岛王牌。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：株高仅5-8cm极矮极密墨绿不倒伏，免割草且耐阴耐踏，汀步嵌草与枯山水绿岛王牌。",
+      "sourceUrl": "https://www.iplant.cn/info/ophiopogon-japonicus-nanus",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/ophiopogon-japonicus-nanus.jpg"
+    },
+    {
+      "id": "miscanthus-sinensis-gracillimus",
+      "name": "细叶芒",
+      "latinName": "Miscanthus sinensis 'Gracillimus'",
+      "family": "Poaceae",
+      "genus": "Miscanthus",
+      "growthForm": "多年生草本",
+      "categories": [
+        "观赏草",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          10,
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "叶片纤细如银丝喷泉，秋抽铜红羽穗冬季金黄宿存，现代庭院风动景观灵魂。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：叶片纤细如银丝喷泉，秋抽铜红羽穗冬季金黄宿存，现代庭院风动景观灵魂。",
+      "sourceUrl": "https://www.iplant.cn/info/miscanthus-sinensis-gracillimus",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/miscanthus-sinensis-gracillimus.jpg"
+    },
+    {
+      "id": "miscanthus-sinensis-zebrinus",
+      "name": "斑叶芒",
+      "latinName": "Miscanthus sinensis 'Zebrinus'",
+      "family": "Poaceae",
+      "genus": "Miscanthus",
+      "growthForm": "多年生草本",
+      "categories": [
+        "观赏草",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观叶",
+        "观姿观干"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "绿叶横嵌金黄斑纹极具现代时尚感，株高可达1.4-1.8m作花境通透背景。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：绿叶横嵌金黄斑纹极具现代时尚感，株高可达1.4-1.8m作花境通透背景。",
+      "sourceUrl": "https://www.iplant.cn/info/miscanthus-sinensis-zebrinus",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/miscanthus-sinensis-zebrinus.jpg"
+    },
+    {
+      "id": "cenchrus-alopecuroides",
+      "name": "小兔狼尾草",
+      "latinName": "Cenchrus alopecuroides 'Hameln'",
+      "family": "Poaceae",
+      "genus": "Cenchrus",
+      "growthForm": "多年生草本",
+      "categories": [
+        "观赏草",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "矮生紧凑株高40-60cm，夏秋毛茸茸米白花穗在逆光下熠熠生辉。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：矮生紧凑株高40-60cm，夏秋毛茸茸米白花穗在逆光下熠熠生辉。",
+      "sourceUrl": "https://www.iplant.cn/info/cenchrus-alopecuroides",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/cenchrus-alopecuroides.jpg"
+    },
+    {
+      "id": "muhlenbergia-capillaris",
+      "name": "粉黛乱子草",
+      "latinName": "Muhlenbergia capillaris (Lam.) Trin.",
+      "family": "Poaceae",
+      "genus": "Muhlenbergia",
+      "growthForm": "多年生草本",
+      "categories": [
+        "观赏草",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观姿观干"
+      ],
+      "borderLayer": "L3-花境中景层",
+      "phenology": {
+        "flowerMonths": [
+          9,
+          10,
+          11
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          9,
+          10,
+          11
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "金秋成片绽放如粉色云雾仙境，极耐瘠薄干旱，忌涝。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：金秋成片绽放如粉色云雾仙境，极耐瘠薄干旱，忌涝。",
+      "sourceUrl": "https://www.iplant.cn/info/muhlenbergia-capillaris",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/muhlenbergia-capillaris.jpg"
+    },
+    {
+      "id": "cortaderia-selloana-pumila",
+      "name": "矮蒲苇",
+      "latinName": "Cortaderia selloana 'Pumila'",
+      "family": "Poaceae",
+      "genus": "Cortaderia",
+      "growthForm": "多年生草本",
+      "categories": [
+        "观赏草",
+        "花境·主调"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观姿观干"
+      ],
+      "borderLayer": "L4-背景骨架层",
+      "phenology": {
+        "flowerMonths": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          10,
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西"
+      ],
+      "zone8Note": "大型银白羽毛状花穗挺立至寒冬，花境转角及水岸背景气场十足。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：大型银白羽毛状花穗挺立至寒冬，花境转角及水岸背景气场十足。",
+      "sourceUrl": "https://www.iplant.cn/info/cortaderia-selloana-pumila",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/cortaderia-selloana-pumila.jpg"
+    },
+    {
+      "id": "festuca-glauca",
+      "name": "蓝羊茅",
+      "latinName": "Festuca glauca Vill.",
+      "family": "Poaceae",
+      "genus": "Festuca",
+      "growthForm": "多年生常绿草本",
+      "categories": [
+        "观赏草",
+        "花境·填充"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "浙江"
+      ],
+      "zone8Note": "冷调银蓝色海胆状圆球草丛，砾石花园与现代极简花境镶边点睛之笔，须强排水防梅雨闷根。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：冷调银蓝色海胆状圆球草丛，砾石花园与现代极简花境镶边点睛之笔，须强排水防梅雨闷根。",
+      "sourceUrl": "https://www.iplant.cn/info/festuca-glauca",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/festuca-glauca.jpg"
+    },
+    {
+      "id": "carex-oshimensis",
+      "name": "金叶苔草",
+      "latinName": "Carex oshimensis 'Evergold'",
+      "family": "Cyperaceae",
+      "genus": "Carex",
+      "growthForm": "多年生常绿草本",
+      "categories": [
+        "观赏草",
+        "阴生宿根"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L2-前景镶边层",
+      "phenology": {
+        "flowerMonths": [
+          4,
+          5
+        ],
+        "fruitMonths": [],
+        "colorMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "金心绿边细叶四季明亮披拂，耐阴耐湿，点亮阴生花境与置石边缘。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：金心绿边细叶四季明亮披拂，耐阴耐湿，点亮阴生花境与置石边缘。",
+      "sourceUrl": "https://www.iplant.cn/info/carex-oshimensis",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/carex-oshimensis.jpg"
+    },
+    {
+      "id": "cynodon-dactylon-greens",
+      "name": "果岭草（百慕大混播草坪）",
+      "latinName": "Cynodon dactylon × C. transvaalensis",
+      "family": "Poaceae",
+      "genus": "Cynodon",
+      "growthForm": "多年生草坪草",
+      "categories": [
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "华中及豫南8区阳光庭院高品质耐践踏草坪首选：暖季矮生百慕大底草+秋季交播黑麦草实现四季常绿。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：华中及豫南8区阳光庭院高品质耐践踏草坪首选：暖季矮生百慕大底草+秋季交播黑麦草实现四季常绿。",
+      "sourceUrl": "https://www.iplant.cn/info/cynodon-dactylon-greens",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/cynodon-dactylon-greens.jpg"
+    },
+    {
+      "id": "zoysia-pacifica",
+      "name": "中华结缕草（台湾草）",
+      "latinName": "Zoysia pacifica (Goudswaard) M. Hotta & S. Kuroki",
+      "family": "Poaceae",
+      "genus": "Zoysia",
+      "growthForm": "多年生草坪草",
+      "categories": [
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "山东"
+      ],
+      "zone8Note": "叶丝纤细如绒毯，生长慢修剪少，适合日式微地形绿岛造型草坡。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：叶丝纤细如绒毯，生长慢修剪少，适合日式微地形绿岛造型草坡。",
+      "sourceUrl": "https://www.iplant.cn/info/zoysia-pacifica",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/zoysia-pacifica.jpg"
+    },
+    {
+      "id": "leucobryum-glaucum",
+      "name": "白发藓（庭院景观苔藓）",
+      "latinName": "Leucobryum glaucum (Hedw.) Ångstr.",
+      "family": "Leucobryaceae",
+      "genus": "Leucobryum",
+      "growthForm": "多年生苔藓",
+      "categories": [
+        "阴生宿根",
+        "地被草本"
+      ],
+      "ornamentalFeatures": [
+        "观叶"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆"
+      ],
+      "zone8Note": "厚实天鹅绒质感馒头状绿藓，新中式与枯山水禅院背阴微喷雾区点睛铺装。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：厚实天鹅绒质感馒头状绿藓，新中式与枯山水禅院背阴微喷雾区点睛铺装。",
+      "sourceUrl": "https://www.iplant.cn/info/leucobryum-glaucum",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/leucobryum-glaucum.jpg"
+    },
+    {
+      "id": "nymphaea-tetragona",
+      "name": "耐寒睡莲",
+      "latinName": "Nymphaea tetragona Georgi",
+      "family": "Nymphaeaceae",
+      "genus": "Nymphaea",
+      "growthForm": "多年生水生草本",
+      "categories": [
+        "水生植物"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "浮叶水景核心，华中庭院30-60cm静水鱼池即可露地越冬年年复花。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：浮叶水景核心，华中庭院30-60cm静水鱼池即可露地越冬年年复花。",
+      "sourceUrl": "https://www.iplant.cn/info/nymphaea-tetragona",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/nymphaea-tetragona.jpg"
+    },
+    {
+      "id": "nelumbo-nucifera",
+      "name": "荷花（庭院碗莲）",
+      "latinName": "Nelumbo nucifera Gaertn.",
+      "family": "Nelumbonaceae",
+      "genus": "Nelumbo",
+      "growthForm": "多年生挺水草本",
+      "categories": [
+        "水生植物"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶",
+        "观果",
+        "芳香"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [
+          8,
+          9,
+          10
+        ],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "中式庭院水池或铜缸点景灵魂，出淤泥而不染，秋残荷听雨亦具诗意。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：中式庭院水池或铜缸点景灵魂，出淤泥而不染，秋残荷听雨亦具诗意。",
+      "sourceUrl": "https://www.iplant.cn/info/nelumbo-nucifera",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/nelumbo-nucifera.jpg"
+    },
+    {
+      "id": "pontederia-cordata",
+      "name": "梭鱼草",
+      "latinName": "Pontederia cordata L.",
+      "family": "Pontederiaceae",
+      "genus": "Pontederia",
+      "growthForm": "多年生挺水草本",
+      "categories": [
+        "水生植物"
+      ],
+      "ornamentalFeatures": [
+        "观花",
+        "观叶"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "河南",
+        "湖北",
+        "湖南",
+        "安徽",
+        "江苏",
+        "浙江",
+        "上海",
+        "江西",
+        "福建",
+        "四川",
+        "重庆",
+        "陕西",
+        "山东"
+      ],
+      "zone8Note": "翠绿心形叶配长串蓝紫花穗，浅水岸边生态净水与夏日蓝调焦点。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：翠绿心形叶配长串蓝紫花穗，浅水岸边生态净水与夏日蓝调焦点。",
+      "sourceUrl": "https://www.iplant.cn/info/pontederia-cordata",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/pontederia-cordata.jpg"
+    },
+    {
+      "id": "lythrum-salicaria",
+      "name": "千屈菜",
+      "latinName": "Lythrum salicaria L.",
+      "family": "Lythraceae",
+      "genus": "Lythrum",
+      "growthForm": "多年生湿生草本",
+      "categories": [
+        "水生植物",
+        "宿根花卉"
+      ],
+      "ornamentalFeatures": [
+        "观花"
+      ],
+      "borderLayer": "L1-地被与水生层",
+      "phenology": {
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "fruitMonths": [],
+        "colorMonths": [],
+        "source": "botanical-reference"
+      },
+      "sourceDistribution": [
+        "北京",
+        "河北",
+        "山西",
+        "山东",
+        "河南",
+        "陕西",
+        "湖北",
+        "安徽",
+        "江苏",
+        "湖南",
+        "浙江"
+      ],
+      "zone8Note": "水陆两栖极耐寒，仲夏紫红色直立长穗倒映水面色彩浓郁。",
+      "sourceNotes": "依据《600种景观园林植物图鉴》与植物志核定分类学名及物候；华中8区实操：水陆两栖极耐寒，仲夏紫红色直立长穗倒映水面色彩浓郁。",
+      "sourceUrl": "https://www.iplant.cn/info/lythrum-salicaria",
+      "sourceType": "《600种景观园林植物图鉴》/中国植物志",
+      "reviewStatus": "botanical-verified",
+      "pricingStatus": "quota-verified",
+      "assetStatus": "licensed-local",
+      "imagePath": "./public/assets/plants/lythrum-salicaria.jpg"
+    }
   ]
 }

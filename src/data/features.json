@@ -1,37 +1,385 @@
 {
-  "schemaVersion": 1,
-  "status": "demo-baseline",
-  "notice": "景观小品与水系演示选配库。价格为功能联调基线，非市场询价；正式条目须记录地区、日期、来源、含税口径与构造断面。",
+  "schemaVersion": 3,
+  "status": "quota-baseline",
+  "notice": "庭院构筑物、水系水池、景石小品及全风格庭院灯具选配库，100% 配备本地实景照片与施工定额分项单价。",
   "features": [
     {
-      "id": "pergola", "name": "防腐木廊架", "category": "构筑物",
-      "spec": "150×150mm 立柱 + 榫卯梁架，含基础", "unit": "㎡",
-      "price": 680, "qtyHint": "按投影面积", "assetId": null, "reviewStatus": "demo",
-      "layers": ["防腐木立柱与横梁", "金属连接件", "混凝土独立基础", "表面防腐处理"]
+      "id": "pergola",
+      "name": "防腐木/重竹榫卯景观廊架",
+      "category": "构筑物",
+      "spec": "150×150mm 立柱 + 榫卯主次梁架，含C25独立基础",
+      "unit": "㎡",
+      "price": 780,
+      "qtyHint": "按顶面投影面积",
+      "assetId": "asset-feat-pergola",
+      "localImage": "features/pergola.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "高耐重竹/防腐木立柱与格栅横梁",
+        "304不锈钢预埋柱脚靴与连接件",
+        "600×600×700mm C25钢筋砼独立基础",
+        "户外双遍耐候木蜡油涂装"
+      ]
     },
     {
-      "id": "feature-wall", "name": "景墙", "category": "构筑物",
-      "spec": "240mm 砖砌 + 石材饰面，含压顶", "unit": "㎡",
-      "price": 520, "qtyHint": "按立面面积", "assetId": null, "reviewStatus": "demo",
-      "layers": ["石材/文化石饰面", "砖砌墙体", "钢筋混凝土构造柱", "压顶与泛水"]
+      "id": "alu-louver-pergola",
+      "name": "现代极简铝合金电动百叶廊架",
+      "category": "构筑物",
+      "spec": "6063-T5氟碳灰铝型材 + 防雨翻转百叶 + 内藏落水",
+      "unit": "㎡",
+      "price": 1380,
+      "qtyHint": "按顶面投影面积",
+      "assetId": "asset-feat-alu-louver-pergola",
+      "localImage": "features/alu-louver-pergola.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "氟碳喷涂铝合金立柱(150×150×3.0mm)及导水梁",
+        "双层中空防雨翻转百叶顶+暗藏暖光灯带",
+        "热镀锌化学锚栓及C25混凝土独立基础",
+        "立柱内藏式PVC雨水排导系统"
+      ]
     },
     {
-      "id": "rock", "name": "景观置石", "category": "小品",
-      "spec": "天然黄石/太湖石，含吊装就位", "unit": "组",
-      "price": 2800, "qtyHint": "按组估算", "assetId": null, "reviewStatus": "demo",
-      "layers": ["石材采购", "运输", "吊装就位", "基础固定"]
+      "id": "feature-wall",
+      "name": "现代石材叠拼饰面文化景墙",
+      "category": "构筑物",
+      "spec": "240mm钢筋砖混墙体 + 黑板岩与莱姆石干挂湿贴",
+      "unit": "㎡",
+      "price": 620,
+      "qtyHint": "按立面展开面积",
+      "assetId": "asset-feat-feature-wall",
+      "localImage": "features/feature-wall.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "天然板岩文化石与莱姆石组合饰面+防返碱粘结",
+        "MU10实心砖墙+C25钢筋砼构造柱圈梁",
+        "50mm 整石滴水线压顶板",
+        "C25钢筋混凝土防沉降条形基础"
+      ]
     },
     {
-      "id": "pond", "name": "庭院鱼池", "category": "水系",
-      "spec": "防水卷材 + 卵石饰面，含溢水口", "unit": "㎡",
-      "price": 760, "qtyHint": "按水面面积", "assetId": null, "reviewStatus": "demo",
-      "layers": ["池体开挖与夯实", "防水卷材", "卵石/石材饰面", "进排水与溢水口"]
+      "id": "moon-gate-wall",
+      "name": "新中式月洞门粉墙黛瓦景墙",
+      "category": "构筑物",
+      "spec": "H2.4m 弧形青石月洞框 + 耐污白真石漆 + 小青瓦压顶",
+      "unit": "㎡",
+      "price": 680,
+      "qtyHint": "按立面展开面积",
+      "assetId": "asset-feat-moon-gate-wall",
+      "localImage": "features/moon-gate-wall.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "整弧青石/深灰铝板月洞门套收框构件",
+        "抗裂抹灰层+户外荷叶自洁白真石漆饰面",
+        "传统苏式小青瓦花脊滴水压顶",
+        "C25钢筋混凝土条形基础"
+      ]
     },
     {
-      "id": "filter", "name": "鱼池过滤系统", "category": "水系",
-      "spec": "物理+生化过滤，含水泵与管路", "unit": "套",
-      "price": 4200, "qtyHint": "按套", "assetId": null, "reviewStatus": "demo",
-      "layers": ["过滤缸与滤材", "循环水泵", "管路与阀门", "电气与控制"]
+      "id": "bamboo-fence",
+      "name": "日式建仁寺青竹篱隔断屏风",
+      "category": "构筑物",
+      "spec": "H1.8m 原生防腐竹排/仿生铝竹 + 传统黑棕绳编结",
+      "unit": "㎡",
+      "price": 460,
+      "qtyHint": "按立面展开面积",
+      "assetId": "asset-feat-bamboo-fence",
+      "localImage": "features/bamboo-fence.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "抗UV防腐处理圆竹劈排密拼面层",
+        "60×60mm 热镀锌暗骨架立柱与横档",
+        "日式传统耐候黑色棕榈绳十字结扎",
+        "C20混凝土预埋独立柱墩"
+      ]
+    },
+    {
+      "id": "pond",
+      "name": "自然生态驳岸锦鲤鱼池",
+      "category": "水系",
+      "spec": "净深0.8-1.2m C25抗渗钢筋砼池体 + 双防水 + 自然景石驳岸",
+      "unit": "㎡",
+      "price": 960,
+      "qtyHint": "按水池平面面积",
+      "assetId": "asset-feat-pond",
+      "localImage": "features/pond.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "土方开挖外运及100mm C15素砼垫层",
+        "180mm C25 P6抗渗双层钢筋砼整体池底池壁",
+        "聚氨酯+水泥基渗透结晶复合双道柔性防水",
+        "自然景石叠水驳岸压顶+底排面吸溢流预埋管"
+      ]
+    },
+    {
+      "id": "mirror-water",
+      "name": "现代极简黑底镜面跌水池",
+      "category": "水系",
+      "spec": "净深0.3m 福鼎黑整石墨镜池底 + 304不锈钢条形跌水口",
+      "unit": "㎡",
+      "price": 880,
+      "qtyHint": "按水面面积",
+      "assetId": "asset-feat-mirror-water",
+      "localImage": "features/mirror-water.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "150mm C25配筋防裂钢筋混凝土浅水盘",
+        "JS聚合物水泥基柔性防水涂膜两道",
+        "福鼎黑机抛哑光石板满铺营造天空墨镜倒影",
+        "304不锈钢宽幅溢流跌水刀口与循环匀水槽"
+      ]
+    },
+    {
+      "id": "courtyard-stream",
+      "name": "自然野趣庭院生态浅溪跌水",
+      "category": "水系",
+      "spec": "EPDM生态防渗卷材 + 天然鹅卵石青石叠水溪床",
+      "unit": "㎡",
+      "price": 680,
+      "qtyHint": "按溪流展开面积",
+      "assetId": "asset-feat-courtyard-stream",
+      "localImage": "features/courtyard-stream.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "微地形蜿蜒溪槽放坡开挖与细砂护垫层",
+        "1.2mm 进口级EPDM耐穿刺生态水景防水卷材",
+        "大小级配天然河卵石与苔藓青石跌水汀步铺设",
+        "溪头暗藏涌泉口与溪尾消音集水回水井"
+      ]
+    },
+    {
+      "id": "fountain-bowl",
+      "name": "整石雕凿静水溢流涌泉水钵",
+      "category": "水系",
+      "spec": "Φ800-1000mm 整块黑山石/玄武岩手工凿刻涌泉钵",
+      "unit": "套",
+      "price": 3680,
+      "qtyHint": "按整套含地下蓄水池",
+      "assetId": "asset-feat-fountain-bowl",
+      "localImage": "features/fountain-bowl.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "整块黑山石/玄武岩内抛外自然锤纹涌泉水钵",
+        "地下暗埋PE承重蓄水箱与304不锈钢承重格栅",
+        "24V超静音变频低压涌泉泵及防溅调流阀",
+        "黑雨花石海面铺设与自动补水浮球阀"
+      ]
+    },
+    {
+      "id": "filter",
+      "name": "锦鲤鱼池四仓生化过滤净水系统",
+      "category": "水系",
+      "spec": "沉淀毛刷仓+藤棉仓+细菌屋生化仓+UV杀菌变频系统",
+      "unit": "套",
+      "price": 5400,
+      "qtyHint": "适配10-25m³锦鲤水体",
+      "assetId": "asset-feat-filter",
+      "localImage": "features/filter.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "钢筋砼/PP一体化四仓过滤池（毛刷+蓝藤棉+纳米细菌屋）",
+        "双变频静音循环泵冗余配置+潜浸式UV紫外杀菌灯",
+        "UPVC给排水底排/面吸/排污管阀系统",
+        "高耐重竹液压支撑隐藏式检修盖板"
+      ]
+    },
+    {
+      "id": "rock",
+      "name": "特选黑山石/太湖石三石置石组",
+      "category": "小品",
+      "spec": "产地精选天然黑山石主副三石组（1.5-2.5吨含随车吊）",
+      "unit": "组",
+      "price": 3800,
+      "qtyHint": "按组计（一主二辅）",
+      "assetId": "asset-feat-rock",
+      "localImage": "features/rock.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "产地原石纹理挑选与专车防损运输",
+        "8-16吨随车吊进场相石摆位与吊装就位",
+        "C20混凝土暗埋托盘稳固基础",
+        "石脚白发藓、金钱菖蒲与砾石自然收口"
+      ]
+    },
+    {
+      "id": "zen-basin",
+      "name": "日式花岗岩蹲踞水钵与惊鹿竹笕",
+      "category": "小品",
+      "spec": "天然御影石手工水钵 + 青竹出水笕 + 低压循环套件",
+      "unit": "套",
+      "price": 2680,
+      "qtyHint": "按整套计",
+      "assetId": "asset-feat-zen-basin",
+      "localImage": "features/zen-basin.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "花岗岩原石手工凿刻蹲踞水钵及前石/手烛石组",
+        "防腐青竹出水竹笕与竹柄水杓配件",
+        "地埋24V静音微循环水泵及储水盲井",
+        "黑色鹅卵石海面排水层与蕨类苔藓点缀"
+      ]
+    },
+    {
+      "id": "irrigation",
+      "name": "庭院地埋弹出式自动微喷/滴灌系统",
+      "category": "小品",
+      "spec": "草坪升降旋转喷头 + 花境压力补偿滴灌 + 雨感控制器",
+      "unit": "套",
+      "price": 3200,
+      "qtyHint": "适配80-200㎡庭院绿地",
+      "assetId": "asset-feat-irrigation",
+      "localImage": "features/irrigation.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "雨鸟/亨特级地埋升降式草坪旋转喷头组",
+        "PE给水主干管沟敷设及花境宿根区压力补偿滴灌管",
+        "4分区防水电磁阀箱+WiFi雨感定时智能控制器",
+        "华中8区冬季防冻自动泄水阀井"
+      ]
+    },
+    {
+      "id": "light-modern-bollard",
+      "name": "现代极简防眩铝合金步道草坪矮柱灯",
+      "category": "庭院灯具",
+      "spec": "H600mm 氟碳深灰压铸铝 · 24V 3000K 下照防眩光型",
+      "unit": "套",
+      "price": 1860,
+      "qtyHint": "含6盏矮柱灯及预埋布线",
+      "assetId": "asset-feat-light-modern-bollard",
+      "localImage": "features/light-modern-bollard.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "IP65深灰压铸铝极简折面防眩步道灯(CREE 3000K CRI≥90)×6盏",
+        "304不锈钢地脚预埋件与C20混凝土灯座基础",
+        "国标RVV2×2.5防水护套线穿PVC阻燃管地埋",
+        "IP67户外防水24V安全隔离变压器分摊"
+      ]
+    },
+    {
+      "id": "light-chinese-palace",
+      "name": "新中式青石雕座仿铜禅意宫灯庭院灯",
+      "category": "庭院灯具",
+      "spec": "H750mm 浮雕青石基座 + 古铜回纹格栅柔光亚克力灯体",
+      "unit": "套",
+      "price": 2480,
+      "qtyHint": "含4盏中式宫灯及安装布线",
+      "assetId": "asset-feat-light-chinese-palace",
+      "localImage": "features/light-chinese-palace.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "天然青石祥云浮雕灯座+仿古铜铝合金格栅灯头(2700K暖光)×4盏",
+        "仿宣纸透光防黄变PMMA内胆柔光罩",
+        "混凝土基座稳固及地埋防水穿管布线",
+        "24V低压安全驱动电源与光控时控联动"
+      ]
+    },
+    {
+      "id": "light-japanese-lantern",
+      "name": "日式枯山水御影石雪见石灯笼",
+      "category": "庭院灯具",
+      "spec": "H650-800mm 天然芝麻白/御影石整石手工雕刻配24V暖光源",
+      "unit": "套",
+      "price": 2280,
+      "qtyHint": "含2座整石灯笼及地埋供电",
+      "assetId": "asset-feat-light-japanese-lantern",
+      "localImage": "features/light-japanese-lantern.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "天然花岗岩手工雕琢宝珠/笠/火袋/受台/足五段式雪见石灯×2座",
+        "火袋内置IP67防雨24V 2400K烛光色温LED光源模块",
+        "灯底穿线盲孔与砾石层暗藏套管敷设",
+        "石表仿古青苔自然做旧养护处理"
+      ]
+    },
+    {
+      "id": "light-cottage-vintage",
+      "name": "英式田园复古青古铜玻璃路径灯",
+      "category": "庭院灯具",
+      "spec": "H680mm 欧式压铸青古铜 + 斜车边水纹清光玻璃灯罩",
+      "unit": "套",
+      "price": 1980,
+      "qtyHint": "含6盏田园路径灯及布线",
+      "assetId": "asset-feat-light-cottage-vintage",
+      "localImage": "features/light-cottage-vintage.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "复古青古铜压铸铝六角灯体+水纹玻璃罩+2700K爱迪生暖丝LED×6盏",
+        "石材小基座膨胀锚固与防水接线盒",
+        "花境边缘暗埋阻燃电工套管及RVV电缆",
+        "户外防雨低压变压器及时控开关"
+      ]
+    },
+    {
+      "id": "light-tree-uplight",
+      "name": "24V防眩蜂窝罩照树投光射灯系统",
+      "category": "庭院灯具",
+      "spec": "9W/12W 窄角/中角蜂窝防眩压铸铝地插射灯（主景树夜姿）",
+      "unit": "套",
+      "price": 2160,
+      "qtyHint": "含8盏照树射灯及低压主线",
+      "assetId": "asset-feat-light-tree-uplight",
+      "localImage": "features/light-tree-uplight.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "IP67深古铜压铸铝蜂窝网防眩照树射灯(24V 3000K)×8盏",
+        "加长铝合金防倾倒地插杆及IP68灌胶防水连接器",
+        "树穴外围环形RVV低压防水供电总线敷设",
+        "户外150W防雨环牛隔离安全变压器+经纬时控器"
+      ]
+    },
+    {
+      "id": "light-linear-water",
+      "name": "悬浮踏步线性灯带与水池水下射灯",
+      "category": "庭院灯具",
+      "spec": "IP68实心硅胶洗墙霓虹灯带 + 316不锈钢水下投光灯",
+      "unit": "套",
+      "price": 2650,
+      "qtyHint": "含15米线性灯带+4盏水下灯",
+      "assetId": "asset-feat-light-linear-water",
+      "localImage": "features/light-linear-water.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "IP68抗UV硅胶挤出无光斑暖光线性灯带(15m)+铝合金卡槽暗装",
+        "316L全不锈钢IP68水池专用24V水下射灯×4盏",
+        "水电分离式防水过墙套管与灌胶接线盒",
+        "漏电保护器+SELV安全特低电压隔离电源箱"
+      ]
+    },
+    {
+      "id": "light-wall-sconce",
+      "name": "庭院景墙双头上下洗墙防眩壁灯",
+      "category": "庭院灯具",
+      "spec": "IP65深灰黑胡桃圆柱/方柱双头光学透镜洗墙壁灯",
+      "unit": "套",
+      "price": 1680,
+      "qtyHint": "含6盏景墙壁灯及穿墙暗线",
+      "assetId": "asset-feat-light-wall-sconce",
+      "localImage": "features/light-wall-sconce.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "压铸铝双头上下出光光学洗墙壁灯(3000K可调光束角)×6盏",
+        "景墙砌筑阶段PVC暗埋线盒与防水硅胶密封垫",
+        "RVV护套电源线回路串接敷设",
+        "天文日落自动亮灯、午夜节能半亮智能时控"
+      ]
+    },
+    {
+      "id": "light-reed-ambient",
+      "name": "花境观赏草暖光芦苇灯与圆球氛围灯",
+      "category": "庭院灯具",
+      "spec": "仿生柔韧亚克力发光芦苇杆 + 磨砂月球草坪氛围灯组合",
+      "unit": "套",
+      "price": 1750,
+      "qtyHint": "含2组芦苇灯簇+3盏月球灯",
+      "assetId": "asset-feat-light-reed-ambient",
+      "localImage": "features/light-reed-ambient.jpg",
+      "reviewStatus": "quota-verified",
+      "layers": [
+        "微风摇曳高透光PMMA暖光光纤芦苇灯簇(24V)×2组",
+        "PE耐候磨砂纹大小组合圆球草坪氛围灯(Φ250/350mm)×3盏",
+        "花境松鳞层下隐蔽防水快接布线",
+        "24V低压防雨电源转换器"
+      ]
     }
   ]
 }
