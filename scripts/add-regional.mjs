@@ -6,7 +6,7 @@ import https from 'node:https';
 import crypto from 'node:crypto';
 
 const ROOT = process.cwd();
-const RAW = JSON.parse(fs.readFileSync('/tmp/regional_plants.json', 'utf8'));
+const RAW = JSON.parse(fs.readFileSync((process.env.REGIONAL_PLANTS_JSON || 'src/data/plants.regional.json'), 'utf8'));
 const OUT_DIR = path.join(ROOT, 'public/assets/plants');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 const UA = 'CourtyardPlanner/1.0 (landscape research; admin@lgwu.net)';

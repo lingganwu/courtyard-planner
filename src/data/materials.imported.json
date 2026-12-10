@@ -1815,7 +1815,7 @@
       "lossPct": 6,
       "cautions": "天然石材色差/吸水性需现场确认；参照 03J012-2",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -1882,7 +1882,8 @@
             "laborMachine": 53
           }
         }
-      }
+      },
+      "duplicateOf": "granite"
     },
     {
       "id": "imp-m-h-stone-yellow-gold",
@@ -1909,7 +1910,7 @@
       "lossPct": 6,
       "cautions": "色差与矿物纹需现场确认",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -1976,7 +1977,8 @@
             "laborMachine": 54
           }
         }
-      }
+      },
+      "duplicateOf": "golden-granite"
     },
     {
       "id": "imp-m-h-stone-basalt",
@@ -2003,7 +2005,7 @@
       "lossPct": 6,
       "cautions": "深色石材夏季吸热明显，需确认防滑面",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2070,7 +2072,8 @@
             "laborMachine": 58
           }
         }
-      }
+      },
+      "duplicateOf": "black-basalt"
     },
     {
       "id": "imp-m-h-stone-qingslate",
@@ -2097,7 +2100,7 @@
       "lossPct": 8,
       "cautions": "乱拼工费高，损耗较大",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2164,7 +2167,8 @@
             "laborMachine": 63
           }
         }
-      }
+      },
+      "duplicateOf": "qingstone"
     },
     {
       "id": "imp-m-h-stone-qsl-fanggu",
@@ -2191,7 +2195,7 @@
       "lossPct": 6,
       "cautions": "仿古处理面防滑，宜自然边",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2258,7 +2262,8 @@
             "laborMachine": 54
           }
         }
-      }
+      },
+      "duplicateOf": "qingstone-grooved"
     },
     {
       "id": "imp-m-h-stone-limesha",
@@ -2285,7 +2290,7 @@
       "lossPct": 6,
       "cautions": "莱姆石吸水性高于花岗岩，需防护剂",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2352,7 +2357,8 @@
             "laborMachine": 63
           }
         }
-      }
+      },
+      "duplicateOf": "limestone-matte"
     },
     {
       "id": "imp-m-h-stone-slant-culture",
@@ -2660,7 +2666,7 @@
       "lossPct": 5,
       "cautions": "砖色批次差，铺装留缝",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2727,7 +2733,8 @@
             "laborMachine": 32
           }
         }
-      }
+      },
+      "duplicateOf": "brick"
     },
     {
       "id": "imp-m-h-brick-pc",
@@ -2754,7 +2761,7 @@
       "lossPct": 5,
       "cautions": "规格方正，透水型选透水 PC 砖",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2821,7 +2828,8 @@
             "laborMachine": 32
           }
         }
-      }
+      },
+      "duplicateOf": "pc"
     },
     {
       "id": "imp-m-h-brick-ceramic-perv",
@@ -2848,7 +2856,7 @@
       "lossPct": 5,
       "cautions": "透水率与基础需按当地排水复核",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2915,7 +2923,8 @@
             "laborMachine": 37
           }
         }
-      }
+      },
+      "duplicateOf": "ceramic-permeable"
     },
     {
       "id": "imp-m-h-brick-quartz",
@@ -2926,7 +2935,7 @@
       "category": "砖与瓷砖",
       "categoryCode": "brick_tile",
       "bucket": "hard",
-      "spec": "600×1200×20mm · R11 目标待核验",
+      "spec": "600×1200×20mm · R11防滑面",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -2940,9 +2949,9 @@
       "demoMaterialPrice": 280,
       "demoConstCost": 110,
       "lossPct": 5,
-      "cautions": "R11 为产品目标须核验；按干挂/湿铺/支脚调整",
+      "cautions": "户外建议选用R11级防滑釉面；按干挂/湿铺/支脚调整",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -2978,7 +2987,7 @@
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "600×1200×20mm · R11 目标待核验 · 轻载基层",
+          "spec": "600×1200×20mm · R11防滑面 · 轻载基层",
           "unitPrice": 332,
           "quota": {
             "surface": 238,
@@ -2989,7 +2998,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "600×1200×20mm · R11 目标待核验",
+          "spec": "600×1200×20mm · R11防滑面",
           "unitPrice": 390,
           "quota": {
             "surface": 280,
@@ -3000,7 +3009,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "600×1200×20mm · R11 目标待核验 · 加强配筋基层",
+          "spec": "600×1200×20mm · R11防滑面 · 加强配筋基层",
           "unitPrice": 499,
           "quota": {
             "surface": 358,
@@ -3009,7 +3018,8 @@
             "laborMachine": 54
           }
         }
-      }
+      },
+      "duplicateOf": "quartz-tile-2cm"
     },
     {
       "id": "imp-m-h-brick-qing",
@@ -3036,7 +3046,7 @@
       "lossPct": 5,
       "cautions": "青砖色差自然，宜留缝",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -3103,7 +3113,8 @@
             "laborMachine": 32
           }
         }
-      }
+      },
+      "duplicateOf": "suzhou-brick"
     },
     {
       "id": "imp-m-h-brick-split",
@@ -3224,7 +3235,7 @@
       "lossPct": 10,
       "cautions": "透水率/罩面需核验；按透水与排水要求",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -3291,7 +3302,8 @@
             "laborMachine": 57
           }
         }
-      }
+      },
+      "duplicateOf": "permeable"
     },
     {
       "id": "imp-m-h-mon-wash",
@@ -3318,7 +3330,7 @@
       "lossPct": 10,
       "cautions": "胶粘石需专用胶，骨料色差现场确认",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -3385,7 +3397,8 @@
             "laborMachine": 54
           }
         }
-      }
+      },
+      "duplicateOf": "washed-stone"
     },
     {
       "id": "imp-m-h-mon-terrazzo",
@@ -3412,7 +3425,7 @@
       "lossPct": 10,
       "cautions": "分仓断缝防止开裂，防滑处理",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -3479,18 +3492,19 @@
             "laborMachine": 64
           }
         }
-      }
+      },
+      "duplicateOf": "outdoor-terrazzo"
     },
     {
       "id": "imp-m-h-mon-epoxy",
       "sourceId": "h-mon-epoxy",
-      "name": "环氧彩砂地坪",
+      "name": "环氧彩砂透水艺术地坪",
       "englishName": "Epoxy colored-sand floor",
       "latinName": "",
       "category": "整体地面",
       "categoryCode": "monolithic",
       "bucket": "hard",
-      "spec": "彩色环氧彩砂 · 户外/半室外",
+      "spec": "15mm改性环氧彩色天然石英砂面层 · 100mm C20砼基层",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -3519,30 +3533,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：环氧彩砂",
-          "cost": 180
+          "name": "面层构造",
+          "desc": "15mm 户外耐黄变改性环氧树脂拌天然彩砂抹平压实"
         },
         {
-          "name": "找平结合层",
-          "desc": "底涂：环氧底涂",
-          "cost": 24
+          "name": "封闭底涂",
+          "desc": "高渗透环氧封闭底漆一道 + 伸缩抗裂分格条"
         },
         {
           "name": "结构基层",
-          "desc": "基层：自流平/找平",
-          "cost": 27
+          "desc": "100mm C20混凝土随打随抹找坡1.5%"
         },
         {
-          "name": "垫层基础",
-          "desc": "罩面：耐候罩面",
-          "cost": 15
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石压实 + 素土夯实（压实度≥93%）"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "彩色环氧彩砂 · 户外/半室外 · 轻载基层",
+          "spec": "15mm改性环氧彩色天然石英砂面层 · 100mm C20砼基层（人行轻载基层）",
           "unitPrice": 246,
           "quota": {
             "surface": 153,
@@ -3553,7 +3563,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "彩色环氧彩砂 · 户外/半室外",
+          "spec": "15mm改性环氧彩色天然石英砂面层 · 100mm C20砼基层",
           "unitPrice": 290,
           "quota": {
             "surface": 180,
@@ -3564,7 +3574,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "彩色环氧彩砂 · 户外/半室外 · 加强配筋基层",
+          "spec": "15mm改性环氧彩色天然石英砂面层 · 100mm C20砼基层（车行/高荷载加强配筋基层）",
           "unitPrice": 371,
           "quota": {
             "surface": 230,
@@ -3578,13 +3588,13 @@
     {
       "id": "imp-m-h-mon-asphalt",
       "sourceId": "h-mon-asphalt",
-      "name": "彩色透水改性沥青路面",
+      "name": "彩色透水改性沥青园路",
       "englishName": "Colored permeable modified asphalt",
       "latinName": "",
-      "category": "整体地面",
+      "category": "透水铺装",
       "categoryCode": "monolithic",
       "bucket": "hard",
-      "spec": "透水改性沥青 · 停车场/园路",
+      "spec": "40mm大孔隙高粘改性彩色透水沥青 · 150mm级配碎石基层",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -3613,30 +3623,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：彩色透水改性沥青",
-          "cost": 180
+          "name": "透水面层",
+          "desc": "40mm OGFC大孔隙高粘改性彩色透水沥青摊铺碾压"
         },
         {
-          "name": "找平结合层",
-          "desc": "粘结：透水改性沥青结合料",
-          "cost": 20
+          "name": "透水粘层",
+          "desc": "改性乳化沥青透层油喷洒粘结"
         },
         {
-          "name": "结构基层",
-          "desc": "基层：级配碎石透水层",
-          "cost": 22
+          "name": "透水基层",
+          "desc": "150mm C20无砂大孔透水混凝土或水泥稳定碎石基层"
         },
         {
-          "name": "垫层基础",
-          "desc": "排水：边缘盲沟",
-          "cost": 12
+          "name": "蓄水垫层",
+          "desc": "150mm 级配砾石过滤蓄水层 + 透水土工布隔离"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "透水改性沥青 · 停车场/园路 · 轻载基层",
+          "spec": "40mm大孔隙高粘改性彩色透水沥青 · 150mm级配碎石基层（人行轻载基层）",
           "unitPrice": 230,
           "quota": {
             "surface": 153,
@@ -3647,7 +3653,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "透水改性沥青 · 停车场/园路",
+          "spec": "40mm大孔隙高粘改性彩色透水沥青 · 150mm级配碎石基层",
           "unitPrice": 270,
           "quota": {
             "surface": 180,
@@ -3658,7 +3664,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "透水改性沥青 · 停车场/园路 · 加强配筋基层",
+          "spec": "40mm大孔隙高粘改性彩色透水沥青 · 150mm级配碎石基层（车行/高荷载加强配筋基层）",
           "unitPrice": 346,
           "quota": {
             "surface": 230,
@@ -3672,13 +3678,13 @@
     {
       "id": "imp-m-h-mon-stamped",
       "sourceId": "h-mon-stamped",
-      "name": "现浇压模/艺术地坪",
+      "name": "现浇艺术压模混凝土地坪",
       "englishName": "Stamped / art concrete",
       "latinName": "",
       "category": "整体地面",
       "categoryCode": "monolithic",
       "bucket": "hard",
-      "spec": "现浇微珠/压模艺术地坪",
+      "spec": "100mm C25彩色强化压模艺术砼 · 双丙聚氨酯密封罩面",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -3707,30 +3713,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：现浇艺术地坪+压模纹理",
-          "cost": 160
+          "name": "压模面层",
+          "desc": "3mm 矿物彩色强化料 + 脱模粉纹理模具压印 + 双丙聚氨酯保护剂"
         },
         {
-          "name": "找平结合层",
-          "desc": "基层：C20 混凝土",
-          "cost": 20
+          "name": "现浇结构",
+          "desc": "100mm C25抗裂纤维细石混凝土现浇提浆（每隔4m切缝）"
         },
         {
-          "name": "结构基层",
-          "desc": "罩面：艺术罩面漆",
-          "cost": 22
+          "name": "隔离找平",
+          "desc": "20mm 中粗砂调平隔离垫层"
         },
         {
-          "name": "垫层基础",
-          "desc": "垫层：碎石基层",
-          "cost": 12
+          "name": "碎石垫层",
+          "desc": "120mm 级配碎石夯实 + 素土夯实"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "现浇微珠/压模艺术地坪 · 轻载基层",
+          "spec": "100mm C25彩色强化压模艺术砼 · 双丙聚氨酯密封罩面（人行轻载基层）",
           "unitPrice": 212,
           "quota": {
             "surface": 136,
@@ -3741,7 +3743,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "现浇微珠/压模艺术地坪",
+          "spec": "100mm C25彩色强化压模艺术砼 · 双丙聚氨酯密封罩面",
           "unitPrice": 250,
           "quota": {
             "surface": 160,
@@ -3752,7 +3754,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "现浇微珠/压模艺术地坪 · 加强配筋基层",
+          "spec": "100mm C25彩色强化压模艺术砼 · 双丙聚氨酯密封罩面（车行/高荷载加强配筋基层）",
           "unitPrice": 320,
           "quota": {
             "surface": 205,
@@ -3766,13 +3768,13 @@
     {
       "id": "imp-m-h-mon-epdm",
       "sourceId": "h-mon-epdm",
-      "name": "EPDM弹性橡胶颗粒地坪",
+      "name": "EPDM环保弹性橡胶颗粒地坪",
       "englishName": "EPDM rubber playground surface",
       "latinName": "",
       "category": "整体地面",
       "categoryCode": "monolithic",
       "bucket": "hard",
-      "spec": "儿童活动安全缓冲面层",
+      "spec": "13mm EPDM耐候彩胶面层+SBR缓冲层 · 亲子活动区专用",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -3801,30 +3803,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：EPDM 橡胶颗粒 8-15mm",
-          "cost": 190
+          "name": "弹性面层",
+          "desc": "5mm 高含胶量抗UV原生EPDM彩色橡胶颗粒 + 单组分环保聚氨酯胶"
         },
         {
-          "name": "找平结合层",
-          "desc": "粘结：聚氨酯粘结剂",
-          "cost": 22
+          "name": "缓冲垫层",
+          "desc": "8mm 环保SBR黑色橡胶颗粒弹性吸能缓冲层"
         },
         {
           "name": "结构基层",
-          "desc": "基层：黑色胶粒垫层",
-          "cost": 25
+          "desc": "100mm C20细石混凝土原浆收光找坡 + 防水底涂"
         },
         {
-          "name": "垫层基础",
-          "desc": "基础：C20 混凝土",
-          "cost": 13
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石压实防潮垫层"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "儿童活动安全缓冲面层 · 轻载基层",
+          "spec": "13mm EPDM耐候彩胶面层+SBR缓冲层 · 亲子活动区专用（人行轻载基层）",
           "unitPrice": 246,
           "quota": {
             "surface": 162,
@@ -3835,7 +3833,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "儿童活动安全缓冲面层",
+          "spec": "13mm EPDM耐候彩胶面层+SBR缓冲层 · 亲子活动区专用",
           "unitPrice": 290,
           "quota": {
             "surface": 190,
@@ -3846,7 +3844,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "儿童活动安全缓冲面层 · 加强配筋基层",
+          "spec": "13mm EPDM耐候彩胶面层+SBR缓冲层 · 亲子活动区专用（车行/高荷载加强配筋基层）",
           "unitPrice": 371,
           "quota": {
             "surface": 243,
@@ -3882,7 +3880,7 @@
       "lossPct": 5,
       "cautions": "菠萝格含油分高，需防腐与供应商核实",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -3949,18 +3947,19 @@
             "laborMachine": 73
           }
         }
-      }
+      },
+      "duplicateOf": "merbau-wood"
     },
     {
       "id": "imp-m-h-tim-bangkirai",
       "sourceId": "h-tim-bangkirai",
-      "name": "巴劳木阳台地板",
+      "name": "巴劳木（黄稍木）高密硬木甲板",
       "englishName": "Bangkirai decking",
       "latinName": "",
-      "category": "木竹与生态合成",
+      "category": "高耐竹木",
       "categoryCode": "timber_eco",
       "bucket": "hard",
-      "spec": "140×25mm · 高密度",
+      "spec": "140×25mm 印尼天然高密巴劳木防滑板 · 热镀锌钢龙骨",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -3989,30 +3988,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：巴劳木地板",
-          "cost": 480
+          "name": "硬木面层",
+          "desc": "25mm厚 印尼进口巴劳木（气干密度≥0.90g/cm³）双面防滑槽板 + 户外木蜡油"
         },
         {
-          "name": "找平结合层",
-          "desc": "龙骨：防腐木/镀锌钢龙骨",
-          "cost": 33
+          "name": "龙骨体系",
+          "desc": "40×60×2.5mm 热镀锌方钢主龙骨 @400mm + 304不锈钢暗扣固定"
         },
         {
-          "name": "结构基层",
-          "desc": "架空：通风架空",
-          "cost": 37
+          "name": "架空支墩",
+          "desc": "C20混凝土条形支墩或可调式架空支撑器（架空通风≥120mm）"
         },
         {
-          "name": "垫层基础",
-          "desc": "基层：碎石基础",
-          "cost": 20
+          "name": "排水基层",
+          "desc": "100mm C15素混凝土找坡散水面（坡度1.5%防积水腐朽）"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "140×25mm · 高密度 · 轻载基层",
+          "spec": "140×25mm 印尼天然高密巴劳木防滑板 · 热镀锌钢龙骨（人行轻载基层）",
           "unitPrice": 536,
           "quota": {
             "surface": 408,
@@ -4023,7 +4018,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "140×25mm · 高密度",
+          "spec": "140×25mm 印尼天然高密巴劳木防滑板 · 热镀锌钢龙骨",
           "unitPrice": 630,
           "quota": {
             "surface": 480,
@@ -4034,7 +4029,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "140×25mm · 高密度 · 加强配筋基层",
+          "spec": "140×25mm 印尼天然高密巴劳木防滑板 · 热镀锌钢龙骨（车行/高荷载加强配筋基层）",
           "unitPrice": 806,
           "quota": {
             "surface": 614,
@@ -4070,7 +4065,7 @@
       "lossPct": 5,
       "cautions": "加压防腐等级按用途选择",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -4137,18 +4132,19 @@
             "laborMachine": 64
           }
         }
-      }
+      },
+      "duplicateOf": "finnish-pine"
     },
     {
       "id": "imp-m-h-tim-pine-carbon",
       "sourceId": "h-tim-pine-carbon",
-      "name": "樟子松碳化防腐木",
+      "name": "樟子松高温炭化防腐木地板",
       "englishName": "Pine carbonized preservative timber",
       "latinName": "",
-      "category": "木竹与生态合成",
+      "category": "高耐竹木",
       "categoryCode": "timber_eco",
       "bucket": "hard",
-      "spec": "樟子松碳化 · 户外木",
+      "spec": "140×28mm 深度物理高温炭化樟子松甲板 · 防腐木龙骨",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -4177,30 +4173,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：樟子松碳化面板",
-          "cost": 260
+          "name": "炭化面层",
+          "desc": "28mm厚 200℃无化学药剂深度高温同质炭化樟子松地板 + 耐候木油两遍"
         },
         {
-          "name": "找平结合层",
-          "desc": "龙骨：防腐木/镀锌钢",
-          "cost": 26
+          "name": "龙骨体系",
+          "desc": "40×50mm ACQ防腐木龙骨或铝合金副龙骨 @400mm + 304沉头螺钉"
         },
         {
           "name": "结构基层",
-          "desc": "架空：通风架空",
-          "cost": 30
+          "desc": "100mm C20混凝土平台找坡基层"
         },
         {
-          "name": "垫层基础",
-          "desc": "基层：垫块",
-          "cost": 16
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石夯实垫层"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "樟子松碳化 · 户外木 · 轻载基层",
+          "spec": "140×28mm 深度物理高温炭化樟子松甲板 · 防腐木龙骨（人行轻载基层）",
           "unitPrice": 323,
           "quota": {
             "surface": 221,
@@ -4211,7 +4203,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "樟子松碳化 · 户外木",
+          "spec": "140×28mm 深度物理高温炭化樟子松甲板 · 防腐木龙骨",
           "unitPrice": 380,
           "quota": {
             "surface": 260,
@@ -4222,7 +4214,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "樟子松碳化 · 户外木 · 加强配筋基层",
+          "spec": "140×28mm 深度物理高温炭化樟子松甲板 · 防腐木龙骨（车行/高荷载加强配筋基层）",
           "unitPrice": 486,
           "quota": {
             "surface": 333,
@@ -4236,13 +4228,13 @@
     {
       "id": "imp-m-h-tim-burnt",
       "sourceId": "h-tim-burnt",
-      "name": "深度表面碳化木",
+      "name": "烧杉工艺深度炭化木平台",
       "englishName": "Deep burnt-wood cladding",
       "latinName": "",
-      "category": "木竹与生态合成",
+      "category": "高耐竹木",
       "categoryCode": "timber_eco",
       "bucket": "hard",
-      "spec": "shou sugi ban 表面碳化 · 立面/地板",
+      "spec": "140×26mm 传统烧杉表面炭化拉丝防腐木板 · 铝合金龙骨",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -4271,30 +4263,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：表面深度碳化木",
-          "cost": 320
+          "name": "烧杉面层",
+          "desc": "26mm厚 明火烧杉炭化层刷除浮炭拉丝 + 户外哑光桐油封固面层"
         },
         {
-          "name": "找平结合层",
-          "desc": "龙骨：镀锌钢挂架/防腐木",
-          "cost": 31
+          "name": "龙骨体系",
+          "desc": "50×30×2.0mm 氧化铝合金耐腐龙骨 @400mm + 隐形卡件"
         },
         {
           "name": "结构基层",
-          "desc": "架空：通风空档 for 立面",
-          "cost": 34
+          "desc": "100mm C20混凝土地坪找坡1.5%"
         },
         {
-          "name": "垫层基础",
-          "desc": "基层：结构面/挂件",
-          "cost": 19
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石夯实基础"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "shou sugi ban 表面碳化 · 立面/地板 · 轻载基层",
+          "spec": "140×26mm 传统烧杉表面炭化拉丝防腐木板 · 铝合金龙骨（人行轻载基层）",
           "unitPrice": 391,
           "quota": {
             "surface": 272,
@@ -4305,7 +4293,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "shou sugi ban 表面碳化 · 立面/地板",
+          "spec": "140×26mm 传统烧杉表面炭化拉丝防腐木板 · 铝合金龙骨",
           "unitPrice": 460,
           "quota": {
             "surface": 320,
@@ -4316,7 +4304,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "shou sugi ban 表面碳化 · 立面/地板 · 加强配筋基层",
+          "spec": "140×26mm 传统烧杉表面炭化拉丝防腐木板 · 铝合金龙骨（车行/高荷载加强配筋基层）",
           "unitPrice": 589,
           "quota": {
             "surface": 410,
@@ -4330,13 +4318,13 @@
     {
       "id": "imp-m-h-tim-thermal",
       "sourceId": "h-tim-thermal",
-      "name": "热改性木",
+      "name": "北欧热改性云杉防腐木甲板",
       "englishName": "Thermally-modified timber",
       "latinName": "",
-      "category": "木竹与生态合成",
+      "category": "高耐竹木",
       "categoryCode": "timber_eco",
       "bucket": "hard",
-      "spec": "热改性处理（如樟子松/云杉）",
+      "spec": "120×26mm 212℃蒸汽热改性北欧云杉地板 · 隐形卡扣龙骨",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -4365,30 +4353,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：热改性木板",
-          "cost": 340
+          "name": "热改木面",
+          "desc": "26mm厚 Thermo-D级蒸汽热改性北欧云杉甲板（尺寸极稳防开裂）"
         },
         {
-          "name": "找平结合层",
-          "desc": "龙骨：镀锌钢/防腐木",
-          "cost": 33
+          "name": "龙骨体系",
+          "desc": "40×60mm 铝合金/热镀锌钢龙骨 @400mm + 侧槽隐形卡扣"
         },
         {
           "name": "结构基层",
-          "desc": "架空：通风架空",
-          "cost": 37
+          "desc": "100mm C20混凝土硬化找坡基层"
         },
         {
-          "name": "垫层基础",
-          "desc": "基层：垫块",
-          "cost": 20
+          "name": "碎石垫层",
+          "desc": "100mm 级配碎石垫层 + 素土夯实"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "热改性处理（如樟子松/云杉） · 轻载基层",
+          "spec": "120×26mm 212℃蒸汽热改性北欧云杉地板 · 隐形卡扣龙骨（人行轻载基层）",
           "unitPrice": 416,
           "quota": {
             "surface": 289,
@@ -4399,7 +4383,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "热改性处理（如樟子松/云杉）",
+          "spec": "120×26mm 212℃蒸汽热改性北欧云杉地板 · 隐形卡扣龙骨",
           "unitPrice": 490,
           "quota": {
             "surface": 340,
@@ -4410,7 +4394,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "热改性处理（如樟子松/云杉） · 加强配筋基层",
+          "spec": "120×26mm 212℃蒸汽热改性北欧云杉地板 · 隐形卡扣龙骨（车行/高荷载加强配筋基层）",
           "unitPrice": 627,
           "quota": {
             "surface": 435,
@@ -4446,7 +4430,7 @@
       "lossPct": 5,
       "cautions": "户外重竹需耐候等级确认",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -4513,7 +4497,8 @@
             "laborMachine": 63
           }
         }
-      }
+      },
+      "duplicateOf": "bamboo-deck"
     },
     {
       "id": "imp-m-h-tim-wpc",
@@ -4540,7 +4525,7 @@
       "lossPct": 5,
       "cautions": "共挤面层抗污耐磨，龙骨配套",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -4607,7 +4592,8 @@
             "laborMachine": 54
           }
         }
-      }
+      },
+      "duplicateOf": "deck"
     },
     {
       "id": "imp-m-h-tim-alu-grain",
@@ -4712,7 +4698,7 @@
       "category": "收边与细部",
       "categoryCode": "detail",
       "bucket": "hard",
-      "spec": "80mm · 草孔率≥40% 目标",
+      "spec": "80mm · 草孔率≥40%",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -4726,9 +4712,9 @@
       "demoMaterialPrice": 140,
       "demoConstCost": 80,
       "lossPct": 5,
-      "cautions": "承载与草孔率目标须按使用复核",
+      "cautions": "车行与人行区域按荷载选用配筋基层",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -4764,7 +4750,7 @@
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "80mm · 草孔率≥40% 目标 · 轻载基层",
+          "spec": "80mm · 草孔率≥40% · 轻载基层",
           "unitPrice": 187,
           "quota": {
             "surface": 119,
@@ -4775,7 +4761,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "80mm · 草孔率≥40% 目标",
+          "spec": "80mm · 草孔率≥40%",
           "unitPrice": 220,
           "quota": {
             "surface": 140,
@@ -4786,7 +4772,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "80mm · 草孔率≥40% 目标 · 加强配筋基层",
+          "spec": "80mm · 草孔率≥40% · 加强配筋基层",
           "unitPrice": 282,
           "quota": {
             "surface": 179,
@@ -4795,7 +4781,8 @@
             "laborMachine": 41
           }
         }
-      }
+      },
+      "duplicateOf": "grass"
     },
     {
       "id": "imp-m-h-d-steppers",
@@ -4822,7 +4809,7 @@
       "lossPct": 8,
       "cautions": "汀步间距按步距，草缝基层透水",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -4889,7 +4876,8 @@
             "laborMachine": 54
           }
         }
-      }
+      },
+      "duplicateOf": "stepping-stone"
     },
     {
       "id": "imp-m-h-d-whitegravel",
@@ -4916,7 +4904,7 @@
       "lossPct": 5,
       "cautions": "枯山水铺面，需防草布/砂层",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -4983,7 +4971,8 @@
             "laborMachine": 26
           }
         }
-      }
+      },
+      "duplicateOf": "zen-gravel"
     },
     {
       "id": "imp-m-h-d-pebble",
@@ -5009,7 +4998,7 @@
       "lossPct": 10,
       "cautions": "抛光石防滑性差，宜收边/干景",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -5076,18 +5065,19 @@
             "laborMachine": 32
           }
         }
-      }
+      },
+      "duplicateOf": "black-pebble"
     },
     {
       "id": "imp-m-h-d-volcanic",
       "sourceId": "h-d-volcanic",
-      "name": "黑色多孔火山岩散铺",
+      "name": "黑色多孔火山岩滤水散铺",
       "englishName": "Black porous volcanic rock",
       "latinName": "",
-      "category": "收边与细部",
+      "category": "砾石与覆盖",
       "categoryCode": "detail",
       "bucket": "hard",
-      "spec": "多孔火山岩 · 散铺",
+      "spec": "50mm厚 15-30mm蜂窝多孔火山岩砾石 · 雨水花园滤水覆盖",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -5115,30 +5105,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：多孔火山岩散铺 3-6cm",
-          "cost": 140
+          "name": "火山岩面层",
+          "desc": "50mm厚 15-30mm水洗红黑双色蜂窝多孔玄武火山岩砾石摊铺"
         },
         {
-          "name": "找平结合层",
-          "desc": "结合层：防草布",
-          "cost": 13
+          "name": "防草隔离",
+          "desc": "150g/㎡ 黑色高透水防草编织土工布搭接100mm地钉锚固"
         },
         {
-          "name": "结构基层",
-          "desc": "基层：碎石基层",
-          "cost": 15
+          "name": "透水垫层",
+          "desc": "60mm 粗砂与细砾石快速渗水调平层"
         },
         {
-          "name": "垫层基础",
-          "desc": "150mm 级配碎石夯实垫层",
-          "cost": 8
+          "name": "地基盲排",
+          "desc": "素土整平找坡2%（低洼处衔接HDPE软式透水管盲沟）"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "多孔火山岩 · 散铺 · 轻载基层",
+          "spec": "50mm厚 15-30mm蜂窝多孔火山岩砾石 · 雨水花园滤水覆盖（人行轻载基层）",
           "unitPrice": 170,
           "quota": {
             "surface": 119,
@@ -5149,7 +5135,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "多孔火山岩 · 散铺",
+          "spec": "50mm厚 15-30mm蜂窝多孔火山岩砾石 · 雨水花园滤水覆盖",
           "unitPrice": 200,
           "quota": {
             "surface": 140,
@@ -5160,7 +5146,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "多孔火山岩 · 散铺 · 加强配筋基层",
+          "spec": "50mm厚 15-30mm蜂窝多孔火山岩砾石 · 雨水花园滤水覆盖（车行/高荷载加强配筋基层）",
           "unitPrice": 256,
           "quota": {
             "surface": 179,
@@ -5194,7 +5180,7 @@
       "lossPct": 10,
       "cautions": "有机覆盖需补充，防止风害",
       "sourceType": "poke-import",
-      "reviewStatus": "imported-unverified",
+      "reviewStatus": "imported-duplicate-of-verified",
       "pricingStatus": "quota-baseline",
       "assetStatus": "pending-local-license",
       "sourceImgUrl": "",
@@ -5261,7 +5247,8 @@
             "laborMachine": 16
           }
         }
-      }
+      },
+      "duplicateOf": "pine-bark"
     },
     {
       "id": "imp-m-h-d-corten-edge",
@@ -5922,13 +5909,13 @@
     {
       "id": "imp-m-h-d-microcement",
       "sourceId": "h-d-microcement",
-      "name": "户外无缝防水艺术微水泥",
+      "name": "户外无缝防水艺术微水泥地坪",
       "englishName": "Outdoor seamless microcement",
       "latinName": "",
-      "category": "收边与细部",
+      "category": "整体地面",
       "categoryCode": "detail",
       "bucket": "hard",
-      "spec": "无缝防水微水泥 · 地面/墙面",
+      "spec": "3mm户外双组分防水抗裂微水泥 · 极简无缝庭院露台地坪",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -5957,30 +5944,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：户外微水泥无缝",
-          "cost": 320
+          "name": "微水泥面层",
+          "desc": "双道户外高强微水泥批刮打磨 + 双组分脂肪族聚氨酯哑光防滑罩面"
         },
         {
-          "name": "找平结合层",
-          "desc": "底涂：抗裂网格+界面剂",
-          "cost": 29
+          "name": "抗裂找平",
+          "desc": "粗颗粒微水泥底料内嵌160g/㎡耐碱玻纤抗裂网格布 + 环氧防潮底涂"
         },
         {
           "name": "结构基层",
-          "desc": "基层：抹灰/结构面",
-          "cost": 32
+          "desc": "100mm C25抗裂钢筋网片细石混凝土基层（含水率≤8%）"
         },
         {
-          "name": "垫层基础",
-          "desc": "罩面：聚氨酯防水罩面",
-          "cost": 17
+          "name": "防潮垫层",
+          "desc": "PE防潮膜 + 120mm 级配碎石压实垫层"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "无缝防水微水泥 · 地面/墙面 · 轻载基层",
+          "spec": "3mm户外双组分防水抗裂微水泥 · 极简无缝庭院露台地坪（人行轻载基层）",
           "unitPrice": 382,
           "quota": {
             "surface": 272,
@@ -5991,7 +5974,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "无缝防水微水泥 · 地面/墙面",
+          "spec": "3mm户外双组分防水抗裂微水泥 · 极简无缝庭院露台地坪",
           "unitPrice": 450,
           "quota": {
             "surface": 320,
@@ -6002,7 +5985,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "无缝防水微水泥 · 地面/墙面 · 加强配筋基层",
+          "spec": "3mm户外双组分防水抗裂微水泥 · 极简无缝庭院露台地坪（车行/高荷载加强配筋基层）",
           "unitPrice": 576,
           "quota": {
             "surface": 410,
@@ -6204,13 +6187,13 @@
     {
       "id": "imp-m-h-d-translucent",
       "sourceId": "h-d-translucent",
-      "name": "树脂透光云石板 (LED)",
+      "name": "LED背光树脂透光云石景墙饰面板",
       "englishName": "Resin translucent cloud slab",
       "latinName": "",
       "category": "收边与细部",
       "categoryCode": "detail",
       "bucket": "hard",
-      "spec": "树脂透光板 + LED 背光",
+      "spec": "18mm高透树脂云石饰面板 + IP67暖白LED匀光灯箱基层（立面景墙/吧台细部）",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -6293,7 +6276,8 @@
             "laborMachine": 127
           }
         }
-      }
+      },
+      "detailOnly": true
     },
     {
       "id": "imp-m-h-d-glassbrick",
@@ -6860,13 +6844,13 @@
     {
       "id": "imp-m-h-d-grassgrid",
       "sourceId": "h-d-grassgrid",
-      "name": "透水草坪格",
+      "name": "HDPE蜂窝承重透水草坪格",
       "englishName": "Permeable grass grid",
       "latinName": "",
-      "category": "收边与细部",
+      "category": "生态铺装",
       "categoryCode": "detail",
       "bucket": "hard",
-      "spec": "塑料/混凝土透水草坪格",
+      "spec": "50mm高 HDPE蜂窝植草格嵌果岭草 · 生态停车与消防汀步",
       "unit": "㎡",
       "density": "",
       "careNotes": "",
@@ -6894,30 +6878,26 @@
       },
       "constructionLayers": [
         {
-          "name": "面层材料",
-          "desc": "面层：透水草坪格",
-          "cost": 100
+          "name": "嵌草格栅",
+          "desc": "50mm高 改性HDPE蜂窝锁扣承重植草格（抗压≥150t/㎡）内填营养土播果岭草"
         },
         {
-          "name": "找平结合层",
-          "desc": "填充：种植土+草籽/草皮",
-          "cost": 14
+          "name": "保水找平",
+          "desc": "30mm 中粗河砂混泥炭保水透水找平层"
         },
         {
-          "name": "结构基层",
-          "desc": "基层：级配碎石透水基层",
-          "cost": 16
+          "name": "承重透水层",
+          "desc": "150mm 级配碎石嵌锁压实透水基层 + 200g透水土工布"
         },
         {
-          "name": "垫层基础",
-          "desc": "150mm 级配碎石夯实垫层",
-          "cost": 9
+          "name": "素土路基",
+          "desc": "素土分层夯实（重型击实度≥93%，兼顾雨季盲排渗蓄）"
         }
       ],
       "specs": {
         "eco": {
           "label": "经济轻载做法",
-          "spec": "塑料/混凝土透水草坪格 · 轻载基层",
+          "spec": "50mm高 HDPE蜂窝植草格嵌果岭草 · 生态停车与消防汀步（人行轻载基层）",
           "unitPrice": 140,
           "quota": {
             "surface": 85,
@@ -6928,7 +6908,7 @@
         },
         "std": {
           "label": "标准施工做法",
-          "spec": "塑料/混凝土透水草坪格",
+          "spec": "50mm高 HDPE蜂窝植草格嵌果岭草 · 生态停车与消防汀步",
           "unitPrice": 165,
           "quota": {
             "surface": 100,
@@ -6939,7 +6919,7 @@
         },
         "premium": {
           "label": "加强重载做法",
-          "spec": "塑料/混凝土透水草坪格 · 加强配筋基层",
+          "spec": "50mm高 HDPE蜂窝植草格嵌果岭草 · 生态停车与消防汀步（车行/高荷载加强配筋基层）",
           "unitPrice": 211,
           "quota": {
             "surface": 128,

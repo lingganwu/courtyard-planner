@@ -1,6 +1,6 @@
 /**
- * 灵感屋 · 庭院设计百宝箱 — 前端主控 (Atelier Studio Edition v2.2)
- * 100% 本地高清实景图库 + 精校多规格施工定额 + 真·动态五层植物天际线与四季物候诊断 + 全功能闭环
+ * 灵感屋 · 庭院设计百宝箱 — 前端主控 (Atelier Studio Edition v2.3)
+ * 100% 本地高清实景图库 + 精校多规格施工定额 + 真·动态五层植物天际线与四季物候诊断 + 零假零价极速启动
  */
 import {
   balanceSpace, filterPlants, buildBOQ, boqTotal, buildBudgetSummary, toCSV,
@@ -9,7 +9,7 @@ import {
   defaultFeatureQty, HARDSCAPE_DETAILS, defaultDetailQty, roundToSum
 } from './src/core.js';
 import {
-  mergePlants, mergeMaterials, statusLabel, hasLicensedImage,
+  mergePlants, mergeMaterials, filterGroundPavingMaterials, statusLabel, hasLicensedImage,
   imagePath, materialImagePath, priceLabel, priceTypeTag
 } from './src/catalog.js';
 import { inferBorderLayer, materialSectionSvg } from './src/illustrations.js';
@@ -86,6 +86,21 @@ function syncBodyScrollLock() {
   document.body.classList.toggle('modal-open', anyOpen);
 }
 
+/** 精准章节锚点跳转：动态扣除吸顶栏当前高度（适配桌面单行与平板/移动端双行吸顶栏） */
+function scrollToSection(selector) {
+  if (!selector || !selector.startsWith('#')) return;
+  const target = $(selector);
+  if (!target) return;
+  const stickyEl = $('.sticky');
+  const offset = (stickyEl ? stickyEl.offsetHeight : 64) + 18;
+  if (typeof window.scrollTo === 'function' && typeof target.getBoundingClientRect === 'function') {
+    const top = Math.max(0, target.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0) - offset);
+    window.scrollTo({ top, behavior: 'smooth' });
+  } else if (typeof target.scrollIntoView === 'function') {
+    target.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+
 /** 解析本地图片路径：仓库服务器直读 ./public/assets/*.jpg；单文件离线预览直读内嵌实景 Base64 图表 */
 function resolvePhoto(relPath) {
   if (!relPath) return '';
@@ -118,8 +133,6 @@ function closeAllModals() {
   syncBodyScrollLock();
 }
 
-/** 最大余数法整数平账：确保前端显示的各项整数金额相加严格等于综合单价显示整数 */
-
 /** 从工程规格文本中提取植物真实高度（米），用于五层垂直天际线动态标高计算 */
 function parsePlantHeightMeters(specStr, layerCode = 'L3') {
   const s = String(specStr || '');
@@ -147,21 +160,33 @@ function isSunConflictInNorthYard(p, sunSetting) {
   return FULL_SUN_ONLY_RE.test(p.name || '');
 }
 
-/* ---------------- 数据加载 ---------------- */
+/* ---------------- 数据加载（支持内嵌单文件 / 预打包单请求极速启动 / 8文件回退） ---------------- */
 async function loadData() {
   let plantsDoc, eng, matDoc, featDoc, plantsEnriched, matsImp, plantsRegional, stylesDoc;
   if (typeof window !== 'undefined' && window.__INLINE_DATA_BUNDLE__) {
     ({ plantsDoc, eng, matDoc, featDoc, plantsEnriched, matsImp, plantsRegional, stylesDoc } = window.__INLINE_DATA_BUNDLE__);
   } else {
-    const files = [
-      './src/data/plants.verified.enriched.json', './src/data/engineering.json',
-      './src/data/materials.json', './src/data/features.json',
-      './src/data/plants.enriched.json', './src/data/materials.imported.json',
-      './src/data/plants.regional.json', './src/data/styles.json'
-    ];
-    const res = await Promise.all(files.map(f => fetch(f)));
-    if (res.some(r => !r.ok)) throw new Error('本地数据文件加载失败');
-    [plantsDoc, eng, matDoc, featDoc, plantsEnriched, matsImp, plantsRegional, stylesDoc] = await Promise.all(res.map(r => r.json()));
+    let loadedFromBundle = false;
+    try {
+      const bRes = await fetch('./src/data/boot-bundle.json');
+      if (bRes && bRes.ok) {
+        ({ plantsDoc, eng, matDoc, featDoc, plantsEnriched, matsImp, plantsRegional, stylesDoc } = await bRes.json());
+        loadedFromBundle = !!(plantsDoc && eng && matDoc && featDoc);
+      }
+    } catch {
+      loadedFromBundle = false;
+    }
+    if (!loadedFromBundle) {
+      const files = [
+        './src/data/plants.verified.enriched.json', './src/data/engineering.json',
+        './src/data/materials.json', './src/data/features.json',
+        './src/data/plants.enriched.json', './src/data/materials.imported.json',
+        './src/data/plants.regional.json', './src/data/styles.json'
+      ];
+      const res = await Promise.all(files.map(f => fetch(f)));
+      if (res.some(r => !r.ok)) throw new Error('本地数据文件加载失败');
+      [plantsDoc, eng, matDoc, featDoc, plantsEnriched, matsImp, plantsRegional, stylesDoc] = await Promise.all(res.map(r => r.json()));
+    }
   }
 
   const merged = mergePlants(plantsDoc, {
@@ -176,14 +201,8 @@ async function loadData() {
   ENGINEERING = eng;
   Object.assign(ENGINEERING.entries, merged.engineeringEntries);
   MATERIALS = mergedMats.materials;
-  // 主地面铺装选材墙：严格限定为按 ㎡ 计量的纯地面铺装与散铺面层（排除凉亭/置石/井盖/线性排水/墙面挂板/收边条，杜绝“60㎡全院铺满60座井盖或凉亭”！）
-  const NON_GROUND_RE = /凉亭|阳光顶|茅草|挂板|真石漆|文化石|劈开砖|景墙|置石|驳岸|防水层|花箱|井盖|篦子|箅子|排水沟|收边|隔离|压顶|路缘石|立缘石|线条|围篱|格栅构件/;
-  HARD_MATERIALS = MATERIALS.filter(m =>
-    m.bucket !== 'soft' &&
-    (m.unit || '㎡') === '㎡' &&
-    m.category !== '金属与收边' &&
-    !NON_GROUND_RE.test(`${m.name} ${m.spec || ''}`)
-  );
+  // 主地面铺装选材墙：35 项零重名纯地面铺装（剔除跨库重名异价项、收边与细部标签项及立面/构筑物）
+  HARD_MATERIALS = filterGroundPavingMaterials(MATERIALS);
   FEATURES = featDoc.features;
   STYLES = stylesDoc.styles || [];
   PLANTS_BY_ID = Object.fromEntries(PLANTS.map(p => [p.id, p]));
@@ -203,9 +222,9 @@ async function loadData() {
   FEAT_CATEGORIES = ['全部', ...new Set(FEATURES.map(f => f.category))];
 
   const v = merged.stats.verified, im = merged.stats.imported;
-  const imgCount = PLANTS.filter(p => hasLicensedImage(p)).length;
+  const imgCount = PLANTS.filter(p => hasLicensedImage(p) || imagePath(p)).length;
   const pricedCount = PLANTS.filter(p => (ENGINEERING.entries[p.id]?.base || 0) > 0).length;
-  $('#dataStatus').textContent = `植物 ${PLANTS.length} 种（精校核验 ${v} · 扩展图谱 ${im}）· 地面铺装 ${HARD_MATERIALS.length} 项 · 收边排水节点 ${HARDSCAPE_DETAILS.length} 项 · 水系小品灯具 ${FEATURES.length} 项 · 本地实景图 ${imgCount + MATERIALS.length + FEATURES.length + 5} 张 · 定额单价覆盖 ${pricedCount}/${PLANTS.length}`;
+  $('#dataStatus').textContent = `植物 ${PLANTS.length} 种（精校核验 ${v} · 扩展图谱 ${im}）· 地面铺装 ${HARD_MATERIALS.length} 项 · 收边细部节点 ${HARDSCAPE_DETAILS.length} 项 · 水系小品灯具 ${FEATURES.length} 项 · 本地实景图 ${imgCount + MATERIALS.length + FEATURES.length + 5} 张 · 定额单价覆盖 ${pricedCount}/${PLANTS.length}`;
   $('#plantLibStat').textContent = `全库 ${PLANTS.length} 种实景（8区核验 ${v} 种）`;
   $('#pickerSource').textContent = `全目录 ${PLANTS.length} 种本地实景照片 · 已核验 ${v} / 导入 ${im} · 规格与定额精校全覆盖`;
 }
@@ -297,7 +316,6 @@ function handleSpaceInput(changedId) {
       }
     }
   } else {
-    // 默认 auto 模式：水景自动补差 100 - g - p
     if (g + p > 100) {
       if (changedId === 'green') p = 100 - g;
       else g = 100 - p;
@@ -391,7 +409,7 @@ function renderFlowerBorderReal() {
   const photoStageHtml = `
     <div class="border-photo-stage" ${isPhotoMode ? '' : 'hidden'} data-zoom-src="${esc(heroPhoto)}" data-zoom-title="华中8区五层花境实景配置全景" data-zoom-desc="从后至前依次为：上木造型罗汉松与红枫骨干层 → 中华木绣球与海桐球骨架层 → 蓝花鼠尾草、松果菊、细叶芒主调层 → 焦糖矾根与花叶玉簪镶边层 → 耐候钢收边与果岭草坪层。">
       <span class="atelier-watermark">灵感屋</span>
-      <img src="${esc(heroPhoto)}" alt="庭院五层花境实景全景图" loading="lazy">
+      <img src="${esc(heroPhoto)}" alt="庭院五层花境实景全景图" loading="eager">
       <div class="border-layer-badges">
         <div class="bl-card"><div class="bl-card-head"><span>L5 上木骨干层 (2.5–6.0m)</span>${badgeCount(buckets.L5)}</div><b>${fmtNames(buckets.L5, '特选造型罗汉松 · 羽毛枫 · 银杏')}</b></div>
         <div class="bl-card"><div class="bl-card-head"><span>L4 背景骨架层 (1.2–2.5m)</span>${badgeCount(buckets.L4)}</div><b>${fmtNames(buckets.L4, '中华木绣球 · 南天竹 · 孝顺竹')}</b></div>
@@ -401,7 +419,7 @@ function renderFlowerBorderReal() {
       </div>
     </div>`;
 
-  // 2. 动态五层天际线立面剖面台（真实标高联动 + 12月物候色谱 + 微气候诊断）
+  // 2. 动态五层天际线立面剖面台（真实标高联动 + 天际线头像即时加载 loading="eager" + 12月物候色谱）
   const layerDefs = [
     { code: 'L5', title: 'L5 上木天际层', range: '2.5–6.0m', full: 'L5-上木骨干层(2.5-6m)', minPx: 195, maxPx: 246 },
     { code: 'L4', title: 'L4 背景骨架层', range: '1.2–2.5m', full: 'L4-背景骨架层(1.2-2.5m)', minPx: 148, maxPx: 192 },
@@ -429,7 +447,6 @@ function renderFlowerBorderReal() {
     }
 
     const maxH = Math.max(...items.map(x => x.hMeters));
-    // 将实际米高映射为阶梯立面柱高（随切换中小苗/标配苗/特选苗动态长高或降低！）
     const ratio = Math.min(1, maxH / 5.6);
     const pillarPx = Math.round(Math.max(ld.minPx, Math.min(250, 74 + Math.sqrt(ratio) * 176)));
 
@@ -437,7 +454,7 @@ function renderFlowerBorderReal() {
       const src = resolvePhoto(imagePath(it.p));
       const tierShort = it.tier === 'eco' ? '中小' : it.tier === 'premium' ? '特选' : '标配';
       return `<div class="sky-node">
-        <img src="${esc(src)}" alt="${esc(it.p.name)}" loading="eager"
+        <img src="${esc(src)}" alt="${esc(it.p.name)}" width="34" height="34" loading="eager" decoding="sync"
           data-zoom-src="${esc(src)}" data-zoom-title="${esc(it.p.name)}（${esc(it.p.latinName)}）"
           data-zoom-desc="当前选配：${esc(it.sInfo.spec)} · 数量 ${it.qty}${esc(it.e.unit)}">
         <div class="sky-node-meta">
@@ -593,7 +610,7 @@ function renderChosen() {
 
       return `<article class="plant-card">
         <div class="pc-top">
-          <img class="plant-thumb" src="${esc(src)}" alt="${esc(p.name)}"
+          <img class="plant-thumb" src="${esc(src)}" alt="${esc(p.name)}" width="74" height="74" loading="eager"
             data-zoom-src="${esc(src)}" data-zoom-title="${esc(p.name)}（${esc(p.latinName)}）"
             data-zoom-desc="${esc(sInfo.spec)} · ${esc(p.zone8Note || p.careNotes || '')}">
           <div class="pc-title-box">
@@ -652,17 +669,19 @@ function renderFeatures() {
     ? FEATURES
     : FEATURES.filter(f => f.category === state.featCategoryFilter);
 
-  $('#featureGrid').innerHTML = list.map(f => {
+  const isFiltered = state.featCategoryFilter !== '全部';
+  $('#featureGrid').innerHTML = list.map((f, idx) => {
     const on = state.chosenFeatures.includes(f.id);
     const unitPrice = Math.round((f.price || 0) * st.grade);
     const autoQty = defaultFeatureQty(f, space);
     const isManual = state.featQtyAdjust[f.id] !== undefined;
     const qty = isManual ? Number(state.featQtyAdjust[f.id]) : autoQty;
     const src = resolvePhoto('./public/assets/' + f.localImage);
+    const loadAttr = (isFiltered || idx < 8) ? 'eager' : 'lazy';
 
     return `<article class="feature-card ${on ? 'active' : ''}" data-feature="${esc(f.id)}">
       <div class="feat-thumb">
-        <img src="${esc(src)}" alt="${esc(f.name)}" loading="lazy">
+        <img src="${esc(src)}" alt="${esc(f.name)}" loading="${loadAttr}">
         <span class="feat-cat-tag">${esc(f.category)}</span>
         <button type="button" class="zoom-pill" data-zoom-src="${esc(src)}" data-zoom-title="${esc(f.name)}" data-zoom-desc="${esc(f.spec)} · ${esc((f.layers || []).join(' / '))}">放大实景</button>
         <span class="sel-pill">${on ? '✓ 已入册' : '＋ 选配'}</span>
@@ -690,7 +709,7 @@ function renderFeatures() {
   }).join('');
 }
 
-/* ---------------- 渲染：硬景铺装选材墙（57项纯地面铺装 + 8项收边排水节点 + 搜索 + CAD构造断面） ---------------- */
+/* ---------------- 渲染：硬景铺装选材墙（35项零重名纯地面铺装 + 9项收边排水细部节点 + 搜索 + CAD构造断面） ---------------- */
 function computeClosedSevenRows(m, qb, grade) {
   const targetInt = Math.round(qb.total || 0);
   if (m.pricingMode !== 'flat' && (state.materialTier === 'std' || !(m.specs && m.specs[state.materialTier]))) {
@@ -746,7 +765,7 @@ function renderMaterials() {
     visibleMats = [selectedObj, ...visibleMats];
   }
 
-  $('#materialGrid').innerHTML = visibleMats.length ? visibleMats.map(m => {
+  $('#materialGrid').innerHTML = visibleMats.length ? visibleMats.map((m, idx) => {
     const qb = materialQuotaBreakdown(m, st.grade, m.id === state.selectedMaterial ? state.materialTier : 'std');
     const src = resolvePhoto(materialImagePath(m));
     const tot = qb.total || 1;
@@ -754,10 +773,12 @@ function renderMaterials() {
     const p2 = Math.round(qb.rows.bedding / tot * 100);
     const p3 = Math.round(qb.rows.structuralBase / tot * 100);
     const p4 = Math.max(2, 100 - p1 - p2 - p3);
+    // 搜索与分类筛选时强制即时加载，杜绝动态筛选后图片懒加载留白
+    const loadMode = (mkw || visibleMats.length <= 14 || idx < 12) ? 'eager' : 'lazy';
 
     return `<button class="material ${m.id === state.selectedMaterial ? 'active' : ''}" data-mat="${esc(m.id)}" type="button">
       <div class="mat-thumb">
-        <img src="${esc(src)}" alt="${esc(m.name)}" loading="lazy">
+        <img src="${esc(src)}" alt="${esc(m.name)}" loading="${loadMode}">
         ${m.category ? `<span class="mat-cat-pill">${esc(m.category)}</span>` : ''}
       </div>
       <b>${esc(m.name)}</b>
@@ -771,7 +792,7 @@ function renderMaterials() {
       </span>
       <span class="mat-mini-quota">${(() => { const [cS, cB, cBase, cL] = roundToSum([qb.rows.surface, qb.rows.bedding, qb.rows.structuralBase, qb.rows.laborMachine], Math.round(qb.total)); return `面层¥${cS} · 基层¥${cB + cBase} · 人工机械¥${cL}`; })()}</span>
     </button>`;
-  }).join('') : '<div class="empty">未检索到匹配的硬景材料，请清空材料检索词后重试。</div>';
+  }).join('') : '<div class="empty">未检索到匹配的地面铺装材料（收边条/排水沟/透光云石板请见下方细部构造加配区），请清空检索词重试。</div>';
 
   const m = selectedObj;
   const qb = materialQuotaBreakdown(m, st.grade, state.materialTier);
@@ -795,7 +816,7 @@ function renderMaterials() {
     } else {
       photoBanner.innerHTML = `<div class="mat-hero-photo" data-zoom-src="${esc(selSrc)}" data-zoom-title="${esc(m.name)}" data-zoom-desc="${esc(qb.spec || m.spec)} · ${esc(m.note || '')}">
         <span class="atelier-watermark">灵感屋</span>
-        <img src="${esc(selSrc)}" alt="${esc(m.name)}实景特写">
+        <img src="${esc(selSrc)}" alt="${esc(m.name)}实景特写" loading="eager">
         <span class="mat-photo-badge">实景铺装微距 · 点击放大</span>
       </div>`;
     }
@@ -971,7 +992,7 @@ function renderOwnerView(rows, summary, st) {
     <p class="note">业主汇报提案版与施工预算定额版完全同源平账：分部分项直接费 ${money(summary.directTotal)}${summary.measureCost ? ' + 工况措施费 ' + money(summary.measureCost) : ''}${summary.regionalAdjCost ? ' + 区域与质保调差 ' + money(summary.regionalAdjCost) : ''}${summary.taxCost ? ' + 增值税销项税额 ' + money(summary.taxCost) : ''} = ${money(summary.grandTotal)}。</p>`;
 }
 
-/* ---------------- 风格选择（100% 本地高清实景封面照片） ---------------- */
+/* ---------------- 风格选择（100% 本地高清实景封面照片，首屏即时渲染） ---------------- */
 function renderStyles() {
   if (!STYLES.length) return;
   $('#styleGrid').innerHTML = STYLES.map(s => {
@@ -981,7 +1002,7 @@ function renderStyles() {
     <button class="style-card ${isActive ? 'active' : ''}" data-style="${esc(s.id)}" type="button">
       <div class="style-cover">
         <span class="atelier-watermark">灵感屋</span>
-        <img src="${esc(coverSrc)}" alt="${esc(s.name)}实景" loading="lazy">
+        <img src="${esc(coverSrc)}" alt="${esc(s.name)}实景" loading="eager">
         <span class="style-check">✓ 当前风格</span>
         ${s.scene ? `<span class="style-scene-overlay">${esc(s.scene)}</span>` : ''}
       </div>
@@ -1112,7 +1133,7 @@ function renderAll() {
   renderOverrides();
 }
 
-/* ---------------- 选品图鉴抽屉（精准检索 + 智能去重开关） ---------------- */
+/* ---------------- 选品图鉴抽屉（精准检索 + 全层级智能去重开关） ---------------- */
 function chips(id, items, key) {
   const el = $(id);
   if (!el) return;
@@ -1160,8 +1181,8 @@ function renderPicker() {
   if (state.filters.source === '已核验') list = list.filter(p => p.reviewStatus === 'botanical-verified');
   if (state.filters.source === '导入待复核') list = list.filter(p => String(p.reviewStatus).startsWith('imported'));
 
-  // 当未专门查看「导入待复核」层且开启「隐藏同名重复项」时，自动剔除同名低优先级重复条目（保留不同名品种如特选造型罗汉松 vs 罗汉松！）
-  if (state.dedupPicker && state.filters.source === '全部') {
+  // 开启「隐藏同名重复项」时，在全部及导入筛选视图下均自动折叠跨批次同名冗余条目（保留不同规格品系如特选造型罗汉松 vs 罗汉松）
+  if (state.dedupPicker) {
     const seenNames = new Set();
     list = list.filter(p => {
       const nm = String(p.name || '').trim();
@@ -1372,6 +1393,15 @@ function bindEvents() {
     if (z) {
       e.stopPropagation();
       openLightbox(z.dataset.zoomSrc, z.dataset.zoomTitle, z.dataset.zoomDesc);
+      return;
+    }
+    const navAnchor = e.target.closest('.topbar a[href^="#"], .steps a[href^="#"]');
+    if (navAnchor) {
+      const hash = navAnchor.getAttribute('href');
+      if (hash && hash.length > 1 && $(hash)) {
+        e.preventDefault();
+        scrollToSection(hash);
+      }
     }
   });
 
@@ -1618,7 +1648,7 @@ function bindEvents() {
           const cur = state.detailQtyAdjust[did] !== undefined
             ? Number(state.detailQtyAdjust[did])
             : defaultDetailQty(det, space, (state.chosen.chosenTrees || []).length || 2);
-          const step = det && (det.unit === '延米' || det.unit === '㎡') ? 2 : 1;
+          const step = det && det.step ? det.step : (det && (det.unit === '延米' || det.unit === '㎡') ? 2 : 1);
           state.detailQtyAdjust[did] = Math.max(1, round(cur + (qBtn.dataset.detqty === 'inc' ? step : -step), 2));
         }
         renderMaterials(); renderBOQ(); renderOverrides();
@@ -1799,12 +1829,11 @@ function bindEvents() {
 
   $$('.bb-view').forEach(b => b.onclick = () => {
     setBoqView(b.dataset.bbview);
-    $('#boq').scrollIntoView({ behavior: 'smooth' });
+    scrollToSection('#boq');
   });
 
   $$('[data-goto]').forEach(b => b.onclick = () => {
-    const target = $(b.dataset.goto);
-    if (target) target.scrollIntoView({ behavior: 'smooth' });
+    scrollToSection(b.dataset.goto);
   });
 
   const stepLinks = [...document.querySelectorAll('.steps a')];
@@ -1831,13 +1860,16 @@ function bindEvents() {
     state.chosen.chosenShrubs = [...DEFAULT_SHRUBS];
     state.chosen.chosenGround = [...DEFAULT_GROUND];
     state.chosenFeatures = [...DEFAULT_FEATURES];
-  state.chosenDetails = ['det-corten-edge', 'det-linear-drain'];
-  state.detailQtyAdjust = {};
+    state.chosenDetails = ['det-corten-edge', 'det-linear-drain'];
+    state.detailQtyAdjust = {};
     bindEvents();
     loadCurrent();
     renderAll();
+    document.body.classList.remove('app-loading');
   } catch (err) {
     console.error(err);
+    document.body.classList.remove('app-loading');
+    $$('[data-loading-slot]').forEach(el => { el.textContent = '待加载'; });
     $('#dataStatus').textContent = '数据加载失败：' + err.message + '（请通过本地/内网静态服务器打开，或使用离线单文件版）';
     $('#dataStrip').classList.add('error');
   }

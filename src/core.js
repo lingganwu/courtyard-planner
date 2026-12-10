@@ -323,16 +323,17 @@ export function materialBreakdownRows(mat, grade = 1, matTier = 'std') {
   };
 }
 
-/** 硬景收边、线性排水、隐形井盖与顶板防水细部构造选配标准库（按真实延米/座/套/㎡独立计入BOQ，绝不顶替主地面铺装） */
+/** 硬景收边、线性排水、隐形井盖、顶板防水与透光云石细部构造选配标准库（按真实延米/座/套/㎡独立计入BOQ，绝不顶替主地面铺装） */
 export var HARDSCAPE_DETAILS = [
   { id: 'det-corten-edge', name: '耐候钢板折弯草石隔离收边', spec: 'H150×3mm 预锈化耐候钢收边条+锚固钎', unit: '延米', price: 145, img: 'materials/steel.jpg', mode: 'greenPerim' },
   { id: 'det-granite-curb', name: '芝麻灰整石花岗岩路缘石/压顶', spec: '1000×150×100mm 火烧倒角整石+C15靠背', unit: '延米', price: 165, img: 'materials/granite-curb.jpg', mode: 'pavingPerim' },
-  { id: 'det-alu-edge', name: '高强铝合金隐形L型草石收边条', spec: 'H100×3mm 航空铝折弯收边+地钉固定', unit: '延米', price: 88, img: 'materials/imp-m-h-d-ss-edge.jpg', mode: 'greenPerim' },
+  { id: 'det-alu-edge', name: '高强铝合金隐形L型草石收边条', spec: 'H100×3mm 氧化古铜铝折弯收边+地钉固定', unit: '延米', price: 88, img: 'materials/imp-m-h-d-alu-hidden.jpg', mode: 'greenPerim' },
   { id: 'det-linear-drain', name: '304不锈钢隐形缝隙式线性排水沟', spec: '树脂砼U型沟体 + 304双缝隙盖板', unit: '延米', price: 320, img: 'materials/imp-m-h-d-linear-drain.jpg', mode: 'drainLen' },
-  { id: 'det-sunk-manhole', name: '304不锈钢嵌入式下沉隐形化妆井盖', spec: '700×700×80mm 可铺石材承重隐形井盖', unit: '座', price: 680, img: 'materials/black-basalt.jpg', mode: 'fixed2' },
+  { id: 'det-sunk-manhole', name: '304不锈钢嵌入式下沉隐形化妆井盖', spec: '700×700×80mm 同质花岗岩嵌铺隐形井盖', unit: '座', price: 680, img: 'materials/imp-m-h-d-sunk-manhole.jpg', mode: 'fixed2' },
   { id: 'det-tree-grate', name: '树池激光雕刻304不锈钢透水篦子', spec: '1200×1200×4mm 氟碳灰不锈钢树池盖板', unit: '套', price: 960, img: 'materials/imp-m-h-d-tree-grate.jpg', mode: 'treeCount' },
-  { id: 'det-silt-well', name: '庭院成品沉砂井与防臭雨水口套件', spec: '400×400×600mm HDPE沉砂井+提篮格栅', unit: '座', price: 450, img: 'materials/black-pebble.jpg', mode: 'fixed2' },
-  { id: 'det-roof-wp', name: '地下室顶板庭院SBS耐根穿刺防水层', spec: '4mm铜胎基SBS耐根穿刺卷材+疏水板保护层', unit: '㎡', price: 135, img: 'materials/imp-m-h-d-concrete-panel.jpg', mode: 'totalArea' }
+  { id: 'det-silt-well', name: '庭院成品沉砂井与防臭雨水口套件', spec: '400×400×600mm HDPE沉砂井+球墨铸铁箅子', unit: '座', price: 450, img: 'materials/imp-m-h-d-silt-grate.jpg', mode: 'fixed2' },
+  { id: 'det-roof-wp', name: '地下室顶板庭院SBS耐根穿刺防水层', spec: '4mm铜胎基SBS耐根穿刺卷材+HDPE疏水板', unit: '㎡', price: 135, img: 'materials/imp-m-h-d-roof-waterproof.jpg', mode: 'totalArea' },
+  { id: 'det-led-onyx', name: 'LED背光树脂透光云石景墙/踏步饰面', spec: '18mm高透树脂云石板+IP67暖白LED匀光灯膜+不锈钢龙骨', unit: '㎡', price: 940, img: 'materials/imp-m-h-d-translucent.jpg', mode: 'accentArea', step: 4 }
 ];
 
 export function defaultDetailQty(det, space, treeCount = 2) {
@@ -342,6 +343,7 @@ export function defaultDetailQty(det, space, treeCount = 2) {
   if (det.mode === 'drainLen') return Math.max(4, Math.round(Math.sqrt(Math.max(4, space.pavingArea)) * 1.8));
   if (det.mode === 'treeCount') return Math.max(1, treeCount || 2);
   if (det.mode === 'totalArea') return Math.max(10, round(space.totalArea, 2));
+  if (det.mode === 'accentArea') return 4;
   return 2;
 }
 

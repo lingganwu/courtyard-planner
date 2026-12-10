@@ -57,6 +57,7 @@
           "ginkgo-biloba"
         ],
         "shrubs": [
+          "viburnum-macrocephalum",
           "pittosporum-tobira",
           "ilex-cornuta-fortunei"
         ],
@@ -93,6 +94,7 @@
           "prunus-yedoensis"
         ],
         "shrubs": [
+          "syringa-oblata",
           "hydrangea-macrophylla-endless",
           "hydrangea-paniculata-limelight",
           "rosa-chinensis"
@@ -101,7 +103,8 @@
           "salvia-nemorosa",
           "echinacea-purpurea",
           "heuchera-micrantha",
-          "nepeta-faassenii"
+          "nepeta-faassenii",
+          "nymphaea-tetragona"
         ],
         "material": "brick",
         "features": [
@@ -133,7 +136,8 @@
         ],
         "shrubs": [
           "ilex-crenata-convexa",
-          "bambusa-multiplex"
+          "bambusa-multiplex",
+          "camellia-sasanqua"
         ],
         "ground": [
           "leucobryum-glaucum",

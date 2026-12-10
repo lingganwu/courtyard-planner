@@ -3851,3 +3851,143 @@ body.dark .sun-warn-tag {
 @media screen and (max-width: 640px) {
   .detail-addon-grid { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   17. 顶部灵感屋主站入口、首屏零假零价加载态、3×3 九宫格细部构造与页脚内链
+   ========================================================================== */
+.topbar {
+  gap: 12px;
+}
+
+.brand-text small {
+  letter-spacing: 0.08em;
+}
+
+.topbar nav {
+  gap: 2px;
+  min-width: 0;
+}
+
+.topbar nav a {
+  padding: 6px 9px;
+  font-size: 12.5px;
+}
+
+.top-actions {
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.top-actions .ghost {
+  padding: 7px 12px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.home-link {
+  text-decoration: none;
+  border-color: rgba(201, 166, 107, 0.48);
+  background: rgba(201, 166, 107, 0.11);
+  color: #f6efe1;
+}
+
+.home-link svg {
+  color: #dfc08a;
+  flex-shrink: 0;
+}
+
+.home-link .home-domain {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: #dfc08a;
+  letter-spacing: 0.01em;
+}
+
+.home-link:hover {
+  border-color: #dfc08a;
+  background: rgba(201, 166, 107, 0.22);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.footer-home-link {
+  color: #dfc08a;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px dotted rgba(223, 192, 138, 0.55);
+  margin-right: 4px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.footer-home-link:hover {
+  color: #f8ecd5;
+  border-bottom-color: #f8ecd5;
+}
+
+@keyframes quotaLoadingPulse {
+  0%, 100% { opacity: 0.94; }
+  50% { opacity: 0.52; }
+}
+
+body.app-loading [data-loading-slot] {
+  animation: quotaLoadingPulse 1.3s ease-in-out infinite;
+}
+
+body.app-loading #heroCost {
+  font-size: clamp(24px, 2.4vw, 32px);
+  color: #e6cca0;
+  letter-spacing: 0.04em;
+  margin: 14px 0 8px;
+}
+
+body.app-loading #bbCost,
+body.app-loading #kCost {
+  font-size: 14px;
+  color: var(--brass);
+}
+
+.detail-addon-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media screen and (max-width: 1140px) {
+  .topbar {
+    padding: 10px 0;
+    flex-wrap: wrap;
+  }
+  .topbar nav {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-top: 4px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .topbar nav::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1060px) {
+  .section {
+    scroll-margin-top: 116px;
+  }
+  .detail-addon-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .detail-addon-grid {
+    grid-template-columns: 1fr;
+  }
+  .home-link .home-domain {
+    display: none;
+  }
+  .top-actions .ghost {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}

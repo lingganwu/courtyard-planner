@@ -3,9 +3,9 @@
 """
 构建内嵌全部高清实景照片（WebP Base64）的单文件全离线预览版 HTML：
 - 自动定位项目根目录（无硬编码机器路径）
-- 使得单文件 HTML（无需服务器、Canvas 内直接预览或双击离线直开）中，
-  全部 4 大风格封面、五层花境全景、21 项水系小品与庭院灯、107 项硬软景材料、578 种植物
-  100% 显示真实实景照片，零外链且零裂图。
+- 剥离仅用于线上服务器模式的相对路径 modulepreload/preload 标签，确保单文件离线及 Canvas 内零404请求
+- 全部 4 大风格封面、五层花境全景、21 项水系小品与庭院灯、35 项纯地面铺装与 9 项细部节点、578 种植物
+  100% 显示真实实景照片，零第三方外链且零裂图。
 """
 
 import base64
@@ -37,7 +37,7 @@ def encode_webp(img_path: Path, max_w: int, quality: int) -> str:
 
 photo_map = {}
 
-# 1. 高清主视觉大图：五层花境全景、4 大风格画廊封面、21 项构筑水系与灯具、26 项核心硬景微距
+# 1. 高清主视觉大图：五层花境全景、4 大风格画廊封面、21 项构筑水系与灯具、全部硬景与细部微距图
 photo_map["layers/flower-border-real.jpg"] = encode_webp(ASSETS / "layers" / "flower-border-real.jpg", 880, 72)
 
 for f in sorted((ASSETS / "styles").glob("*.jpg")):
@@ -47,10 +47,15 @@ for f in sorted((ASSETS / "features").glob("*.jpg")):
     photo_map[f"features/{f.name}"] = encode_webp(f, 360, 68)
 
 core_mats = json.loads((REPO / "src/data/materials.json").read_text("utf-8"))["materials"]
-core_mat_ids = {m["id"] for m in core_mats}
+high_res_mat_stems = {m["id"] for m in core_mats} | {
+    "imp-m-h-mon-epoxy", "imp-m-h-mon-asphalt", "imp-m-h-mon-stamped", "imp-m-h-mon-epdm",
+    "imp-m-h-tim-bangkirai", "imp-m-h-tim-pine-carbon", "imp-m-h-tim-burnt", "imp-m-h-tim-thermal",
+    "imp-m-h-d-volcanic", "imp-m-h-d-microcement", "imp-m-h-d-grassgrid", "imp-m-h-d-translucent",
+    "imp-m-h-d-alu-hidden", "imp-m-h-d-linear-drain", "imp-m-h-d-sunk-manhole",
+    "imp-m-h-d-tree-grate", "imp-m-h-d-silt-grate", "imp-m-h-d-roof-waterproof",
+}
 for f in sorted((ASSETS / "materials").glob("*.jpg")):
-    stem = f.stem
-    if stem in core_mat_ids:
+    if f.stem in high_res_mat_stems:
         photo_map[f"materials/{f.name}"] = encode_webp(f, 320, 68)
     else:
         photo_map[f"materials/{f.name}"] = encode_webp(f, 180, 55)
@@ -68,7 +73,7 @@ def read_json(rel):
     return json.loads((REPO / rel).read_text("utf-8"))
 
 
-bundle_data = {
+bundle_data = json.loads((REPO / "src/data/boot-bundle.json").read_text("utf-8")) if (REPO / "src/data/boot-bundle.json").exists() else {
     "plantsDoc": read_json("src/data/plants.verified.enriched.json"),
     "eng": read_json("src/data/engineering.json"),
     "matDoc": read_json("src/data/materials.json"),
@@ -97,6 +102,8 @@ favicon_svg = (REPO / "favicon.svg").read_text("utf-8").strip()
 favicon_uri = "data:image/svg+xml;base64," + base64.b64encode(favicon_svg.encode("utf-8")).decode("ascii")
 html = html.replace('<link rel="icon" type="image/svg+xml" href="./favicon.svg">', f'<link rel="icon" type="image/svg+xml" href="{favicon_uri}">')
 html = html.replace('<link rel="alternate icon" href="./favicon.ico">', "")
+# 移除单文件版无需发起的相对路径预加载标签
+html = re.sub(r'\s*<link\s+rel="(?:modulepreload|preload)"[^>]*>', "", html)
 
 safe_data = json.dumps(bundle_data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 safe_photos = json.dumps(photo_map, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

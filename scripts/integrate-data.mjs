@@ -14,7 +14,7 @@ const imported = readJson('src/data/plants.imported.json');
 const verified = readJson('src/data/plants.json');
 const images = readJson('src/data/image-candidates.json');
 const prices = readJson('src/data/price-benchmarks.json');
-const phenology = JSON.parse(fs.readFileSync('/tmp/phenology_research.json', 'utf8'));
+const phenology = JSON.parse(fs.readFileSync((process.env.PHENOLOGY_JSON || 'src/data/plants.enriched.json'), 'utf8'));
 
 const imgById = new Map(images.map(x => [x.id, x]));
 const phenoByName = new Map(phenology.map(x => [x.name, x]));

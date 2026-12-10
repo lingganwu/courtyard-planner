@@ -9,7 +9,7 @@ const ROOT = process.cwd();
 const readJson = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const verifiedDoc = readJson('src/data/plants.json');
 const prices = readJson('src/data/price-benchmarks.json');
-const phenology = JSON.parse(fs.readFileSync('/tmp/phenology_research.json', 'utf8'));
+const phenology = JSON.parse(fs.readFileSync((process.env.PHENOLOGY_JSON || 'src/data/plants.verified.enriched.json'), 'utf8'));
 const imgMeta = readJson('src/data/image-candidates.json');
 const OUT_DIR = path.join(ROOT, 'public/assets/plants');
 fs.mkdirSync(OUT_DIR, { recursive: true });

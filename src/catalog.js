@@ -2,7 +2,8 @@
  * 数据目录合并层
  * 职责：把「已核验层」(plants.json, 136条《600种景观园林植物图鉴》&华中8区核验植物) 与
  *       「导入及区域层」(plants.enriched.json 382条 + plants.regional.json 60条 / materials.imported.json 81条)
- *       合并成前端统一目录，确保 100% 本地实景照片（.jpg）、100% 多规格(Φ/D/P/H)施工定额综合单价覆盖。
+ *       合并成前端统一目录，确保 100% 本地实景照片（.jpg）、100% 多规格(Φ/D/P/H)施工定额综合单价覆盖，
+ *       并严格剔除硬景选材墙中的跨库同名同物异价重复项与非地面立面/细部节点。
  */
 
 function buildFallbackSpecs(p, target, base) {
@@ -129,18 +130,50 @@ export function normalizeImportedMaterial(m) {
   };
 }
 
-/** 合并材料：核心施工定额硬景库 + 导入扩展材料库 */
+/** 合并材料：核心施工定额硬景库 + 导入扩展材料库（自动识别跨库重复项） */
 export function mergeMaterials(verifiedMats, importedDoc) {
-  const imported = (importedDoc.materials || []).map(normalizeImportedMaterial);
+  const normName = s => String(s || '').replace(/[（(].*?[)）]/g, '').trim();
+  const verifiedByNorm = new Map();
+  for (const vm of verifiedMats) {
+    verifiedByNorm.set(normName(vm.name), vm.id);
+  }
+  const imported = (importedDoc.materials || []).map(raw => {
+    const nm = normalizeImportedMaterial(raw);
+    if (!nm.duplicateOf && verifiedByNorm.has(normName(nm.name))) {
+      nm.duplicateOf = verifiedByNorm.get(normName(nm.name));
+      nm.reviewStatus = 'imported-duplicate-of-verified';
+    }
+    return nm;
+  });
   return {
     materials: [...verifiedMats, ...imported],
     stats: {
       verified: verifiedMats.length,
       imported: imported.length,
       hard: imported.filter(m => m.bucket === 'hard').length,
-      soft: imported.filter(m => m.bucket === 'soft').length
+      soft: imported.filter(m => m.bucket === 'soft').length,
+      duplicateFlagged: imported.filter(m => m.duplicateOf || String(m.reviewStatus).includes('duplicate')).length
     }
   };
+}
+
+/** 严格提纯主地面铺装选材墙（按 ㎡ 计量的纯地面铺装面层，剔除跨库重名项、收边与细部标签项及立面/构筑项） */
+export const NON_GROUND_MATERIAL_RE = /凉亭|阳光顶|茅草|挂板|真石漆|文化石|劈开砖|景墙|云石|置石|驳岸|防水层|花箱|井盖|篦子|箅子|排水沟|收边|隔离|压顶|路缘石|立缘石|线条|围篱|格栅构件/;
+
+export function filterGroundPavingMaterials(materials = []) {
+  const seenNames = new Set();
+  return materials.filter(m => {
+    if (!m || m.bucket === 'soft') return false;
+    if ((m.unit || '㎡') !== '㎡') return false;
+    if (m.detailOnly) return false;
+    if (m.duplicateOf || String(m.reviewStatus || '').includes('duplicate')) return false;
+    if (m.category === '金属与收边' || m.category === '收边与细部') return false;
+    if (NON_GROUND_MATERIAL_RE.test(`${m.name} ${m.spec || ''}`)) return false;
+    const nm = String(m.name || '').trim();
+    if (seenNames.has(nm)) return false;
+    seenNames.add(nm);
+    return true;
+  });
 }
 
 /** 审核状态 -> 中文标注 */

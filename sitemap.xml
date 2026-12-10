@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.lgwu.net/courtyard-planner/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.lgwu.net/courtyard-planner/public/assets/layers/flower-border-real.jpg</image:loc>
+      <image:title>灵感屋庭院设计百宝箱 · 五层花境实景配置全景</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.lgwu.net/courtyard-planner/public/assets/styles/new-chinese.jpg</image:loc>
+      <image:title>新中式庭院造园实景方案</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.lgwu.net/courtyard-planner/public/assets/styles/minimal-modern.jpg</image:loc>
+      <image:title>现代极简庭院造园实景方案</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.lgwu.net/courtyard-planner/public/assets/styles/cottage-natural.jpg</image:loc>
+      <image:title>自然野趣英式乡村花园实景方案</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.lgwu.net/courtyard-planner/public/assets/styles/zen-shansui.jpg</image:loc>
+      <image:title>日式枯山水禅意庭院实景方案</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.lgwu.net/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

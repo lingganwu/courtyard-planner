@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const raw = JSON.parse(fs.readFileSync('/tmp/price_research.json', 'utf8'));
+const raw = JSON.parse(fs.readFileSync((process.env.PRICE_RESEARCH_JSON || 'src/data/price-benchmarks.json'), 'utf8'));
 
 // 名称规范化：去品种后缀括号，统一别名
 const ALIAS = {
