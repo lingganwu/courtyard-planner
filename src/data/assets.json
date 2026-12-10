@@ -1756,11 +1756,11 @@
       "entityId": "buxus-megistophylla",
       "entityName": "大叶黄杨（黄杨属）",
       "localPath": "public/assets/plants/buxus-megistophylla.jpg",
-      "source": "灵感屋工程本地实景摄影图库",
-      "license": "Local Photorealistic Asset / CC Licensed",
+      "source": "iNaturalist (no rights reserved)",
+      "license": "CC0",
       "imageType": "botanical-real-photo",
       "reviewStatus": "approved",
-      "sha256": "77e389c0aeea7c9fac5dc713e74fe29f4c5fd2ded49c023e9435d56c8c62b4a5"
+      "sha256": "15e216751fe2d9c633f056af155ad5bd579c1d7a580c2ae30aba0f0c74340517"
     },
     {
       "id": "asset-ligustrum-lucidum",

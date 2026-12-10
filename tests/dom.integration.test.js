@@ -51,7 +51,7 @@ async function boot() {
     'balanceSpace', 'filterPlants', 'buildBOQ', 'boqTotal', 'buildBudgetSummary', 'toCSV',
     'materialBreakdown', 'materialBreakdownRows', 'materialQuotaBreakdown', 'materialUnitPrice',
     'validSnapshot', 'plantUnitPrice', 'plantSpecInfo', 'plantQuotaBreakdown', 'quantity', 'round',
-    'defaultFeatureQty'
+    'defaultFeatureQty', 'HARDSCAPE_DETAILS', 'defaultDetailQty'
   ];
   const catalogNames = [
     'mergePlants', 'mergeMaterials', 'statusLabel', 'hasLicensedImage',
@@ -189,7 +189,7 @@ test('真·动态五层植物天际线随规格档次与增删实时重算标高
     assert.equal(sum4, titleNum, `${tier} 四项定额应等于总单价`);
     assert.equal(sum7, titleNum, `${tier} 七项工料机应等于总单价`);
   }
-  const allHardTab = [...d.querySelectorAll('#matCategoryTabs [data-matcat]')].find(b => b.dataset.matcat.startsWith('全部硬景'));
+  const allHardTab = [...d.querySelectorAll('#matCategoryTabs [data-matcat]')].find(b => b.dataset.matcat.startsWith('全部地面铺装'));
   assert.ok(allHardTab);
   allHardTab.click();
   const matNames = [...d.querySelectorAll('#materialGrid .material b')].map(b => b.textContent);

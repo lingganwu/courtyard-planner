@@ -4000,12 +4000,12 @@
       "source": "GB/T50858-2024+华中苗木定额基准"
     },
     "camellia-japonica": {
-      "target": "chosenTrees",
+      "target": "chosenShrubs",
       "spec": "D5-6cm · H1.6-2.2m · P1.2-1.6m（精品带蕾全冠山茶）",
       "unit": "株",
       "base": 320,
       "qtyMode": "perPlant",
-      "density": 0.11,
+      "density": 0.12,
       "specs": {
         "eco": {
           "key": "eco",
@@ -4702,7 +4702,7 @@
       "source": "GB/T50858-2024+华中苗木定额基准"
     },
     "hibiscus-mutabilis": {
-      "target": "chosenTrees",
+      "target": "chosenShrubs",
       "spec": "D4-5cm · H1.5-2.0m · P1.2-1.5m（精品多枝丛生花灌冠）",
       "unit": "株",
       "base": 115,
@@ -4918,12 +4918,12 @@
       "source": "GB/T50858-2024+华中苗木定额基准"
     },
     "viburnum-odoratissimum": {
-      "target": "chosenTrees",
+      "target": "chosenShrubs",
       "spec": "H1.6-2.0m · P0.9-1.2m（精品加密常绿障景冠）",
       "unit": "株",
       "base": 135,
       "qtyMode": "perPlant",
-      "density": 0.16,
+      "density": 0.12,
       "specs": {
         "eco": {
           "key": "eco",

@@ -1,3 +1,18 @@
+export function roundToSum(nums, targetTotal) {
+  const target = Math.round(targetTotal || 0);
+  const clean = nums.map(v => Math.max(0, Number(v) || 0));
+  const sumRaw = clean.reduce((a, b) => a + b, 0);
+  if (sumRaw <= 0 || target <= 0) return clean.map(() => 0);
+  const scaled = clean.map(v => (v / sumRaw) * target);
+  const floors = scaled.map(v => Math.floor(v));
+  let rem = target - floors.reduce((a, b) => a + b, 0);
+  const order = scaled.map((v, i) => ({ i, frac: v - floors[i] })).sort((a, b) => b.frac - a.frac);
+  for (let k = 0; k < rem && k < order.length; k++) {
+    floors[order[k].i] += 1;
+  }
+  return floors;
+}
+
 /**
  * 庭院设计百宝箱 · 核心计算与施工定额计价模块
  * 纯函数，无 DOM 依赖，可被浏览器与 Node 测试共用。
@@ -308,6 +323,28 @@ export function materialBreakdownRows(mat, grade = 1, matTier = 'std') {
   };
 }
 
+/** 硬景收边、线性排水、隐形井盖与顶板防水细部构造选配标准库（按真实延米/座/套/㎡独立计入BOQ，绝不顶替主地面铺装） */
+export var HARDSCAPE_DETAILS = [
+  { id: 'det-corten-edge', name: '耐候钢板折弯草石隔离收边', spec: 'H150×3mm 预锈化耐候钢收边条+锚固钎', unit: '延米', price: 145, img: 'materials/steel.jpg', mode: 'greenPerim' },
+  { id: 'det-granite-curb', name: '芝麻灰整石花岗岩路缘石/压顶', spec: '1000×150×100mm 火烧倒角整石+C15靠背', unit: '延米', price: 165, img: 'materials/granite-curb.jpg', mode: 'pavingPerim' },
+  { id: 'det-alu-edge', name: '高强铝合金隐形L型草石收边条', spec: 'H100×3mm 航空铝折弯收边+地钉固定', unit: '延米', price: 88, img: 'materials/imp-m-h-d-ss-edge.jpg', mode: 'greenPerim' },
+  { id: 'det-linear-drain', name: '304不锈钢隐形缝隙式线性排水沟', spec: '树脂砼U型沟体 + 304双缝隙盖板', unit: '延米', price: 320, img: 'materials/imp-m-h-d-linear-drain.jpg', mode: 'drainLen' },
+  { id: 'det-sunk-manhole', name: '304不锈钢嵌入式下沉隐形化妆井盖', spec: '700×700×80mm 可铺石材承重隐形井盖', unit: '座', price: 680, img: 'materials/black-basalt.jpg', mode: 'fixed2' },
+  { id: 'det-tree-grate', name: '树池激光雕刻304不锈钢透水篦子', spec: '1200×1200×4mm 氟碳灰不锈钢树池盖板', unit: '套', price: 960, img: 'materials/imp-m-h-d-tree-grate.jpg', mode: 'treeCount' },
+  { id: 'det-silt-well', name: '庭院成品沉砂井与防臭雨水口套件', spec: '400×400×600mm HDPE沉砂井+提篮格栅', unit: '座', price: 450, img: 'materials/black-pebble.jpg', mode: 'fixed2' },
+  { id: 'det-roof-wp', name: '地下室顶板庭院SBS耐根穿刺防水层', spec: '4mm铜胎基SBS耐根穿刺卷材+疏水板保护层', unit: '㎡', price: 135, img: 'materials/imp-m-h-d-concrete-panel.jpg', mode: 'totalArea' }
+];
+
+export function defaultDetailQty(det, space, treeCount = 2) {
+  if (!det) return 1;
+  if (det.mode === 'greenPerim') return Math.max(6, Math.round(Math.sqrt(Math.max(4, space.greenArea)) * 3.2));
+  if (det.mode === 'pavingPerim') return Math.max(6, Math.round(Math.sqrt(Math.max(4, space.pavingArea)) * 2.6));
+  if (det.mode === 'drainLen') return Math.max(4, Math.round(Math.sqrt(Math.max(4, space.pavingArea)) * 1.8));
+  if (det.mode === 'treeCount') return Math.max(1, treeCount || 2);
+  if (det.mode === 'totalArea') return Math.max(10, round(space.totalArea, 2));
+  return 2;
+}
+
 /** 计算单个景观要素（构筑物/水系/小品/灯具）默认工程量 */
 export function defaultFeatureQty(feat, space) {
   if (!feat) return 1;
@@ -330,7 +367,7 @@ export function buildBOQ(state, plants, engineering, materials, features = []) {
   const featQtyAdjust = state.featQtyAdjust || {};
   const overrides = state.priceOverrides || {};
 
-  // 1. 硬景铺装分部
+  // 1. 硬景铺装分部（主地面铺装 + 可选收边排水隐形井盖细部）
   const mat = materials.find(m => m.id === state.selectedMaterial) || materials[0];
   if (mat && space.pavingArea > 0) {
     const qb = materialQuotaBreakdown(mat, grade, matTier);
@@ -340,12 +377,37 @@ export function buildBOQ(state, plants, engineering, materials, features = []) {
       division: '硬景',
       name: mat.name,
       spec: qb.spec || mat.spec,
-      unit: mat.unit || '㎡',
+      unit: '㎡',
       qty: space.pavingArea,
       unitPrice: finalUnit,
-      quotaDetail: `面层¥${qb.rows.surface} + 结合层¥${qb.rows.bedding} + 结构基层¥${qb.rows.structuralBase} + 人工机械¥${qb.rows.laborMachine}`,
+      quotaDetail: (() => {
+        const [qS, qB, qBase, qL] = roundToSum([qb.rows.surface, qb.rows.bedding, qb.rows.structuralBase, qb.rows.laborMachine], Math.round(qb.total));
+        return `面层¥${qS} + 结合层¥${qB} + 结构基层¥${qBase} + 人工机械¥${qL}`;
+      })(),
       quota: qb.rows,
       source: mat.sourceType || 'quota-baseline',
+      rowKey
+    });
+  }
+  const detailQtyAdjust = state.detailQtyAdjust || {};
+  const treeSpeciesCnt = (state.chosen && state.chosen.chosenTrees || []).length || 2;
+  for (const did of (state.chosenDetails || [])) {
+    const det = HARDSCAPE_DETAILS.find(x => x.id === did);
+    if (!det) continue;
+    const autoQ = defaultDetailQty(det, space, treeSpeciesCnt);
+    const q = detailQtyAdjust[did] !== undefined ? Math.max(0, Number(detailQtyAdjust[did]) || 0) : autoQ;
+    const rowKey = 'det:' + det.id;
+    const baseU = Math.round(det.price * grade);
+    rows.push({
+      division: '硬景',
+      name: det.name,
+      spec: det.spec,
+      unit: det.unit,
+      qty: q,
+      unitPrice: overrideUnitPrice(rowKey, baseU, overrides),
+      quotaDetail: `主材与配件¥${Math.round(baseU * 0.64)} + 基础收口砂浆¥${Math.round(baseU * 0.16)} + 安装人工¥${baseU - Math.round(baseU * 0.64) - Math.round(baseU * 0.16)}`,
+      source: 'quota-baseline',
+      detailId: det.id,
       rowKey
     });
   }

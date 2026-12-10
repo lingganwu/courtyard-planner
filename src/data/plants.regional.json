@@ -54,14 +54,14 @@
         "file": "plants/reg-hn-01.jpg",
         "license": "CC BY-SA 4.0",
         "artist": "Jules Verne Times Two",
-        "title": "Bonsai Adam and Eve (PPL2-Enhanced) julesvernex2.jpg",
-        "visualType": "detail",
+        "title": "Ficus microcarpa outdoor living photograph",
+        "visualType": "whole-or-habit",
         "reviewStatus": "auto-reviewed",
         "confidence": "medium",
-        "sha256": "043f158cd8395b2dbcd78d88cb4afc57852cfa9a92b68e9b6e6db7565284833b",
-        "width": 9316,
-        "height": 6433,
-        "source": "Wikimedia Commons"
+        "sha256": "53b88955cba9e14cdb22993585991b99a0fbbe6e72a1791e06583c042af3b36a",
+        "width": 500,
+        "height": 375,
+        "source": "iNaturalist Research-Grade Open Photo"
       },
       "imageStatus": "image-available-detail",
       "sourceNotes": "区域补充·乡土适生",
@@ -799,7 +799,12 @@
         "速生"
       ],
       "phenology": {
-        "flowerMonths": [],
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
         "fruitMonths": [],
         "colorMonths": [],
         "source": "regional-reference"
@@ -2209,7 +2214,7 @@
       "latinName": "Strelitzia reginae",
       "growthForm": "宿根花卉",
       "categories": [
-        "花境主调"
+        "宿根花卉"
       ],
       "ornamentalFeatures": [
         "观花",
@@ -2221,7 +2226,12 @@
         "观姿观干"
       ],
       "phenology": {
-        "flowerMonths": [],
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
         "fruitMonths": [],
         "colorMonths": [],
         "source": "regional-reference"
@@ -2540,7 +2550,7 @@
       "latinName": "Nephrolepis cordifolia",
       "growthForm": "蕨类苔藓",
       "categories": [
-        "蕨类苔藓"
+        "阴生蕨类苔藓"
       ],
       "ornamentalFeatures": [
         "观叶"
@@ -2646,7 +2656,7 @@
       "latinName": "Callisia repens",
       "growthForm": "草坪地被",
       "categories": [
-        "草坪与阴生地被"
+        "草坪与地被"
       ],
       "ornamentalFeatures": [
         "观叶"
@@ -2753,7 +2763,7 @@
       "latinName": "Pennisetum alopecuroides",
       "growthForm": "观赏草",
       "categories": [
-        "花境填充观赏草"
+        "观赏草"
       ],
       "ornamentalFeatures": [
         "观花",
@@ -2774,7 +2784,11 @@
           10
         ],
         "fruitMonths": [],
-        "colorMonths": [],
+        "colorMonths": [
+          9,
+          10,
+          11
+        ],
         "source": "regional-reference"
       },
       "spec": "2加仑精品饱满丛苗 · H0.6-1.0m · P0.40-0.50m · 9丛/㎡",
@@ -3441,7 +3455,12 @@
         "乡土"
       ],
       "phenology": {
-        "flowerMonths": [],
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
         "fruitMonths": [],
         "colorMonths": [],
         "source": "regional-reference"
@@ -4649,7 +4668,11 @@
       ],
       "phenology": {
         "flowerMonths": [],
-        "fruitMonths": [],
+        "fruitMonths": [
+          9,
+          10,
+          11
+        ],
         "colorMonths": [],
         "source": "regional-reference"
       },
@@ -4671,14 +4694,14 @@
         "file": "plants/reg-xn-43.jpg",
         "license": "Public domain",
         "artist": "Loudon, J. C.",
-        "title": "Arboretum et fruticetum britannicum, or (Plate 157) (7064328055).jpg",
+        "title": "Photinia serratifolia outdoor living photograph",
         "visualType": "whole-or-habit",
         "reviewStatus": "auto-reviewed",
         "confidence": "high",
-        "sha256": "bee1b701786f9772aae30bfaa74f85cb290ac89a6f1d86b17f25182ca6bb03bd",
-        "width": 1186,
-        "height": 2132,
-        "source": "Wikimedia Commons"
+        "sha256": "f458acc5fd45c86f4e2823a488cf16a220a09699847ff5ff18ad01ebafca37bd",
+        "width": 375,
+        "height": 500,
+        "source": "iNaturalist Research-Grade Open Photo"
       },
       "imageStatus": "image-available-whole",
       "sourceNotes": "区域补充·乡土适生",
@@ -4756,7 +4779,14 @@
       "phenology": {
         "flowerMonths": [],
         "fruitMonths": [],
-        "colorMonths": [],
+        "colorMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
         "source": "regional-reference"
       },
       "spec": "D5-6cm · H1.6-2.0m · P1.2-1.5m（精品全冠大花灌木）",
@@ -5197,8 +5227,17 @@
         "抗污染"
       ],
       "phenology": {
-        "flowerMonths": [],
-        "fruitMonths": [],
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fruitMonths": [
+          9,
+          10,
+          11
+        ],
         "colorMonths": [],
         "source": "regional-reference"
       },
@@ -5417,8 +5456,18 @@
       ],
       "phenology": {
         "flowerMonths": [],
-        "fruitMonths": [],
-        "colorMonths": [],
+        "fruitMonths": [
+          10,
+          11,
+          12,
+          1
+        ],
+        "colorMonths": [
+          11,
+          12,
+          1,
+          2
+        ],
         "source": "regional-reference"
       },
       "spec": "2加仑精品盆 · H0.35-0.45m · P0.35-0.45m（密实色叶矮丛）",
@@ -5736,7 +5785,7 @@
       "latinName": "Ophiopogon japonicus",
       "growthForm": "草坪地被",
       "categories": [
-        "草坪与阴生地被"
+        "草坪与地被"
       ],
       "ornamentalFeatures": [
         "观叶"
@@ -5843,7 +5892,7 @@
       "latinName": "Ophiopogon bodinieri",
       "growthForm": "草坪地被",
       "categories": [
-        "草坪与阴生地被"
+        "草坪与地被"
       ],
       "ornamentalFeatures": [
         "观叶"
@@ -5950,7 +5999,7 @@
       "latinName": "Reineckea carnea",
       "growthForm": "草坪地被",
       "categories": [
-        "草坪与阴生地被"
+        "草坪与地被"
       ],
       "ornamentalFeatures": [
         "观叶",
@@ -5963,7 +6012,12 @@
         "乡土"
       ],
       "phenology": {
-        "flowerMonths": [],
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
         "fruitMonths": [],
         "colorMonths": [],
         "source": "regional-reference"
@@ -6058,7 +6112,7 @@
       "latinName": "Hosta plantaginea",
       "growthForm": "宿根花卉",
       "categories": [
-        "花境主调"
+        "宿根花卉"
       ],
       "ornamentalFeatures": [
         "观花",
@@ -6171,7 +6225,7 @@
       "latinName": "Iris tectorum",
       "growthForm": "宿根花卉",
       "categories": [
-        "花境主调"
+        "宿根花卉"
       ],
       "ornamentalFeatures": [
         "观花",
@@ -6183,7 +6237,11 @@
         "耐半阴"
       ],
       "phenology": {
-        "flowerMonths": [],
+        "flowerMonths": [
+          5,
+          6,
+          7
+        ],
         "fruitMonths": [],
         "colorMonths": [],
         "source": "regional-reference"
@@ -6292,7 +6350,12 @@
         "乡土"
       ],
       "phenology": {
-        "flowerMonths": [],
+        "flowerMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
         "fruitMonths": [],
         "colorMonths": [],
         "source": "regional-reference"
@@ -6387,7 +6450,7 @@
       "latinName": "Canna indica",
       "growthForm": "宿根花卉",
       "categories": [
-        "花境主调"
+        "宿根花卉"
       ],
       "ornamentalFeatures": [
         "观花",
@@ -6400,7 +6463,12 @@
         "水生"
       ],
       "phenology": {
-        "flowerMonths": [],
+        "flowerMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
         "fruitMonths": [],
         "colorMonths": [],
         "source": "regional-reference"
@@ -6495,7 +6563,7 @@
       "latinName": "Phragmites australis",
       "growthForm": "观赏草",
       "categories": [
-        "花境填充观赏草"
+        "观赏草"
       ],
       "ornamentalFeatures": [
         "观姿观干",
