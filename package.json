@@ -6,6 +6,7 @@
   "description": "灵感屋 · 庭院设计百宝箱 — 华中8区578种实景植物、35项无重名地面铺装与施工定额预算系统",
   "scripts": {
     "build:bundle": "node scripts/build-boot-bundle.mjs",
+    "build:static-params": "node scripts/build-static-params.mjs",
     "build:svg": "node scripts/generate-local-svgs.mjs",
     "build:offline": "node scripts/build-boot-bundle.mjs && node scripts/build-offline-html.mjs dist/courtyard-planner-offline.html",
     "test": "node --test tests/core.test.js && node --test tests/catalog.test.js && node --test tests/dom.integration.test.js",
